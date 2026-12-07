@@ -2,27 +2,82 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Russia</eng>
+      <eng class="n" ipa_uk="ˌpɜːʒən ˈɡʌlf" ipa_us="ˌpɝʒən ˈɡʌlf">Persian Gulf</eng>
+      <cat class="m">Golf Pèrsic</cat>
+    </e>
+    <e src="" type="word" done="yes" area="topònim">
+      <eng class="n" ipa_uk="pəˈɹuː" ipa_us="pəˈɹu">Peru</eng>
+      <cat class="m">el Perú</cat>
+    </e>
+    <e src="" type="word" done="yes" area="topònim">
+      <eng class="n" ipa_uk="fɪləˈdɛlfiə" ipa_us="fɪləˈdɛlfiə">Philadelphia</eng>
+      <cat class="f">Filadèlfia</cat>
+    </e>
+    <e src="" type="word" area="medi_ambient" done="yes">
+      <eng class="n">Ramsar Convention</eng>
+      <eng class="n">Convention on Wetlands</eng>
+      <cat class="m">Conveni de Ramsar</cat>
+    </e>
+    <e src="" type="word" done="yes" area="topònim">
+      <eng class="n">Horn of Africa</eng>
+      <cat class="f">Banya d'Àfrica</cat>
+    </e>
+    <e src="" type="word" done="yes">
+      <eng class="n">Joan of Arc</eng>
+      <cat class="f">Joana d'Arc</cat>
+    </e>
+    <e src="" type="word" done="yes" area="topònim">
+      <eng class="n" ipa_uk="speɪn" ipa_us="speɪn">Spain</eng>
+      <cat class="f">Espanya</cat>
+    </e>
+    <e src="" type="word" area="geologia topònim" done="yes">
+      <eng class="n">San Andreas fault</eng>
+      <cat class="f">falla de San Andrés</cat>
+    </e>
+    <e src="" type="word" done="yes">
+      <eng class="prop_n" ipa_uk="hɪˈpɒkɹəˌtiːz" ipa_us="ˈhɪpəˌkɹeɪts, hɪˈpɔkɹətiz">Hippocrates</eng>
+      <cat class="np">Hipòcrates</cat>
+    </e>
+    <e src="" done="yes">
+      <eng class="n" primary="yes">Organisation for Economic Co-operation and Development</eng>
+      <eng class="n" tags="abbreviation" ipa_us="ˌoʊˌiˌsiˈdi">OECD</eng>
+      <cat class="f">Organització de Cooperació i Desenvolupament Econòmics</cat>
+      <cat class="f" tags="sigla">OCDE</cat>
+    </e>
+    <e src="" type="word" done="yes" area="topònim">
+      <eng class="n" ipa_uk="ˈpæɹəɡwaɪ, ˈpæɹəɡweɪ" ipa_us="ˈpɛɹəˌɡweɪ">Paraguay</eng>
+      <cat class="m">el Paraguai</cat>
+    </e>
+    <e src="" type="word" done="yes" area="topònim">
+      <eng class="n" ipa_uk="ɪˈɹɑːk, ɪˈɹæk" ipa_us="ˌaɪˈɹɑk, ˌiˈɹɑk">Iraq</eng>
+      <cat class="m">l'Iraq</cat>
+    </e>
+    <e src="" type="word" done="yes" area="topònim">
+      <eng class="n" ipa_uk="ɪˈɹɑːn, ɪˈɹæn" ipa_us="ˌaɪˈɹæn, ˌɪˈɹɑn">Iran</eng>
+      <cat class="m">l'Iran</cat>
+    </e>
+    <e src="" type="word" done="yes" area="topònim">
+      <eng class="n" ipa_uk="ˈɹʌʃə" ipa_us="ˈɹʌʃə">Russia</eng>
       <cat class="f">Rússia</cat>
     </e>
     <e src="" type="word" done="yes" area="política">
       <eng class="n" primary="yes">Union of Soviet Socialist Republics</eng>
-      <eng class="n">Soviet Union</eng>
-      <eng class="n" tags="abbreviation">USSR</eng>
+      <eng class="n" ipa_uk="ˈsɒviət ˈjuːniən, ˈsəʊvɪət ˈjuːniən" ipa_us="ˈsoʊviət ˈjuːnjən">Soviet Union</eng>
+      <eng class="n" tags="abbreviation" ipa_uk="ˌjuːɛsɛsˈɑː" ipa_us="ˌjuɛsɛsˈɑɹ">USSR</eng>
       <cat class="f" primary="yes">Unió de Repúbliques Socialistes Soviètiques</cat>
       <cat class="f">Unió Soviètica</cat>
       <cat class="f" tags="sigla">URSS</cat>
     </e>
     <e done="yes" src="" type="word" area="topònim">
-      <eng class="n">Carnatic</eng>
+      <eng class="n" ipa_us="kɑɹˈnætɪk">Carnatic</eng>
       <cat class="m">Carnàtic</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Seoul</eng>
+      <eng class="prop_n" ipa_uk="səʊl" ipa_us="soʊl">Seoul</eng>
       <cat class="np">Seül</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Levant</eng>
+      <eng class="n" ipa_uk="ləˈvænt" ipa_us="ləˈvɑnt, lɪˈvɑnt">Levant</eng>
       <cat class="m">Llevant</cat>
       <cat class="m">Mediterrani oriental</cat>
     </e>
@@ -40,14 +95,14 @@
       <cat class="m">Orient Llunyà</cat>
     </e>
     <e src="" done="yes" area="topònim">
-      <eng class="n">East Asia</eng>
+      <eng class="n" ipa_uk="iːst ˈeɪʒə" ipa_us="iːst ˈeɪʒə">East Asia</eng>
       <cat class="f">Àsia oriental</cat>
     </e>
     <e src="" done="yes" area="topònim">
       <eng class="n" primary="yes">Continental United States of America</eng>
       <eng class="n">Contiguous United States of America</eng>
-      <eng class="n">Mailand United States of America</eng>
-      <eng class="n" tags="abbreviation">CONUS</eng>
+      <eng class="n">Mainland United States of America</eng>
+      <eng class="n" tags="abbreviation" ipa_uk="ˈkəʊnəs" ipa_us="ˈkəʊnəs">CONUS</eng>
       <cat class="mp" primary="yes">els Estats Units contigus</cat>
       <cat class="mp">els Estats Units continentals</cat>
     </e>
@@ -57,12 +112,12 @@
     </e>
     <e src="" done="yes">
       <eng class="n">Securities and Exchange Commission</eng>
-      <eng class="n" tags="initialism">SEC</eng>
+      <eng class="n" tags="initialism" ipa_uk="sɛk" ipa_us="sɛk">SEC</eng>
       <cat class="f">Comissió de Borsa i Valors</cat>
       <cat class="f" tags="sigla">SEC</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Manila</eng>
+      <eng class="n" ipa_us="məˈnɪlə">Manila</eng>
       <cat class="f">Manila</cat>
     </e>
     <e src="" type="word" area="política" done="yes">
@@ -74,41 +129,41 @@
       <cat class="m">Palau de l'Elisi</cat>
     </e>
     <e src="" done="yes" area="topònim">
-      <eng class="n">Isle of Man</eng>
+      <eng class="n" ipa_uk="ˌaɪl ə(v)ˈmæn">Isle of Man</eng>
       <cat class="f">illa de Man</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">United Arab Emirates</eng>
-      <eng class="n" tags="abbreviation">UAE</eng>
+      <eng class="n" ipa_uk="juˌnaɪ̯tɪd ˌaɹəb ˈɛmɪɹɪ(t)s" ipa_us="jʊˌnaɪ̯ɾɪ̈d ˌɛɹəb ˈɛmɪɹɪts">United Arab Emirates</eng>
+      <eng class="n" tags="abbreviation" ipa_uk="juː eɪ ˈiː" ipa_us="juː eɪ ˈiː">UAE</eng>
       <cat class="mp">Emirats Àrabs Units</cat>
       <cat class="mp" tags="sigla">EAU</cat>
     </e>
     <e src="" done="yes" area="topònim">
-      <eng class="n">Gaza Strip</eng>
+      <eng class="n" ipa_uk="ˌɡɑːzə ˈstɹɪp" ipa_us="ˌɡɑːzə ˈstɹɪp">Gaza Strip</eng>
       <cat class="f">la Franja de Gaza</cat>
     </e>
     <e src="" type="word" done="yes" area="mitologia">
-      <eng class="n">Bigfoot</eng>
-      <eng class="n">Sasquatch</eng>
+      <eng class="n" ipa_uk="ˈbɪɡˌfʊt" ipa_us="ˈbɪɡˌfʊt">Bigfoot</eng>
+      <eng class="n" ipa_uk="ˈsæskwɒt͡ʃ, ˈsæskwæt͡ʃ" ipa_us="ˈsæskwɑt͡ʃ, ˈsæskwæt͡ʃ">Sasquatch</eng>
       <cat class="m">Bigfoot</cat>
       <cat class="m">Monstre del Bosc</cat>
     </e>
     <e src="" type="word" done="yes" area="mitologia">
-      <eng class="prop_n">Abominable Snowman</eng>
-      <eng class="prop_n">Yeti</eng>
+      <eng class="prop_n" ipa_us="əˈbɑmənəbl̩ ˈsnoʊmæn, əˈbɑmnəbl̩ ˈsnoʊmæn">Abominable Snowman</eng>
+      <eng class="prop_n" ipa_uk="ˈjɛti" ipa_us="ˈjɛti">Yeti</eng>
       <cat class="np">ieti</cat>
       <cat class="np">abominable home de les neus</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Qatar</eng>
+      <eng class="n" ipa_uk="ˈkɑtɑː, kəˈtɑː" ipa_us="ˈkɑtɚ, kəˈtɑɹ">Qatar</eng>
       <cat class="m">Qatar</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Doha</eng>
+      <eng class="n" ipa_uk="ˈdəʊhɑː" ipa_us="ˈdoʊhɑː, ˈdoʊə">Doha</eng>
       <cat class="np">Doha</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Yemen</eng>
+      <eng class="n" ipa_uk="ˈjɛmən" ipa_us="ˈjɛmən">Yemen</eng>
       <cat class="m">el Iemen</cat>
     </e>
     <e src="" type="word" done="yes">
@@ -126,37 +181,37 @@
       <cat class="f" tags="sigla">OMC</cat>
     </e>
     <e src="" done="yes" area="mitologia">
-      <eng class="prop_n">Asmodeus</eng>
+      <eng class="prop_n" ipa_uk="ˌæzməˈdiːəs, -ˈdeɪəs" ipa_us="ˌæzməˈdiːəs, -ˈdeɪəs">Asmodeus</eng>
       <cat class="np">Asmodeu</cat>
     </e>
     <e src="" done="yes">
       <eng class="prop_n">Organization of the Petroleum Exporting Countries</eng>
-      <eng class="prop_n" tags="acronym">OPEC</eng>
+      <eng class="prop_n" tags="acronym" ipa_uk="ˈəʊpɛk" ipa_us="ˈoʊpɛk">OPEC</eng>
       <cat class="np">Organització de Països Exportadors de Petroli</cat>
       <cat class="np" tags="sigla">OPEP</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Ivory Coast</eng>
+      <eng class="n" ipa_uk="ˈaɪvəɹi ˈkoʊst" ipa_us="ˈaɪvəɹi ˈkoʊst">Ivory Coast</eng>
       <cat class="f">la Costa d'Ivori</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Venezuela</eng>
+      <eng class="prop_n" ipa_uk="ˌvɛnɪzˈweɪlə, -əz-" ipa_us="ˌvɛnəzˈweɪlə, ˌvɛnəzˈwɛlə">Venezuela</eng>
       <cat class="f">Veneçuela</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Scotland</eng>
+      <eng class="prop_n" ipa_uk="ˈskɒtlənd" ipa_us="ˈskɑtlənd">Scotland</eng>
       <cat class="f">Escòcia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Riyadh</eng>
+      <eng class="prop_n" ipa_uk="ˈriːæd" ipa_us="ɹiˈjɑːd">Riyadh</eng>
       <cat class="np">Riad</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Berlin</eng>
+      <eng class="prop_n" ipa_uk="bəˈlɪn, bɜːˈlɪn" ipa_us="bɚˈlɪn, ˈbɝlɪn">Berlin</eng>
       <cat class="np">Berlín</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Belarus</eng>
+      <eng class="n" ipa_uk="ˈbɛləɹuːs, ˌbɛləˈɹuːs" ipa_us="ˌbɛləˈɹus, ˈbɛlɑɹus">Belarus</eng>
       <cat class="f">Bielorússia</cat>
       <cat class="f">Belarús</cat>
     </e>
@@ -165,40 +220,40 @@
       <cat class="m">desert d'Aràbia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Arabian Peninsula</eng>
+      <eng class="n" ipa_uk="əˈɹeɪbiən pəˈnɪnsjʊlə" ipa_us="əˈɹeɪbiən pəˈnɪnsjʊlə">Arabian Peninsula</eng>
       <cat class="f">península Aràbiga</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Arabia</eng>
+      <eng class="n" ipa_uk="əˈɹeɪbiə" ipa_us="əˈɹeɪbiə">Arabia</eng>
       <cat class="f">Aràbia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="n">Arabian Sea</eng>
+      <eng class="n" ipa_uk="əˈɹeɪbiən ˈsiː" ipa_us="əˈɹeɪbiən ˈsiː">Arabian Sea</eng>
       <cat class="f">mar d'Aràbia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">North America</eng>
+      <eng class="prop_n" ipa_uk="ˌnɔː(ɹ)θ əˈmɛɹɪkə" ipa_us="ˌnɔː(ɹ)θ əˈmɛɹɪkə">North America</eng>
       <cat class="np">Amèrica del Nord</cat>
       <cat class="np">Nord-amèrica</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Turkey</eng>
-      <eng class="prop_n" remark="official name">Türkiye</eng>
+      <eng class="prop_n" ipa_uk="ˈtɜːki" ipa_us="ˈtɝki">Turkey</eng>
+      <eng class="prop_n" remark="official name" ipa_uk="ˈtɜːkiːˌjeɪ" ipa_us="ˈtɝːkiːˌjeɪ">Türkiye</eng>
       <cat class="np">Turquia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Himalaya</eng>
+      <eng class="prop_n" ipa_us="ˌhɪməˈɫaɪə, ˌhɪməˈɫeɪə">Himalaya</eng>
       <eng class="prop_n">The Himalayas</eng>
       <cat class="m">l'Himàlaia</cat>
     </e>
     <e src="" type="word" area="topònim" done="yes">
       <eng class="prop_n">Rocky Mountains</eng>
-      <eng class="prop_n">Rockies</eng>
+      <eng class="prop_n" ipa_uk="ˈɹɒkiz" ipa_us="ˈɹɑkiz">Rockies</eng>
       <cat class="fp">muntanyes Rocoses</cat>
       <cat class="fp">muntanyes Rocalloses</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prop_n">Tantalus</eng>
+      <eng class="prop_n" ipa_uk="ˈtæntələs" ipa_us="ˈtæntələs">Tantalus</eng>
       <cat class="np">Tàntal</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
@@ -224,8 +279,8 @@
       <cat class="np" tags="sigla">RFA</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Majorca</eng>
-      <eng class="prop_n">Mallorca</eng>
+      <eng class="prop_n" ipa_uk="məˈjɔːkə, məˈd͡ʒɔːkə" ipa_us="məˈjɔɹkə, məˈd͡ʒɔɹkə">Majorca</eng>
+      <eng class="prop_n" ipa_uk="məˈljɔɹkə, məˈjɔɹkə" ipa_us="məˈljɔɹkə, məˈjɔɹkə">Mallorca</eng>
       <cat class="np">Mallorca</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
@@ -235,8 +290,8 @@
       <cat class="np">el Magreb</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prop_n">Khufu</eng>
-      <eng class="prop_n">Cheops</eng>
+      <eng class="prop_n" ipa_us="ˈkuˌfu">Khufu</eng>
+      <eng class="prop_n" ipa_uk="ˈkiːɒps" ipa_us="ˈkiɑːps">Cheops</eng>
       <cat class="np">Kheops</cat>
       <cat class="np">Quèops</cat>
     </e>
@@ -245,7 +300,7 @@
       <cat class="f">Guerra de Secessió dels Estats Units</cat>
     </e>
     <e src="" done="yes" type="word">
-      <eng class="prop_n">Julian</eng>
+      <eng class="prop_n" ipa_uk="ˈd͡ʒuːliən, ˌd͡ʒuːliˈæn" ipa_us="ˈd͡ʒuːliən, ˌd͡ʒuːliˈæn">Julian</eng>
       <cat class="np">Julià</cat>
       <example sent_eng="Julian the Apostate, Roman emperor" sent_cat="Julià l'Apòstata, emperador romà" />
     </e>
@@ -269,17 +324,17 @@
       <cat class="np">el Nen Jesús</cat>
     </e>
     <e done="yes" src="" type="word" area="topònim">
-      <eng class="prop_n">Atlantic Ocean</eng>
+      <eng class="prop_n" ipa_uk="ətˈlæntɪk ˈoʊʃən" ipa_us="ətˈlæntɪk ˈoʊʃən">Atlantic Ocean</eng>
       <eng class="prop_n" tags="informal">the pond</eng>
       <cat class="np">Oceà Atlàntic</cat>
       <cat class="np" tags="informal">la bassa gran</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Brussels</eng>
+      <eng class="prop_n" ipa_uk="ˈbɹʌsəlz" ipa_us="ˈbɹʌsəlz">Brussels</eng>
       <cat class="np">Brussel·les</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Fertile Crescent</eng>
+      <eng class="prop_n" ipa_uk="ˈfɜːtaɪl ˈkɹɛsənt" ipa_us="ˈfɝːtəl ˈkɹɛsənt">Fertile Crescent</eng>
       <cat class="np">Creixent Fèrtil</cat>
     </e>
     <e src="" type="word" done="yes">
@@ -291,16 +346,16 @@
       <cat class="np">Creu Roja</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Red Sea</eng>
+      <eng class="prop_n" ipa_uk="ˌɹɛd ˈsiː" ipa_us="ˌɹɛd ˈsiː">Red Sea</eng>
       <cat class="m">mar Roig</cat>
       <cat class="f">mar Roja</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Abyssinia</eng>
+      <eng class="prop_n" ipa_uk="ˌæbɪˈsɪnɪə" ipa_us="ˌæbɪˈsɪniə, ˌæbɪˈsɪnjə">Abyssinia</eng>
       <cat class="np">Abissínia</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prop_n">Confucius</eng>
+      <eng class="prop_n" ipa_uk="kənˈfjuːʃəs" ipa_us="kənˈfjuʃəs">Confucius</eng>
       <cat class="np">Confuci</cat>
     </e>
     <e src="" type="word" done="yes" area="política">
@@ -310,54 +365,54 @@
       <cat class="m">govern dels Estats Units</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">United States</eng>
-      <eng class="prop_n">United States of America</eng>
-      <eng class="prop_n" tags="US">America</eng>
+      <eng class="prop_n" ipa_uk="juːˌnaɪtɨd ˈsteɪts, jʊˌnaɪtɨd ˈsteɪts" ipa_us="juˌnaɪtɪ̈d ˈsteɪts">United States</eng>
+      <eng class="prop_n" ipa_uk="juːˌnaɪtɨd ˌsteɪts əv əˈmɛɹɨkə" ipa_us="juːˌnaɪtɨd ˌsteɪts əv əˈmɛɹɨkə">United States of America</eng>
+      <eng class="prop_n" tags="US" ipa_uk="əˈmɛɹɪkə" ipa_us="əˈmɛɹɪkə, əˈmɛɹəkə">America</eng>
       <eng class="prop_n">the States</eng>
-      <eng class="prop_n">US</eng>
-      <eng class="prop_n">U.S.</eng>
-      <eng class="prop_n">USA</eng>
-      <eng class="prop_n">U.S.A.</eng>
+      <eng class="prop_n" ipa_uk="əs, ʌs" ipa_us="əs, ʌs">US</eng>
+      <eng class="prop_n" ipa_us="ˌjuˈɛs">U.S.</eng>
+      <eng class="prop_n" ipa_uk="juː ɛs ˈeɪ" ipa_us="ˌju ˌɛs ˈeɪ">USA</eng>
+      <eng class="prop_n" ipa_us="ˌjuˌɛˈseɪ">U.S.A.</eng>
       <cat class="np">els Estats Units</cat>
       <cat class="np">els Estats Units d'Amèrica</cat>
       <cat class="np">els EUA</cat>
       <cat class="np" tags="popular">Amèrica</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n" primary="yes">Mediterranean</eng>
-      <eng class="prop_n">Mediterranean Sea</eng>
-      <eng class="n" tags="informal">Med</eng>
+      <eng class="prop_n" primary="yes" ipa_uk="ˌmɛdɪtəˈɹeɪniən" ipa_us="ˌmɛdɪtəˈɹeɪnɪən">Mediterranean</eng>
+      <eng class="prop_n" ipa_uk="ˌmɛdɪtəˈɹeɪnɪən ˈsiː" ipa_us="ˌmɛdətəˈɹeɪniən ˈsi, ˌmɛdətəˈɹeɪnjən ˈsi">Mediterranean Sea</eng>
+      <eng class="n" tags="informal" ipa_uk="mɛːd" ipa_us="mɛːd">Med</eng>
       <cat class="np" primary="yes">Mar Mediterrània</cat>
       <cat class="np">Mar Mediterrani</cat>
       <cat class="np">Mediterrània</cat>
       <cat class="np">Mediterrani</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Canada</eng>
+      <eng class="prop_n" ipa_uk="ˈkænədə" ipa_us="ˈkænədə">Canada</eng>
       <cat class="np">el Canadà</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Ireland</eng>
+      <eng class="prop_n" ipa_uk="ˈaɪə(ɹ)lənd" ipa_us="ˈaɪə(ɹ)lənd">Ireland</eng>
       <cat class="np">Irlanda</cat>
     </e>
     <e src="" type="word" done="yes" area="política">
-      <eng class="prop_n">Republic of Ireland</eng>
+      <eng class="prop_n" ipa_uk="ɹɪˈpʌblɪk əv ˈaɪə(ɹ)lənd" ipa_us="ɹɪˈpʌblɪk əv ˈaɪə(ɹ)lənd">Republic of Ireland</eng>
       <cat class="np">República d'Irlanda</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Japan</eng>
+      <eng class="prop_n" ipa_uk="d͡ʒəˈpæn" ipa_us="d͡ʒəˈpæn">Japan</eng>
       <cat class="np">el Japó</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Africa</eng>
+      <eng class="prop_n" ipa_uk="ˈæfɹɪkə" ipa_us="ˈæfɹɪkə">Africa</eng>
       <cat class="np">Àfrica</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Germany</eng>
+      <eng class="prop_n" ipa_uk="ˈd͡ʒɜːməni" ipa_us="ˈd͡ʒɝməni">Germany</eng>
       <cat class="np">Alemanya</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Europe</eng>
+      <eng class="prop_n" ipa_uk="ˈjʊəɹəp, ˈjɔːɹəp" ipa_us="ˈjʊɚəp, ˈjɝəp">Europe</eng>
       <cat class="np">Europa</cat>
     </e>
     <e src="" type="word" done="yes" area="política">
@@ -365,65 +420,65 @@
       <cat class="np">República de l'Índia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">India</eng>
+      <eng class="prop_n" ipa_uk="ˈɪndiːə" ipa_us="ˈɪndiə">India</eng>
       <cat class="np">l'Índia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">France</eng>
+      <eng class="prop_n" ipa_uk="fɹɑːns" ipa_us="fɹæns">France</eng>
       <cat class="np">França</cat>
     </e>
     <e src="" type="word" done="yes" area="política">
-      <eng class="prop_n">French Republic</eng>
+      <eng class="prop_n" ipa_uk="ˈfɹɛnt͡ʃ ɹɪˈpʌblɪk" ipa_us="ˈfɹɛnt͡ʃ ɹɪˈpʌblɪk">French Republic</eng>
       <cat class="np">República Francesa</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">Australia</eng>
-      <eng class="prop_n" tags="argot">Oz</eng>
+      <eng class="prop_n" ipa_uk="ɒˈstɹeɪliːə, ɒˈstɹeɪlijə" ipa_us="ɔˈstɹeɪljə, ɔˈstɹeɪliə">Australia</eng>
+      <eng class="prop_n" tags="slang" ipa_uk="aʊns" ipa_us="aʊns">Oz</eng>
       <cat class="np">Austràlia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">America</eng>
+      <eng class="prop_n" ipa_uk="əˈmɛɹɪkə" ipa_us="əˈmɛɹɪkə, əˈmɛɹəkə">America</eng>
       <cat class="np">Amèrica</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
       <eng class="prop_n">Lower California</eng>
-      <eng class="prop_n">Baja California</eng>
+      <eng class="prop_n" ipa_us="ˈbɑhɑ ˌkælɪˈfoɹnjə">Baja California</eng>
       <cat class="np">Baixa Califòrnia</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">California</eng>
+      <eng class="prop_n" ipa_uk="ˌkælɪˈfɔːniə, -njə" ipa_us="ˌkælɪˈfoɹnjə, ˌkælɪˈfoɹniə">California</eng>
       <cat class="np">Califòrnia</cat>
     </e>
     <e src="" type="word" done="yes" area="política">
-      <eng class="prop_n" primary="yes">United Kingdom</eng>
-      <eng class="prop_n" tags="abbreviation">UK</eng>
+      <eng class="prop_n" primary="yes" ipa_uk="juːˌnaɪtɪd ˈkɪŋdəm, jʊˌnaɪtɪd ˈkɪŋdəm" ipa_us="juˌnaɪtɪd ˈkɪŋdəm, jʊˌnaɪtɪd ˈkɪŋdəm">United Kingdom</eng>
+      <eng class="prop_n" tags="abbreviation" ipa_uk="juːˈkeɪ" ipa_us="juːˈkeɪ">UK</eng>
       <cat class="np">el Regne Unit</cat>
     </e>
     <e src="" done="yes" type="word" area="política">
-      <eng class="prop_n">United Kingdom of Great Britain and Northern Ireland</eng>
+      <eng class="prop_n" ipa_uk="jʊˈnaɪtɪd ˈkɪŋdəm əv ˌɡɹeɪt ˈbɹɪtən ən ˌnɔː(ɹ)ðə(ɹ)n ˈaɪə(ɹ)lənd" ipa_us="jʊˈnaɪtɪd ˈkɪŋdəm əv ˌɡɹeɪt ˈbɹɪtən ən ˌnɔː(ɹ)ðə(ɹ)n ˈaɪə(ɹ)lənd">United Kingdom of Great Britain and Northern Ireland</eng>
       <cat class="np">el Regne Unit de la Gran Bretanya i Irlanda del Nord</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
       <eng class="prop_n" primary="yes">Great Britain</eng>
       <eng class="prop_n" tags="abbreviation">GB</eng>
-      <eng class="prop_n" tags="slang">Blighty</eng>
+      <eng class="prop_n" tags="slang" ipa_uk="ˈblaɪti" ipa_us="ˈblaɪti">Blighty</eng>
       <cat class="np">la Gran Bretanya</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">London</eng>
+      <eng class="prop_n" ipa_uk="ˈlʌndən" ipa_us="ˈlʌndən">London</eng>
       <cat class="np">Londres</cat>
     </e>
     <e src="" type="word" done="yes" area="topònim">
-      <eng class="prop_n">England</eng>
+      <eng class="prop_n" ipa_uk="ˈɪŋɡlənd" ipa_us="ˈɪŋɡɫənd">England</eng>
       <cat class="np">Anglaterra</cat>
     </e>
     <e done="yes" src="" area="topònim" type="word">
       <eng class="prop_n">Green River</eng>
-      <eng class="prop_n">Green</eng>
+      <eng class="prop_n" ipa_uk="ˈɡɹiːn" ipa_us="ˈɡɹin">Green</eng>
       <cat class="np_m">Green River</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prop_n">White</eng>
+      <eng class="prop_n" ipa_uk="ˈwaɪt, ˈʍaɪt" ipa_us="ˈwaɪt, ˈʍaɪt">White</eng>
       <eng class="prop_n">White River</eng>
       <cat class="np_m">White River</cat>
     </e>

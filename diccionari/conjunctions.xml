@@ -2,18 +2,18 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e done="yes" src="" type="word" def_eng="Conjunction introducing a clause denoting a cause or reason." def_cat="Conjunció que introdueix una clàusula que indica causa o motiu.">
-      <eng class="conj">as</eng>
-      <eng class="conj">because</eng>
+      <eng class="conj" ipa_uk="əz, æz" ipa_us="əz, æz">as</eng>
+      <eng class="conj" ipa_uk="bɪkəz, bɪˈkɒz" ipa_us="bɪkəz, bɪˈkɒz">because</eng>
       <eng class="conj">due to the fact that</eng>
-      <eng class="conj">for</eng>
+      <eng class="conj" ipa_uk="fɔː, fə" ipa_us="fɔɹ, fɚ">for</eng>
       <eng class="conj">given that</eng>
-      <eng class="conj">given</eng>
+      <eng class="conj" ipa_uk="ˈɡɪvən" ipa_us="ˈɡɪvən">given</eng>
       <eng class="conj">inasmuch as</eng>
       <eng class="conj">seeing as</eng>
-      <eng class="conj">since</eng>
-      <eng class="conj" tags="colloquial">cause</eng>
-      <eng class="conj" tags="informal UK">cos</eng>
-      <eng class="conj" tags="informal">cuz</eng>
+      <eng class="conj" ipa_uk="sɪn(t)s" ipa_us="sɪn(t)s">since</eng>
+      <eng class="conj" tags="colloquial" ipa_uk="kɔːz" ipa_us="ˈkɑz, ˈkɔz">cause</eng>
+      <eng class="conj" tags="informal UK" ipa_uk="kɒs" ipa_us="kɑs">cos</eng>
+      <eng class="conj" tags="informal" ipa_uk="kʌz, kɒz" ipa_us="kʌz, kɒz">cuz</eng>
       <cat class="conj">a causa que</cat>
       <cat class="conj">atès que</cat>
       <cat class="conj">car</cat>
@@ -29,14 +29,14 @@
       <example sent_eng="We must hurry, for a storm is approaching." sent_cat="Cal que ens afanyem, car s'acosta una tempesta." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">insofar as</eng>
+      <eng class="conj" ipa_uk="ɪnsəʊˈfɑːɹəz" ipa_us="ɪnsoʊˈfɑɹəz, ɪnsoʊˈfɑɹæz">insofar as</eng>
       <eng class="conj">in so far as</eng>
       <eng class="conj">to the extent that</eng>
       <cat class="conj">en la mesura que</cat>
       <cat class="conj">en tant que</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj" after="+ subjunctive mood">lest</eng>
+      <eng class="conj" after="+ subjunctive mood" ipa_uk="lɛst" ipa_us="lɛst">lest</eng>
       <cat class="conj" after="+ infinitiu">per por de</cat>
       <cat class="conj" after="+ subjuntiu">per por que</cat>
       <cat class="conj" after="+ subjuntiu">perquè no</cat>
@@ -46,7 +46,7 @@
       <example sent_eng="lest we forget" sent_cat="perquè no se'ns esborri de la memòria" />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">unless</eng>
+      <eng class="conj" ipa_uk="ənˈlɛs, ʌnˈlɛs" ipa_us="ənˈlɛs, ʌnˈlɛs">unless</eng>
       <cat class="conj">llevat que</cat>
       <cat class="conj">tret que</cat>
       <cat class="conj">excepte si</cat>
@@ -54,14 +54,14 @@
       <cat class="conj">a menys que</cat>
     </e>
     <e done="yes" src="" type="word" def_eng="For this reason." def_cat="Per aquesta raó.">
-      <eng class="conj">consequently</eng>
+      <eng class="conj" ipa_uk="ˈkɒnsɪˌkwɛntli" ipa_us="ˈkɑnsɪˌkwɛntli, ˈkɑnsəˌkwɛntli">consequently</eng>
       <eng class="conj">in that case</eng>
-      <eng class="conj">so</eng>
+      <eng class="conj" ipa_uk="səʊ" ipa_us="soʊ">so</eng>
       <eng class="conj">that is why</eng>
-      <eng class="conj">then</eng>
-      <eng class="conj">therefore</eng>
-      <eng class="conj">thus</eng>
-      <eng class="conj" tags="old">wherefore</eng>
+      <eng class="conj" ipa_uk="ðɛn" ipa_us="ðɛn">then</eng>
+      <eng class="conj" ipa_uk="ˈðɛəfɔː" ipa_us="ˈðɛɹfɔɹ">therefore</eng>
+      <eng class="conj" ipa_uk="ˈðʌs" ipa_us="ˈðʌs">thus</eng>
+      <eng class="conj" tags="old" ipa_uk="ˈwɛəˌfɔː" ipa_us="ˈweɹˌfɔɹ">wherefore</eng>
       <cat class="conj">aleshores</cat>
       <cat class="conj">doncs</cat>
       <cat class="conj">llavors</cat>
@@ -74,10 +74,10 @@
       <cat class="conj" tags="balear">idò</cat>
     </e>
     <e done="yes" src="" def_eng="Conjunction introducing a clause denoting an obstacle that can be surpassed." def_cat="Conjunció que introdueix una clàusula que denota un obstacle que es pot superar." type="word">
-      <eng class="conj">albeit</eng>
-      <eng class="conj">although</eng>
-      <eng class="conj">even though</eng>
-      <eng class="conj">though</eng>
+      <eng class="conj" ipa_uk="ɔːlˈbiːɪt" ipa_us="ɔlˈbiɪt">albeit</eng>
+      <eng class="conj" ipa_uk="ɔːlˈðəʊ" ipa_us="ɔlˈðoʊ">although</eng>
+      <eng class="conj" ipa_uk="ˈiːvən ðəʊ" ipa_us="ˈivən ðoʊ">even though</eng>
+      <eng class="conj" ipa_uk="ðəʊ" ipa_us="ðoʊ">though</eng>
       <cat class="conj">a pesar que</cat>
       <cat class="conj">baldament</cat>
       <cat class="conj">encara que</cat>
@@ -88,9 +88,9 @@
       <example sent_eng="There's an easy, albeit expensive way of getting in." sent_cat="Hi ha una manera fàcil, tot i que cara, d'entrar-hi." />
     </e>
     <e done="yes" src="" def_eng="At the same time." def_cat="En el mateix instant." type="word">
-      <eng class="conj" tags="AU UK">whilst</eng>
-      <eng class="conj">as</eng>
-      <eng class="conj">while</eng>
+      <eng class="conj" tags="AU UK" ipa_uk="waɪlst" ipa_us="waɪlst">whilst</eng>
+      <eng class="conj" ipa_uk="əz, æz" ipa_us="əz, æz">as</eng>
+      <eng class="conj" ipa_uk="ʍaɪl, waɪl" ipa_us="ʍaɪl, waɪl">while</eng>
       <cat class="conj">mentre</cat>
       <cat class="conj">alhora que</cat>
       <cat class="conj">al mateix temps que</cat>
@@ -98,37 +98,37 @@
       <example sent_eng="She left while I slept." sent_cat="Se'n va anar mentre jo dormia." />
     </e>
     <e done="yes" src="" def_eng="Conjunction denoting contrast." def_cat="Conjunció que denota contrast." type="word">
-      <eng class="conj">whereas</eng>
-      <eng class="conj">while</eng>
-      <eng class="conj" tags="AU UK">whilst</eng>
+      <eng class="conj" ipa_uk="wɛəɹˈaz, wəˈɹaz" ipa_us="(h)wɛɹˈæz">whereas</eng>
+      <eng class="conj" ipa_uk="ʍaɪl, waɪl" ipa_us="ʍaɪl, waɪl">while</eng>
+      <eng class="conj" tags="AU UK" ipa_uk="waɪlst" ipa_us="waɪlst">whilst</eng>
       <cat class="conj">mentre que</cat>
       <cat class="conj">però</cat>
       <example sent_eng="He did great, whereas we failed." sent_cat="Ell ho va fer genial, però nosaltres vam fracassar." />
       <example sent_eng="It is easy for the teacher, while impossible for us." sent_cat="És fàcil per al mestre, però impossible per a nosaltres." />
     </e>
     <e done="yes" src="" def_eng="In proportion." def_cat="A proporció de." type="word">
-      <eng class="conj">as</eng>
+      <eng class="conj" ipa_uk="əz, æz" ipa_us="əz, æz">as</eng>
       <cat class="conj">a mesura que</cat>
       <example sent_eng="As the year goes, you will earn more money." sent_cat="A mesura que l'any avanci, guanyaràs més diners." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">after</eng>
-      <eng class="conj">once</eng>
-      <eng class="conj">when</eng>
+      <eng class="conj" ipa_uk="ˈɑːftə" ipa_us="ˈæftəɹ">after</eng>
+      <eng class="conj" ipa_uk="wʌn(t)s, wɒn(t)s" ipa_us="wʌn(t)s">once</eng>
+      <eng class="conj" ipa_uk="ˈwɛn, ˈwɪn" ipa_us="ˈwɛn, ˈwɪn">when</eng>
       <cat class="conj">després que</cat>
-      <cat class="conj">un cop</cat>
       <cat class="conj">una vegada que</cat>
       <cat class="conj">una vegada</cat>
-      <cat class="conj" tags="antic">pus</cat>
+      <cat class="conj">una volta</cat>
+      <cat class="conj">un cop</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">when</eng>
+      <eng class="conj" ipa_uk="ˈwɛn, ˈwɪn" ipa_us="ˈwɛn, ˈwɪn">when</eng>
       <cat class="conj">quan</cat>
       <cat class="conj">a l'hora de</cat>
       <example sent_eng="When cleaning the product, use a damp cloth." sent_cat="A l'hora de netejar el producte, feu servir un drap humit." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">before</eng>
+      <eng class="conj" ipa_uk="bɪˈfɔː" ipa_us="bɪˈfoɹ, biˈfoɹ">before</eng>
       <cat class="conj">abans que</cat>
     </e>
     <e done="yes" src="" type="word">
@@ -136,7 +136,7 @@
       <eng class="conj">in order to</eng>
       <eng class="conj">so as to</eng>
       <eng class="conj">so that</eng>
-      <eng class="conj">so</eng>
+      <eng class="conj" ipa_uk="səʊ" ipa_us="soʊ">so</eng>
       <cat class="conj">a fi de</cat>
       <cat class="conj">a fi que</cat>
       <cat class="conj">de manera que</cat>
@@ -157,30 +157,30 @@
       <cat class="conj">i no obstant això</cat>
     </e>
     <e done="yes" src="" def_eng="Conjunction marking doubt between possibilities." def_cat="Conjunció que denota dubte entre possibilitats." type="word">
-      <eng class="conj">whether</eng>
+      <eng class="conj" ipa_uk="ˈwɛðə(ɹ), ˈʍɛðə(ɹ)" ipa_us="ˈwɛðə(ɹ), ˈʍɛðə(ɹ)">whether</eng>
       <cat class="conj">si</cat>
       <example sent_eng="I don't know how I won, whether by skill or by luck." sent_cat="No sé com vaig guanyar, si per habilitat o per sort." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">if</eng>
+      <eng class="conj" ipa_uk="ɪf, ɪv" ipa_us="ɪf, ɪv">if</eng>
       <cat class="conj">si</cat>
     </e>
     <e done="yes" src="" def_eng="Conjunction marking alternative." def_cat="Conjunció que marca alternativa." type="word">
       <eng class="conj">be it</eng>
       <eng class="conj">whether it be</eng>
-      <eng class="conj">whether</eng>
+      <eng class="conj" ipa_uk="ˈwɛðə(ɹ), ˈʍɛðə(ɹ)" ipa_us="ˈwɛðə(ɹ), ˈʍɛðə(ɹ)">whether</eng>
       <cat class="conj">sia</cat>
       <cat class="conj">tant si</cat>
       <example sent_eng="Please notify me in advance, whether you come or not." sent_cat="Aviseu-me amb antelació, si us plau, tant si veniu com si no." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">and</eng>
+      <eng class="conj" ipa_uk="ˈænd" ipa_us="ˈænd">and</eng>
       <eng class="conj">&amp;</eng>
       <eng class="conj">both ... and</eng>
-      <eng class="conj">as well as</eng>
+      <eng class="conj" ipa_uk="əz ˈwɛl æz, əz ˈwɛl əz" ipa_us="əz ˈwɛl æz, əz ˈwɛl əz">as well as</eng>
       <eng class="conj">in addition to</eng>
-      <eng class="conj">plus</eng>
-      <eng class="conj">together with</eng>
+      <eng class="conj" ipa_uk="ˈplʌs" ipa_us="ˈplʌs">plus</eng>
+      <eng class="conj" ipa_uk="tʊˈɡɛðə(ɹ)wɪð" ipa_us="tʊˈɡɛðɚ wɪθ">together with</eng>
       <cat class="conj">i</cat>
       <cat class="conj">així com</cat>
       <cat class="conj">tant ... com</cat>
@@ -189,7 +189,7 @@
       <example sent_eng="I want both coffee and tea." sent_cat="Vull tant cafè com te." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">or</eng>
+      <eng class="conj" ipa_uk="ɔː(ɹ)" ipa_us="oɹ">or</eng>
       <cat class="conj">o</cat>
       <cat class="conj">o bé</cat>
       <cat class="conj">bé</cat>
@@ -199,12 +199,12 @@
       <cat class="conj">a part del fet que</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj" remark="before the first term of a series">neither</eng>
-      <eng class="conj" remark="before terms which are not the first one of a series">nor</eng>
+      <eng class="conj" remark="before the first term of a series" ipa_uk="ˈnaɪðə, ˈniːðə" ipa_us="ˈnaɪðɚ, ˈniðɚ">neither</eng>
+      <eng class="conj" remark="before terms which are not the first one of a series" ipa_uk="nɔː" ipa_us="nɔɹ">nor</eng>
       <cat class="conj">ni</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">as if</eng>
+      <eng class="conj" ipa_uk="ˌæz‿ˈɪf" ipa_us="ˌæz‿ˈɪf">as if</eng>
       <cat class="conj">com si</cat>
     </e>
     <e done="yes" src="" type="word" def_cat="Amb la condició que.">
@@ -212,7 +212,7 @@
       <eng class="conj">on condition that</eng>
       <eng class="conj">on the condition that</eng>
       <eng class="conj">provided that</eng>
-      <eng class="conj">provided</eng>
+      <eng class="conj" ipa_uk="pɹəˈvaɪdɪd" ipa_us="pɹəˈvaɪdɪd">provided</eng>
       <cat class="conj">a condició que</cat>
       <cat class="conj">amb la condició que</cat>
       <cat class="conj">mentre</cat>
@@ -220,11 +220,11 @@
       <cat class="conj">si</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">as though</eng>
+      <eng class="conj" ipa_uk="əzˈðəʊ">as though</eng>
       <cat class="conj">com si</cat>
     </e>
     <e done="yes" src="" def_eng="In a certain manner, according to someone or something." def_cat="D'una manera determinada, d'acord amb algú o alguna cosa." type="word">
-      <eng class="conj">as</eng>
+      <eng class="conj" ipa_uk="əz, æz" ipa_us="əz, æz">as</eng>
       <cat class="conj">segons</cat>
       <cat class="conj">tal com</cat>
       <example sent_eng="I danced as you taught me." sent_cat="Vaig ballar tal com em vas ensenyar." />
@@ -238,8 +238,8 @@
     </e>
     <e done="yes" src="" def_cat="En cas contrari." type="word">
       <eng class="conj">or else</eng>
-      <eng class="conj">else</eng>
-      <eng class="conj">otherwise</eng>
+      <eng class="conj" ipa_uk="ɛls" ipa_us="ɛls">else</eng>
+      <eng class="conj" ipa_uk="ˈʌðəˌwaɪz" ipa_us="ˈʌðɚˌwaɪz">otherwise</eng>
       <cat class="conj">altrament</cat>
       <cat class="conj">d'altra banda</cat>
       <cat class="conj">d'altra manera</cat>
@@ -247,7 +247,7 @@
       <cat class="conj">o bé</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">in case</eng>
+      <eng class="conj" ipa_uk="ɪn ˈkeɪs" ipa_us="ɪn ˈkeɪs">in case</eng>
       <cat class="conj">per si</cat>
     </e>
     <e done="yes" src="" type="word">
@@ -255,33 +255,33 @@
       <cat class="conj">pot ser que</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">since</eng>
+      <eng class="conj" ipa_uk="sɪn(t)s" ipa_us="sɪn(t)s">since</eng>
       <cat class="conj">d'ençà que</cat>
       <cat class="conj">des que</cat>
       <example sent_eng="Since we lost that match." sent_cat="Des que vam perdre aquell partit." />
       <example sent_eng="She has done a lot since she became president." sent_cat="Ha fet moltes coses d'ençà que va esdevenir presidenta." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">until</eng>
-      <eng class="conj" tags="colloquial">til</eng>
-      <eng class="conj" tags="colloquial">till</eng>
+      <eng class="conj" ipa_uk="ˈʌntəl" ipa_us="ʌnˈtɪl, ənˈtɪl">until</eng>
+      <eng class="conj" tags="colloquial" ipa_uk="tɪl" ipa_us="tɪl">til</eng>
+      <eng class="conj" tags="colloquial" ipa_uk="tɪl" ipa_us="tɪl">till</eng>
       <cat class="conj">fins que</cat>
       <cat class="conj">mentre no</cat>
       <example sent_eng="We will stay here until we reach a deal." sent_cat="Ens quedarem aquí fins que arribem a un acord." />
       <example sent_eng="I will love you til you betray me." sent_cat="T'estimaré mentre no em traeixis." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">than</eng>
+      <eng class="conj" ipa_uk="ðæn, ðɛn" ipa_us="ðæn, ðɛn">than</eng>
       <cat class="conj">que</cat>
       <example sent_eng="She is taller than I am." sent_cat="És més alta que jo." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">that</eng>
+      <eng class="conj" ipa_uk="ðət, ðæt" ipa_us="ðət, ðæt">that</eng>
       <cat class="conj">que</cat>
       <example sent_eng="I believe that he is lying to us." sent_cat="Crec que ens menteix." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="conj">whenever</eng>
+      <eng class="conj" ipa_uk="wəˈnɛvə, wɛnˈɛvə" ipa_us="wəˈnɛvɚ, hwəˈnɛvɚ">whenever</eng>
       <cat class="conj">quan sigui que</cat>
     </e>
     <e done="yes" src="" type="word">

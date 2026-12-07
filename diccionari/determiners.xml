@@ -2,7 +2,7 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e done="yes" src="" type="word" def_eng="Small number, more than two." def_cat="Petit nombre indeterminat, més de dos.">
-      <eng class="det">a few</eng>
+      <eng class="det" ipa_uk="ə ˈfjuː" ipa_us="ə ˈfjuː">a few</eng>
       <eng class="det">not a lot of</eng>
       <cat class="det" feminine="unes poques">uns pocs</cat>
       <cat class="det" feminine="unes quantes">uns quants</cat>
@@ -10,8 +10,8 @@
       <example sent_eng="We discussed a few things." sent_cat="Vam parlar de quatre coses." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">several</eng>
-      <eng class="det">various</eng>
+      <eng class="det" ipa_uk="ˈsɛv(ə)ɹəl" ipa_us="ˈsɛv(ə)ɹəl">several</eng>
+      <eng class="det" ipa_uk="ˈvɛəɹiəs" ipa_us="ˈvɛəɹiəs, ˈvæɹiəs">various</eng>
       <cat class="det" feminine="diverses">diversos</cat>
       <cat class="det" feminine="unes quantes">uns quants</cat>
       <example sent_eng="several people" sent_cat="diverses persones" />
@@ -21,7 +21,7 @@
       <eng class="det">a bit of</eng>
       <eng class="det">a dab of</eng>
       <eng class="det">a little of</eng>
-      <eng class="det">some</eng>
+      <eng class="det" ipa_uk="sʌm" ipa_us="sʌm">some</eng>
       <cat class="det">una mica de</cat>
     </e>
     <e done="yes" src="" type="word">
@@ -33,8 +33,8 @@
       <cat class="det">una pila de</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">a</eng>
-      <eng class="det" remark="before a vowel sound">an</eng>
+      <eng class="det" ipa_uk="eɪ̯" ipa_us="eɪ̯">a</eng>
+      <eng class="det" remark="before a vowel sound" ipa_uk="ˈæn" ipa_us="ˈæn">an</eng>
       <eng class="det" no_lemma="yes">a single</eng>
       <cat class="det" feminine="una">un</cat>
       <example sent_eng="She lives with a cat." sent_cat="Viu amb un gat." />
@@ -42,41 +42,41 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="det" after="plural noun">all the</eng>
-      <eng class="det" after="plural noun">all</eng>
+      <eng class="det" after="plural noun" ipa_uk="ɔːl" ipa_us="ɔl, ɑl">all</eng>
       <cat class="det" feminine="totes les">tots els</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="det" after="singular noun">all the</eng>
-      <eng class="det" after="singular noun">all</eng>
+      <eng class="det" after="singular noun" ipa_uk="ɔːl" ipa_us="ɔl, ɑl">all</eng>
       <cat class="det" feminine="tota la">tot el</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">another</eng>
+      <eng class="det" ipa_uk="əˈnʌðə(ɹ), ænˈʌðə(ɹ)" ipa_us="əˈnʌðə(ɹ), ænˈʌðə(ɹ)">another</eng>
       <cat class="det" feminine="una altra">un altre</cat>
     </e>
     <e done="yes" src="" type="word" def_eng="At least one, in interrogative sentences." def_cat="Com a mínim un, en oracions interrogatives.">
-      <eng class="det">any</eng>
-      <eng class="det" tags="rare">either</eng>
+      <eng class="det" ipa_uk="ɛni" ipa_us="ɛni">any</eng>
+      <eng class="det" tags="rare" ipa_uk="ˈaɪðə, ˈiːðə" ipa_us="ˈaɪðɚ, ˈiðɚ">either</eng>
       <cat class="det" feminine="alguna">algun</cat>
       <cat class="det">cap</cat>
       <cat class="det">qualque</cat>
       <example sent_eng="Are there any questions?" sent_cat="Teniu cap pregunta?" />
     </e>
     <e done="yes" src="" def_eng="First person singular possessive." def_cat="Possessiu de primera persona singular." type="word">
-      <eng class="det">my</eng>
+      <eng class="det" ipa_uk="mɪ, mi" ipa_us="mɪ, mi">my</eng>
       <cat class="det" feminine="la meva">el meu</cat>
       <cat class="det" feminine="la meua" tags="valencià">el meu</cat>
       <cat class="det">mon</cat>
     </e>
     <e done="yes" src="" def_eng="Second person singular possessive." def_cat="Possessiu de segona persona singular." type="word">
-      <eng class="det">your</eng>
-      <eng class="det" tags="old literary">thy</eng>
+      <eng class="det" ipa_uk="jɔː(ɹ), jo(ː)ɹ" ipa_us="jɔɹ, jʊɹ">your</eng>
+      <eng class="det" tags="old literary" ipa_uk="ˈðaɪ̯" ipa_us="ˈðaɪ̯">thy</eng>
       <cat class="det" feminine="la teva">el teu</cat>
       <cat class="det" feminine="la teua" tags="valencià">el teu</cat>
       <cat class="det">ton</cat>
     </e>
     <e done="yes" src="" def_eng="Formal second person singular possessive." def_cat="Possessiu formal de segona persona singular." type="word">
-      <eng class="det">your</eng>
+      <eng class="det" ipa_uk="jɔː(ɹ), jo(ː)ɹ" ipa_us="jɔɹ, jʊɹ">your</eng>
       <cat class="det" feminine="la seva">el seu</cat>
       <cat class="det" feminine="la seua" tags="valencià">el seu</cat>
       <cat class="det" feminine="sa">son</cat>
@@ -85,33 +85,33 @@
       <example sent_eng="Please look after your belongings." sent_cat="Tingueu cura dels vostres objectes personals." />
     </e>
     <e done="yes" src="" def_eng="Third person singular possessive." def_cat="Possessiu de tercera persona singular." type="word">
-      <eng class="det">his</eng>
-      <eng class="det">her</eng>
-      <eng class="det">its</eng>
-      <eng class="det">their</eng>
+      <eng class="det" ipa_uk="ɪz/ [ɪ̈z], əz" ipa_us="ɪz/ [ɪ̈z], əz">his</eng>
+      <eng class="det" ipa_uk="ˈhɜː, ɜː" ipa_us="ˈhɝ, ˈhɚ">her</eng>
+      <eng class="det" ipa_uk="ɪts" ipa_us="ɪts">its</eng>
+      <eng class="det" ipa_uk="ðɛə" ipa_us="ðɛɚ">their</eng>
       <cat class="det" feminine="la seva">el seu</cat>
       <cat class="det" feminine="la seua" tags="valencià">el seu</cat>
       <cat class="det" feminine="sa">son</cat>
       <example sent_eng="These are David and his sister Andrea." sent_cat="Aquests són en David i la seva germana Andrea." />
     </e>
     <e done="yes" src="" def_eng="First person plural possessive." def_cat="Possessiu de primera persona plural." type="word">
-      <eng class="det">our</eng>
+      <eng class="det" ipa_uk="ˈaʊə(ɹ), ɑː(ɹ)" ipa_us="ˈaʊə(ɹ), ɑː(ɹ)">our</eng>
       <cat class="det" feminine="la nostra">el nostre</cat>
     </e>
     <e done="yes" src="" def_eng="Second person plural possessive." def_cat="Possessiu de segona persona plural." type="word">
-      <eng class="det">your</eng>
+      <eng class="det" ipa_uk="jɔː(ɹ), jo(ː)ɹ" ipa_us="jɔɹ, jʊɹ">your</eng>
       <cat class="det" feminine="la vostra">el vostre</cat>
     </e>
     <e done="yes" src="" def_eng="Third person plural possessive." def_cat="Possessiu de tercera persona plural." type="word">
-      <eng class="det">their</eng>
+      <eng class="det" ipa_uk="ðɛə" ipa_us="ðɛɚ">their</eng>
       <cat class="det" feminine="la seva">el seu</cat>
       <cat class="det" feminine="la seua" tags="valencià">el seu</cat>
       <cat class="det" feminine="sa">son</cat>
       <cat class="det" tags="formal">llur</cat>
     </e>
     <e done="yes" src="" def_eng="Zero, not even one." def_cat="Zero, ni tan sols un." type="word">
-      <eng class="det" remark="in a negative clause">any</eng>
-      <eng class="det">no</eng>
+      <eng class="det" remark="in a negative clause" ipa_uk="ɛni" ipa_us="ɛni">any</eng>
+      <eng class="det" ipa_uk="nəʊ" ipa_us="noʊ">no</eng>
       <eng class="det">not a single</eng>
       <cat class="det">cap</cat>
       <cat class="det">gens de</cat>
@@ -120,7 +120,7 @@
       <example sent_eng="There is no supermarket in the area." sent_cat="No hi ha ni un sol supermercat a la zona." />
     </e>
     <e done="yes" src="" def_eng="One, no matter what kind." def_cat="Un, no importa quin." type="word">
-      <eng class="det">any</eng>
+      <eng class="det" ipa_uk="ɛni" ipa_us="ɛni">any</eng>
       <cat class="det" plural="qualssevol">qualsevol</cat>
       <cat class="pron" plural="qualssevol">qualsevol</cat>
       <cat class="det" plural="qualssevulla" tags="antic">qualsevulla</cat>
@@ -132,15 +132,15 @@
       <cat class="det" feminine="totes les">tots els</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">both</eng>
+      <eng class="det" ipa_uk="boʊθ, bəʊθ" ipa_us="boʊθ, bəʊθ">both</eng>
       <cat class="det" feminine="totes dues">tots dos</cat>
       <cat class="det" feminine="les dues">els dos</cat>
       <cat class="det" feminine="ambdues">ambdós</cat>
       <cat class="det" feminine="tant l'una com l'altra">tant l'un com l'altre</cat>
     </e>
     <e done="yes" src="" def_eng="One for each." def_cat="Un per a cadascun." type="word">
-      <eng class="det">both</eng>
-      <eng class="det">each</eng>
+      <eng class="det" ipa_uk="boʊθ, bəʊθ" ipa_us="boʊθ, bəʊθ">both</eng>
+      <eng class="det" ipa_uk="iːt͡ʃ" ipa_us="it͡ʃ">each</eng>
       <cat class="det">sengles</cat>
       <example sent_eng="Each member of the public was given a book." sent_cat="Obsequiaren el públic amb sengles llibres." />
     </e>
@@ -150,15 +150,15 @@
       <cat class="det" feminine="cadascuna de">cadascun de</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">all</eng>
-      <eng class="det">each</eng>
-      <eng class="det">every</eng>
+      <eng class="det" ipa_uk="ɔːl" ipa_us="ɔl, ɑl">all</eng>
+      <eng class="det" ipa_uk="iːt͡ʃ" ipa_us="it͡ʃ">each</eng>
+      <eng class="det" ipa_uk="ˈɛv(ə)ɹi" ipa_us="ˈɛv(ə)ɹi">every</eng>
       <cat class="det">cada</cat>
       <cat class="det" feminine="totes les">tots els</cat>
       <cat class="det" feminine="tota">tot</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">either</eng>
+      <eng class="det" ipa_uk="ˈaɪðə, ˈiːðə" ipa_us="ˈaɪðɚ, ˈiðɚ">either</eng>
       <cat class="det" plural="qualssevol">qualsevol</cat>
       <cat class="pron" plural="qualssevol">qualsevol</cat>
       <cat class="det" plural="qualssevulla" tags="antic">qualsevulla</cat>
@@ -166,11 +166,11 @@
       <example sent_eng="Either option looks good." sent_cat="Qualsevol de les opcions em sembla bé." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">every</eng>
+      <eng class="det" ipa_uk="ˈɛv(ə)ɹi" ipa_us="ˈɛv(ə)ɹi">every</eng>
       <cat class="det" feminine="totes les">tots els</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">the</eng>
+      <eng class="det" ipa_uk="ðə, ði/ [ðɪj]" ipa_us="ðə, ði/ [ðɪj]">the</eng>
       <cat class="det" feminine="la">el</cat>
       <cat class="det">l'</cat>
       <cat class="det" tags="antic dialectal">lo</cat>
@@ -186,7 +186,7 @@
       <example sent_eng="Clara and John are already here." sent_cat="Na Clara i en John ja han arribat." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">few</eng>
+      <eng class="det" ipa_uk="fjuː" ipa_us="fjuː">few</eng>
       <eng class="det">not many</eng>
       <cat class="det" feminine="poques">pocs</cat>
       <cat class="det">no gaires</cat>
@@ -197,19 +197,19 @@
       <cat class="det" feminine="l'última">l'últim</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">little</eng>
+      <eng class="det" ipa_uk="ˈlɪtl̩" ipa_us="ˈlɪtl̩">little</eng>
       <eng class="det">not much</eng>
       <cat class="det">poc</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">many</eng>
+      <eng class="det" ipa_uk="ˈmɛni" ipa_us="ˈmɛni">many</eng>
       <eng class="det">a lot of</eng>
       <cat class="det" feminine="moltes">molts</cat>
       <cat class="det">força</cat>
       <example sent_eng="Many houses were affected by the earthquake." sent_cat="El terratrèmol va afectar força cases." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">much</eng>
+      <eng class="det" ipa_uk="mʌt͡ʃ" ipa_us="mʌt͡ʃ">much</eng>
       <eng class="det">a lot of</eng>
       <cat class="det" feminine="molta">molt</cat>
       <cat class="det">força</cat>
@@ -217,12 +217,12 @@
       <example sent_eng="After much discussion, we came to an agreement." sent_cat="Després de molta discussió, ens vam posar d'acord." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">many</eng>
+      <eng class="det" ipa_uk="ˈmɛni" ipa_us="ˈmɛni">many</eng>
       <cat class="det">gaires</cat>
       <example sent_eng="There aren't many bikes as cool as this one." sent_cat="No hi ha gaires bicicletes tan ben parides com aquesta." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">much</eng>
+      <eng class="det" ipa_uk="mʌt͡ʃ" ipa_us="mʌt͡ʃ">much</eng>
       <cat class="det">gaire</cat>
       <example sent_eng="There is not much chocolate left." sent_cat="No queda gaire xocolata." />
     </e>
@@ -232,7 +232,7 @@
       <example sent_cat="massa persones" sent_eng="too many people" />
     </e>
     <e done="yes" src="" type="word">
-      <eng remark="before uncountable nouns" class="det">too much</eng>
+      <eng remark="before uncountable nouns" class="det" ipa_uk="tu ˈmʌt͡ʃ" ipa_us="tu ˈmʌt͡ʃ">too much</eng>
       <cat class="det">massa</cat>
       <example sent_cat="massa soroll" sent_eng="too much noise" />
     </e>
@@ -242,16 +242,16 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="det">most of the</eng>
-      <eng class="det">most</eng>
+      <eng class="det" ipa_uk="ˈməʊst" ipa_us="ˈmoʊst">most</eng>
       <cat class="det">la majoria de</cat>
       <example sent_eng="Most orange cats are male." sent_cat="La majoria de gats rossos són mascles." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">other</eng>
+      <eng class="det" ipa_uk="ˈʌðə" ipa_us="ˈʌðɚ">other</eng>
       <cat class="det">altres</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">another</eng>
+      <eng class="det" ipa_uk="əˈnʌðə(ɹ), ænˈʌðə(ɹ)" ipa_us="əˈnʌðə(ɹ), ænˈʌðə(ɹ)">another</eng>
       <cat class="det" feminine="una altra">un altre</cat>
     </e>
     <e done="yes" src="" type="word">
@@ -259,37 +259,37 @@
       <cat class="det" feminine="la mateixa">el mateix</cat>
     </e>
     <e done="yes" src="" type="word" def_eng="A certain, unspecified or unknown." def_cat="Determinat, no especificat o desconegut.">
-      <eng class="det">some</eng>
+      <eng class="det" ipa_uk="sʌm" ipa_us="sʌm">some</eng>
       <cat class="det" feminine="alguna">algun</cat>
       <cat class="det" feminine="certa">cert</cat>
       <cat class="det" feminine="una">un</cat>
       <cat class="det">qualque</cat>
     </e>
     <e done="yes" src="" def_eng="Demonstrative denoting something close." type="word">
-      <eng class="det" plural="these">this</eng>
+      <eng class="det" plural="these" ipa_uk="ðɪs, ðəs" ipa_us="ðɪs, ðəs">this</eng>
       <cat class="det" feminine="aquesta">aquest</cat>
       <cat class="det" tags="valencià" feminine="esta">este</cat>
     </e>
     <e done="yes" src="" def_eng="Demonstrative denoting something remote from the speaker but close to the listener." type="word">
-      <eng class="det" plural="those">that</eng>
-      <eng class="det" plural="these">this</eng>
+      <eng class="det" plural="those" ipa_uk="ðət, ðæt" ipa_us="ðət, ðæt">that</eng>
+      <eng class="det" plural="these" ipa_uk="ðɪs, ðəs" ipa_us="ðɪs, ðəs">this</eng>
       <cat class="det" feminine="aqueixa">aqueix</cat>
       <cat class="det" feminine="eixa">eixe</cat>
     </e>
     <e done="yes" src="" def_eng="Demonstrative denoting something remote." type="word">
-      <eng class="det" plural="those">that</eng>
-      <eng class="det" tags="old">yonder</eng>
-      <eng class="det" tags="dialectal">them</eng>
+      <eng class="det" plural="those" ipa_uk="ðət, ðæt" ipa_us="ðət, ðæt">that</eng>
+      <eng class="det" tags="old" ipa_uk="ˈjɒndə(ɹ)" ipa_us="ˈjɑndəɹ">yonder</eng>
+      <eng class="det" tags="dialectal" ipa_uk="ˈðɛm" ipa_us="ˈðɛm">them</eng>
       <cat class="det" feminine="aquella">aquell</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">umpteen</eng>
+      <eng class="det" ipa_uk="ˈʌmptiːn" ipa_us="ˈəmpˈtin">umpteen</eng>
       <cat class="det" feminine="moltíssimes">moltíssims</cat>
       <cat class="det">un fotimer de</cat>
       <cat class="det">un munt de</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="det">whose</eng>
+      <eng class="det" ipa_uk="huːz" ipa_us="huːz">whose</eng>
       <cat class="pron">de qui</cat>
       <example sent_eng="Whose cat is this?" sent_cat="De qui és aquest gat?" />
       <example sent_eng="Whose suitcase is this?" sent_cat="De qui és aquesta maleta?" />

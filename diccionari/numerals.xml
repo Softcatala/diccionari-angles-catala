@@ -3,32 +3,32 @@
   <entries>
     <e done="yes" src="" type="word">
       <eng class="num">0</eng>
-      <eng class="num">zero</eng>
-      <eng class="num" tags="UK">nought</eng>
-      <eng class="num" remark="only verbally">oh</eng>
-      <eng class="num" remark="Used in sports scores.">nil</eng>
-      <eng class="num" tags="old">cipher</eng>
-      <eng class="num" tags="old">cypher</eng>
-      <eng class="num" tags="informal">zilch</eng>
-      <eng class="num" tags="slang">zip</eng>
+      <eng class="num" ipa_uk="ˈzɪəɹəʊ, ˈzɪɹəʊ" ipa_us="ˈzɪɹoʊ, ˈziɹoʊ">zero</eng>
+      <eng class="num" tags="UK" ipa_uk="nɔːt" ipa_us="nɔt">nought</eng>
+      <eng class="num" remark="only verbally" ipa_uk="əʊ" ipa_us="oʊ">oh</eng>
+      <eng class="num" remark="Used in sports scores." ipa_uk="nɪl" ipa_us="nɪl">nil</eng>
+      <eng class="num" tags="old" ipa_uk="ˈsaɪfə" ipa_us="ˈsaɪfɝ">cipher</eng>
+      <eng class="num" tags="old" ipa_us="ˈsaɪfɝ">cypher</eng>
+      <eng class="num" tags="informal" ipa_uk="zɪlt͡ʃ" ipa_us="zɪlt͡ʃ">zilch</eng>
+      <eng class="num" tags="slang" ipa_uk="zɪp" ipa_us="zɪp">zip</eng>
       <cat class="num">0</cat>
       <cat class="num">zero</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="num">1</eng>
-      <eng class="num" tags="Roman">I</eng>
-      <eng class="num">one</eng>
-      <eng class="num">unity</eng>
+      <eng class="num" ipa_uk="wʌn, wan" ipa_us="wʌn, wan">1</eng>
+      <eng class="num" tags="Roman" ipa_uk="aɪ" ipa_us="aɪ">I</eng>
+      <eng class="num" ipa_uk="wʌn" ipa_us="wʌn">one</eng>
+      <eng class="num" ipa_uk="ˈjuːnɪti, -nə-" ipa_us="ˈjunɪti, -nə-">unity</eng>
       <cat class="num">1</cat>
       <cat class="num" tags="romà">I</cat>
       <cat class="num">u</cat>
       <cat class="num" feminine="una">un</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="num">2</eng>
+      <eng class="num" ipa_uk="tuː, tə" ipa_us="tuː, tə">2</eng>
       <eng class="num" tags="Roman">II</eng>
-      <eng class="num">two</eng>
-      <eng class="num">deuce</eng>
+      <eng class="num" ipa_us="tu">two</eng>
+      <eng class="num" ipa_uk="djuːs" ipa_us="dus">deuce</eng>
       <cat class="num">2</cat>
       <cat class="num" tags="romà">II</cat>
       <cat class="num" feminine="dues">dos</cat>
@@ -36,34 +36,34 @@
     <e done="yes" src="" type="word">
       <eng class="num">3</eng>
       <eng class="num" tags="Roman">III</eng>
-      <eng class="num">three</eng>
+      <eng class="num" ipa_uk="θɹiː" ipa_us="θɹiː">three</eng>
       <cat class="num">3</cat>
       <cat class="num" tags="romà">III</cat>
       <cat class="num">tres</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">4</eng>
-      <eng class="num" tags="Roman">IV</eng>
-      <eng class="num">four</eng>
+      <eng class="num" tags="Roman" ipa_uk="ˌaɪ ˈviː" ipa_us="ˌaɪ ˈviː">IV</eng>
+      <eng class="num" ipa_uk="foɹ" ipa_us="foɹ">four</eng>
       <cat class="num">4</cat>
       <cat class="num" tags="romà">IV</cat>
       <cat class="num">quatre</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">5</eng>
-      <eng class="num" tags="Roman">V</eng>
-      <eng class="num">five</eng>
+      <eng class="num" tags="Roman" ipa_uk="viː" ipa_us="viː">V</eng>
+      <eng class="num" ipa_uk="ˈfaɪ̯v, ˈfaj(ʋ)" ipa_us="ˈfaɪ̯v, ˈfaj(ʋ)">five</eng>
       <cat class="num">5</cat>
       <cat class="num" tags="romà">V</cat>
       <cat class="num">cinc</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">6</eng>
-      <eng class="num" tags="Roman">VI</eng>
-      <eng class="num">six</eng>
+      <eng class="num" tags="Roman" ipa_uk="ˌviː ˈaɪ" ipa_us="ˌviː ˈaɪ">VI</eng>
+      <eng class="num" ipa_uk="sɪks" ipa_us="sɪks">six</eng>
       <eng class="n">half a dozen</eng>
       <eng class="n">half dozen</eng>
-      <eng class="n">half-dozen</eng>
+      <eng class="n" ipa_us="ˈhæfˌdəzən">half-dozen</eng>
       <cat class="num">6</cat>
       <cat class="num" tags="romà">VI</cat>
       <cat class="num">sis</cat>
@@ -72,15 +72,15 @@
     <e done="yes" src="" type="word">
       <eng class="num">7</eng>
       <eng class="num" tags="Roman">VII</eng>
-      <eng class="num">seven</eng>
+      <eng class="num" ipa_uk="ˈsɛvən" ipa_us="ˈsɛvən">seven</eng>
       <cat class="num">7</cat>
       <cat class="num" tags="romà">VII</cat>
       <cat class="num">set</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="num">8</eng>
+      <eng class="num" ipa_uk="eɪt" ipa_us="eɪt">8</eng>
       <eng class="num" tags="Roman">VIII</eng>
-      <eng class="num">eight</eng>
+      <eng class="num" ipa_uk="eɪt" ipa_us="eɪt">eight</eng>
       <cat class="num">8</cat>
       <cat class="num" tags="romà">VIII</cat>
       <cat class="num">vuit</cat>
@@ -89,27 +89,27 @@
     <e done="yes" src="" type="word">
       <eng class="num">9</eng>
       <eng class="num" tags="Roman">IX</eng>
-      <eng class="num">nine</eng>
-      <eng class="num" remark="ICAO spelling alphabet">niner</eng>
-      <eng class="num" tags="old">ennead</eng>
+      <eng class="num" ipa_uk="naɪn" ipa_us="naɪn">nine</eng>
+      <eng class="num" remark="ICAO spelling alphabet" ipa_uk="ˈnaɪnə(ɹ)" ipa_us="ˈnaɪnə(ɹ)">niner</eng>
+      <eng class="num" tags="old" ipa_uk="ˈɛnɪad" ipa_us="ˈɛnɪad">ennead</eng>
       <cat class="num">9</cat>
       <cat class="num" tags="romà">IX</cat>
       <cat class="num">nou</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">10</eng>
-      <eng class="num" tags="Roman">X</eng>
-      <eng class="num">ten</eng>
-      <eng class="num">tenner</eng>
-      <eng class="n">decade</eng>
+      <eng class="num" tags="Roman" ipa_uk="ks, ɡz" ipa_us="ks, ɡz">X</eng>
+      <eng class="num" ipa_uk="tɛn" ipa_us="tɛn">ten</eng>
+      <eng class="num" ipa_uk="ˈtɛnə(ɹ)" ipa_us="ˈtɛnɝ">tenner</eng>
+      <eng class="n" ipa_uk="ˈdɛkeɪd, ˈdɛkəd" ipa_us="ˈdɛkeɪd, dəˈkeɪd">decade</eng>
       <cat class="num">10</cat>
       <cat class="num" tags="romà">X</cat>
       <cat class="num">deu</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">11</eng>
-      <eng class="num" tags="Roman">XI</eng>
-      <eng class="num">eleven</eng>
+      <eng class="num" tags="Roman" ipa_uk="zaɪ, saɪ" ipa_us="zaɪ, saɪ">XI</eng>
+      <eng class="num" ipa_uk="ɪˈlɛvən" ipa_us="əˈlɛvən, i-">eleven</eng>
       <cat class="num">11</cat>
       <cat class="num" tags="romà">XI</cat>
       <cat class="num">onze</cat>
@@ -117,8 +117,8 @@
     <e done="yes" src="" type="word">
       <eng class="num">12</eng>
       <eng class="num" tags="Roman">XII</eng>
-      <eng class="num">twelve</eng>
-      <eng class="n">dozen</eng>
+      <eng class="num" ipa_uk="twɛlv" ipa_us="twɛlv">twelve</eng>
+      <eng class="n" ipa_uk="ˈdʌzən" ipa_us="ˈdʌzən">dozen</eng>
       <cat class="num">12</cat>
       <cat class="num" tags="romà">XII</cat>
       <cat class="num">dotze</cat>
@@ -127,8 +127,8 @@
     <e done="yes" src="" type="word">
       <eng class="num">13</eng>
       <eng class="num" tags="Roman">XIII</eng>
-      <eng class="num">thirteen</eng>
-      <eng class="n">baker's dozen</eng>
+      <eng class="num" ipa_uk="ˌθɜːˈtiːn, ˈθɜːtiːn" ipa_us="ˌθɝtˈtin, ˌθɝtin-">thirteen</eng>
+      <eng class="n" ipa_uk="ˌbeɪkəz ˈdʌzən" ipa_us="ˌbeɪkəɹz ˈdʌzən">baker's dozen</eng>
       <eng class="n">long dozen</eng>
       <cat class="num">13</cat>
       <cat class="num">tretze</cat>
@@ -137,7 +137,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">14</eng>
       <eng class="num" tags="Roman">XIV</eng>
-      <eng class="num">fourteen</eng>
+      <eng class="num" ipa_uk="ˈfɔːtiːn, ˌfɔːˈtiːn" ipa_us="ˈfɔɹtin, ˌfɔɹtˈtin">fourteen</eng>
       <cat class="num">14</cat>
       <cat class="num" tags="romà">XIV</cat>
       <cat class="num">catorze</cat>
@@ -145,7 +145,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">15</eng>
       <eng class="num" tags="Roman">XV</eng>
-      <eng class="num">fifteen</eng>
+      <eng class="num" ipa_uk="ˈfɪftiːn, fɪfˈtiːn" ipa_us="ˈfɪftiːn, fɪfˈtiːn">fifteen</eng>
       <cat class="num">15</cat>
       <cat class="num" tags="romà">XV</cat>
       <cat class="num">quinze</cat>
@@ -153,7 +153,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">16</eng>
       <eng class="num" tags="Roman">XVI</eng>
-      <eng class="num">sixteen</eng>
+      <eng class="num" ipa_uk="ˈsɪkstiːn, ˌsɪksˈtiːn" ipa_us="ˈsɪkstiːn, ˌsɪksˈtiːn">sixteen</eng>
       <cat class="num">16</cat>
       <cat class="num" tags="romà">XVI</cat>
       <cat class="num">setze</cat>
@@ -161,7 +161,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">17</eng>
       <eng class="num" tags="Roman">XVII</eng>
-      <eng class="num">seventeen</eng>
+      <eng class="num" ipa_uk="ˈsɛvəntiːn, ˌsɛvənˈtiːn" ipa_us="ˈsɛvəntiːn, ˌsɛvənˈtiːn">seventeen</eng>
       <cat class="num">17</cat>
       <cat class="num" tags="romà">XVII</cat>
       <cat class="num">disset</cat>
@@ -170,7 +170,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">18</eng>
       <eng class="num" tags="Roman">XVIII</eng>
-      <eng class="num">eighteen</eng>
+      <eng class="num" ipa_uk="ˈeɪtiːn, ˌeɪˈtiːn" ipa_us="ˈeɪ(t)tin, ˌeɪ(t)ˈtin">eighteen</eng>
       <cat class="num">18</cat>
       <cat class="num" tags="romà">XVIII</cat>
       <cat class="num">divuit</cat>
@@ -178,7 +178,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">19</eng>
-      <eng class="num">nineteen</eng>
+      <eng class="num" ipa_uk="ˈnaɪntiːn, naɪnˈtiːn" ipa_us="ˈnaɪnˌtin, ˌnaɪnˈtin">nineteen</eng>
       <cat class="num">19</cat>
       <cat class="num" tags="romà">XIX</cat>
       <cat class="num">dinou</cat>
@@ -187,7 +187,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">20</eng>
       <eng class="num" tags="Roman">XX</eng>
-      <eng class="num">twenty</eng>
+      <eng class="num" ipa_uk="ˈtwɛnti" ipa_us="ˈtwɛnti/ [-ɛɾ̃i], ˈtwɛni">twenty</eng>
       <cat class="num">20</cat>
       <cat class="num" tags="romà">XX</cat>
       <cat class="num">vint</cat>
@@ -196,7 +196,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">21</eng>
       <eng class="num" tags="Roman">XXI</eng>
-      <eng class="num">twenty-one</eng>
+      <eng class="num" ipa_uk="ˌtwɛntiˈwʌn, ˌtwɛntiˈwɒn" ipa_us="ˌtwɛntiˈwʌn, ˌtwɛntiˈwɒn">twenty-one</eng>
       <cat class="num">21</cat>
       <cat class="num" tags="romà">XXI</cat>
       <cat class="num">vint-i-u</cat>
@@ -205,7 +205,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">22</eng>
       <eng class="num" tags="Roman">XXII</eng>
-      <eng class="num">twenty-two</eng>
+      <eng class="num" ipa_uk="ˌtwɛntiˈtuː, ˌtwʌntiˈtu" ipa_us="ˌtwɛntiˈtuː, ˌtwʌntiˈtu">twenty-two</eng>
       <cat class="num">22</cat>
       <cat class="num" tags="romà">XXII</cat>
       <cat class="num" feminine="vint-i-dues">vint-i-dos</cat>
@@ -213,7 +213,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">23</eng>
       <eng class="num" tags="Roman">XXIII</eng>
-      <eng class="num">twenty-three</eng>
+      <eng class="num" ipa_uk="ˈtwɛntiˈθɹiː" ipa_us="ˈtwɛntiˈθɹiː">twenty-three</eng>
       <cat class="num">23</cat>
       <cat class="num" tags="romà">XXIII</cat>
       <cat class="num">vint-i-tres</cat>
@@ -221,7 +221,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">24</eng>
       <eng class="num" tags="Roman">XXIV</eng>
-      <eng class="num">twenty-four</eng>
+      <eng class="num" ipa_uk="ˌtwɛntiˈfɔː" ipa_us="ˌtwɛntiˈfɔɹ">twenty-four</eng>
       <eng class="n">two dozen</eng>
       <cat class="num">24</cat>
       <cat class="num" tags="romà">XXIV</cat>
@@ -230,7 +230,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">25</eng>
       <eng class="num" tags="Roman">XXV</eng>
-      <eng class="num">twenty-five</eng>
+      <eng class="num" ipa_uk="ˌtwɛntiˈfaɪv" ipa_us="ˌtwɛntiˈfaɪv">twenty-five</eng>
       <cat class="num">25</cat>
       <cat class="num" tags="romà">XXV</cat>
       <cat class="num">vint-i-cinc</cat>
@@ -238,7 +238,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">26</eng>
       <eng class="num" tags="Roman">XXVI</eng>
-      <eng class="num">twenty-six</eng>
+      <eng class="num" ipa_uk="ˌtwɛntiˈsɪks" ipa_us="ˌtwɛntiˈsɪks">twenty-six</eng>
       <cat class="num">26</cat>
       <cat class="num" tags="romà">XXVI</cat>
       <cat class="num">vint-i-sis</cat>
@@ -254,7 +254,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">28</eng>
       <eng class="num" tags="Roman">XXVIII</eng>
-      <eng class="num">twenty-eight</eng>
+      <eng class="num" ipa_uk="ˌtwɛntiˈeɪt" ipa_us="ˌtwɛntiˈeɪt">twenty-eight</eng>
       <cat class="num">28</cat>
       <cat class="num" tags="romà">XXVIII</cat>
       <cat class="num">vint-i-vuit</cat>
@@ -270,8 +270,8 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">30</eng>
-      <eng class="num" tags="Roman">XXX</eng>
-      <eng class="num">thirty</eng>
+      <eng class="num" tags="Roman" ipa_uk="ˌʔɛksʔɛksˈʔɛks, ˈtɹɪpəlˈʔɛks" ipa_us="ɛksɛksɛks, ˈtɹɪpəlˈɛks">XXX</eng>
+      <eng class="num" ipa_uk="ˈθɜːti" ipa_us="ˈθɝti">thirty</eng>
       <cat class="num">30</cat>
       <cat class="num" tags="romà">XXX</cat>
       <cat class="num">trenta</cat>
@@ -288,7 +288,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">32</eng>
       <eng class="num" tags="Roman">XXXII</eng>
-      <eng class="num">thirty-two</eng>
+      <eng class="num" ipa_uk="ˌθɜːtiˈtuː" ipa_us="ˌθɝtiˈtu">thirty-two</eng>
       <cat class="num">32</cat>
       <cat class="num" tags="romà">XXXII</cat>
       <cat class="num" feminine="trenta-dues">trenta-dos</cat>
@@ -312,7 +312,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">35</eng>
       <eng class="num" tags="Roman">XXXV</eng>
-      <eng class="num">thirty-five</eng>
+      <eng class="num" ipa_us="ˈθɝdiˌfaɪv">thirty-five</eng>
       <cat class="num">35</cat>
       <cat class="num" tags="romà">XXXV</cat>
       <cat class="num">trenta-cinc</cat>
@@ -320,7 +320,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">36</eng>
       <eng class="num" tags="Roman">XXXVI</eng>
-      <eng class="num">thirty-six</eng>
+      <eng class="num" ipa_uk="ˌθɜːtiˈsɪks" ipa_us="ˌθɝtiˈsɪks">thirty-six</eng>
       <cat class="num">36</cat>
       <cat class="num" tags="romà">XXXVI</cat>
       <cat class="num">trenta-sis</cat>
@@ -353,7 +353,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">40</eng>
       <eng class="num" tags="Roman">XL</eng>
-      <eng class="num">forty</eng>
+      <eng class="num" ipa_uk="ˈfɔːti" ipa_us="ˈfoɹti">forty</eng>
       <eng class="num" tags="old">twoscore</eng>
       <cat class="num">40</cat>
       <cat class="num" tags="romà">XL</cat>
@@ -362,7 +362,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">41</eng>
       <eng class="num" tags="Roman">XLI</eng>
-      <eng class="num">forty-one</eng>
+      <eng class="num" ipa_uk="ˈfɔːɹti wʌn" ipa_us="ˈfɔːɹti wʌn">forty-one</eng>
       <cat class="num">41</cat>
       <cat class="num" tags="romà">XLI</cat>
       <cat class="num">quaranta-u</cat>
@@ -371,7 +371,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">42</eng>
       <eng class="num" tags="Roman">XLII</eng>
-      <eng class="num">forty-two</eng>
+      <eng class="num" ipa_uk="ˈfɔːɹti tuː" ipa_us="ˈfɔːɹti tuː">forty-two</eng>
       <cat class="num">42</cat>
       <cat class="num" tags="romà">XLII</cat>
       <cat class="num" feminine="quaranta-dues">quaranta-dos</cat>
@@ -379,7 +379,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">43</eng>
       <eng class="num" tags="Roman">XLIII</eng>
-      <eng class="num">forty-three</eng>
+      <eng class="num" ipa_uk="ˈfɔːɹti θɹiː" ipa_us="ˈfɔːɹti θɹiː">forty-three</eng>
       <cat class="num">43</cat>
       <cat class="num" tags="romà">XLIII</cat>
       <cat class="num">quaranta-tres</cat>
@@ -395,7 +395,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">45</eng>
       <eng class="num" tags="Roman">XLV</eng>
-      <eng class="num">forty-five</eng>
+      <eng class="num" ipa_uk="ˌfɔːtiˈfaɪv" ipa_us="ˌfɔɹtiˈfaɪv">forty-five</eng>
       <cat class="num">45</cat>
       <cat class="num" tags="romà">XLV</cat>
       <cat class="num">quaranta-cinc</cat>
@@ -403,7 +403,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">46</eng>
       <eng class="num" tags="Roman">XLVI</eng>
-      <eng class="num">forty-six</eng>
+      <eng class="num" ipa_uk="ˈfɔːɹti sɪks" ipa_us="ˈfɔːɹti sɪks">forty-six</eng>
       <cat class="num">46</cat>
       <cat class="num" tags="romà">XLVI</cat>
       <cat class="num">quaranta-sis</cat>
@@ -411,7 +411,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">47</eng>
       <eng class="num" tags="Roman">XLVII</eng>
-      <eng class="num">forty-seven</eng>
+      <eng class="num" ipa_uk="ˈfɔːɹti ˈsɛvən" ipa_us="ˈfɔːɹti ˈsɛvən">forty-seven</eng>
       <cat class="num">47</cat>
       <cat class="num" tags="romà">XLVII</cat>
       <cat class="num">quaranta-set</cat>
@@ -419,7 +419,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">48</eng>
       <eng class="num" tags="Roman">XLVIII</eng>
-      <eng class="num">forty-eight</eng>
+      <eng class="num" ipa_us="fɔɹtɪ ɛɪːt">forty-eight</eng>
       <cat class="num">48</cat>
       <cat class="num" tags="romà">XLVIII</cat>
       <cat class="num">quaranta-vuit</cat>
@@ -428,23 +428,23 @@
     <e done="yes" src="" type="word">
       <eng class="num">49</eng>
       <eng class="num" tags="Roman">XLIX</eng>
-      <eng class="num">forty-nine</eng>
+      <eng class="num" ipa_uk="ˈfɔːɹti naɪn" ipa_us="ˈfɔːɹti naɪn">forty-nine</eng>
       <cat class="num">49</cat>
       <cat class="num" tags="romà">XLIX</cat>
       <cat class="num">quaranta-nou</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">50</eng>
-      <eng class="num" tags="Roman">L</eng>
-      <eng class="num">fifty</eng>
+      <eng class="num" tags="Roman" ipa_uk="ɛl" ipa_us="ɛl">L</eng>
+      <eng class="num" ipa_uk="ˈfɪfti" ipa_us="ˈfɪfti">fifty</eng>
       <cat class="num">50</cat>
       <cat class="num" tags="romà">L</cat>
       <cat class="num">cinquanta</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">51</eng>
-      <eng class="num" tags="Roman">LI</eng>
-      <eng class="num">fifty-one</eng>
+      <eng class="num" tags="Roman" ipa_uk="liː" ipa_us="liː">LI</eng>
+      <eng class="num" ipa_uk="ˌfɪfti wʌn" ipa_us="ˌfɪfti wʌn">fifty-one</eng>
       <cat class="num">51</cat>
       <cat class="num" tags="romà">LI</cat>
       <cat class="num">cinquanta-u</cat>
@@ -453,7 +453,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">52</eng>
       <eng class="num" tags="Roman">LII</eng>
-      <eng class="num">fifty-two</eng>
+      <eng class="num" ipa_uk="ˈfɪfti tuː" ipa_us="ˈfɪfti tuː">fifty-two</eng>
       <cat class="num">52</cat>
       <cat class="num" tags="romà">LII</cat>
       <cat class="num" feminine="cinquanta-dues">cinquanta-dos</cat>
@@ -461,15 +461,15 @@
     <e done="yes" src="" type="word">
       <eng class="num">53</eng>
       <eng class="num" tags="Roman">LIII</eng>
-      <eng class="num">fifty-three</eng>
+      <eng class="num" ipa_uk="ˈfɪfti θɹiː" ipa_us="ˈfɪfti θɹiː">fifty-three</eng>
       <cat class="num">53</cat>
       <cat class="num" tags="romà">LIII</cat>
       <cat class="num">cinquanta-tres</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">54</eng>
-      <eng class="num" tags="Roman">LIV</eng>
-      <eng class="num">fifty-four</eng>
+      <eng class="num" tags="Roman" ipa_uk="lɪv, liːv" ipa_us="lɪv, liːv">LIV</eng>
+      <eng class="num" ipa_uk="ˈfɪfti fɔːɹ" ipa_us="ˈfɪfti fɔːɹ">fifty-four</eng>
       <cat class="num">54</cat>
       <cat class="num" tags="romà">LIV</cat>
       <cat class="num">cinquanta-quatre</cat>
@@ -477,7 +477,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">55</eng>
       <eng class="num" tags="Roman">LV</eng>
-      <eng class="num">fifty-five</eng>
+      <eng class="num" ipa_uk="ˈfɪfti faɪv" ipa_us="ˈfɪfti faɪv">fifty-five</eng>
       <cat class="num">55</cat>
       <cat class="num" tags="romà">LV</cat>
       <cat class="num">cinquanta-cinc</cat>
@@ -485,7 +485,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">56</eng>
       <eng class="num" tags="Roman">LVI</eng>
-      <eng class="num">fifty-six</eng>
+      <eng class="num" ipa_uk="ˈfɪfti sɪks" ipa_us="ˈfɪfti sɪks">fifty-six</eng>
       <cat class="num">56</cat>
       <cat class="num" tags="romà">LVI</cat>
       <cat class="num">cinquanta-sis</cat>
@@ -493,7 +493,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">57</eng>
       <eng class="num" tags="Roman">LVII</eng>
-      <eng class="num">fifty-seven</eng>
+      <eng class="num" ipa_uk="ˌfɪftiˈsɛvn̩" ipa_us="ˌfɪftiˈsɛvən">fifty-seven</eng>
       <cat class="num">57</cat>
       <cat class="num" tags="romà">LVII</cat>
       <cat class="num">cinquanta-set</cat>
@@ -501,7 +501,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">58</eng>
       <eng class="num" tags="Roman">LVIII</eng>
-      <eng class="num">fifty-eight</eng>
+      <eng class="num" ipa_uk="ˈfɪfti eɪt" ipa_us="ˈfɪfti eɪt">fifty-eight</eng>
       <cat class="num">58</cat>
       <cat class="num" tags="romà">LVIII</cat>
       <cat class="num">cinquanta-vuit</cat>
@@ -510,7 +510,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">59</eng>
       <eng class="num" tags="Roman">LIX</eng>
-      <eng class="num">fifty-nine</eng>
+      <eng class="num" ipa_uk="ˈfɪfti naɪn" ipa_us="ˈfɪfti naɪn">fifty-nine</eng>
       <cat class="num">59</cat>
       <cat class="num" tags="romà">LIX</cat>
       <cat class="num">cinquanta-nou</cat>
@@ -518,15 +518,15 @@
     <e done="yes" src="" type="word">
       <eng class="num">60</eng>
       <eng class="num" tags="Roman">LX</eng>
-      <eng class="num">sixty</eng>
-      <eng class="num" tags="old">threescore</eng>
+      <eng class="num" ipa_uk="ˈsɪksti" ipa_us="ˈsɪksti">sixty</eng>
+      <eng class="num" tags="old" ipa_us="ˈθɹiskɔɹ">threescore</eng>
       <cat class="num">60</cat>
       <cat class="num" tags="romà">LX</cat>
       <cat class="num">seixanta</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">61</eng>
-      <eng class="num" tags="Roman">LXI</eng>
+      <eng class="num" tags="Roman" ipa_us="ˈɛˈɫɛkˈsaɪ, ˈɫksi">LXI</eng>
       <eng class="num">sixty-one</eng>
       <cat class="num">61</cat>
       <cat class="num" tags="romà">LXI</cat>
@@ -576,7 +576,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">67</eng>
       <eng class="num" tags="Roman">LXVII</eng>
-      <eng class="num">sixty-seven</eng>
+      <eng class="num" ipa_uk="ˈsɪksti ˈsɛvn̩" ipa_us="ˈsɪksti ˈsɛvn̩">sixty-seven</eng>
       <cat class="num">67</cat>
       <cat class="num" tags="romà">LXVII</cat>
       <cat class="num">seixanta-set</cat>
@@ -593,7 +593,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">69</eng>
       <eng class="num" tags="Roman">LXIX</eng>
-      <eng class="num">sixty-nine</eng>
+      <eng class="num" ipa_us="ˌsɪkstiˈnaɪn">sixty-nine</eng>
       <cat class="num">69</cat>
       <cat class="num" tags="romà">LXIX</cat>
       <cat class="num">seixanta-nou</cat>
@@ -601,7 +601,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">70</eng>
       <eng class="num" tags="Roman">LXX</eng>
-      <eng class="num">seventy</eng>
+      <eng class="num" ipa_uk="ˈsɛvənti" ipa_us="ˈsɛvənti">seventy</eng>
       <cat class="num">70</cat>
       <cat class="num" tags="romà">LXX</cat>
       <cat class="num">setanta</cat>
@@ -618,14 +618,14 @@
     <e done="yes" src="" type="word">
       <eng class="num">72</eng>
       <eng class="num" tags="Roman">LXXII</eng>
-      <eng class="num">seventy-two</eng>
+      <eng class="num" ipa_uk="ˌsɛvəntiˈtuː" ipa_us="ˌsɛvəntiˈtuː">seventy-two</eng>
       <cat class="num">72</cat>
       <cat class="num" tags="romà">LXXII</cat>
       <cat class="num" feminine="setanta-dues">setanta-dos</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">73</eng>
-      <eng class="num" tags="Roman">LXXII</eng>
+      <eng class="num" tags="Roman">LXXIII</eng>
       <eng class="num">seventy-three</eng>
       <cat class="num">73</cat>
       <cat class="num" tags="romà">LXXIII</cat>
@@ -642,7 +642,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">75</eng>
       <eng class="num" tags="Roman">LXXV</eng>
-      <eng class="num">seventy-five</eng>
+      <eng class="num" ipa_uk="ˌsɛvəntiˈfaɪv" ipa_us="ˌsɛvəntiˈfaɪv">seventy-five</eng>
       <cat class="num">75</cat>
       <cat class="num" tags="romà">LXXV</cat>
       <cat class="num">setanta-cinc</cat>
@@ -683,8 +683,8 @@
     <e done="yes" src="" type="word">
       <eng class="num">80</eng>
       <eng class="num" tags="Roman">LXXX</eng>
-      <eng class="num">eighty</eng>
-      <eng class="num" tags="old">fourscore</eng>
+      <eng class="num" ipa_uk="ˈeɪti" ipa_us="ˈeɪti">eighty</eng>
+      <eng class="num" tags="old" ipa_uk="ˈfɔːskɔː" ipa_us="ˈfɔɹskoɹ">fourscore</eng>
       <cat class="num">80</cat>
       <cat class="num" tags="romà">LXXX</cat>
       <cat class="num">vuitanta</cat>
@@ -693,7 +693,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">81</eng>
       <eng class="num" tags="Roman">LXXXI</eng>
-      <eng class="num">eighty-one</eng>
+      <eng class="num" ipa_uk="ˈeɪti wʌn" ipa_us="ˈeɪti wʌn">eighty-one</eng>
       <cat class="num">81</cat>
       <cat class="num" tags="romà">LXXXI</cat>
       <cat class="num">vuitanta-u</cat>
@@ -738,9 +738,9 @@
       <cat class="num" tags="valencià">huitanta-cinc</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="num">86</eng>
+      <eng class="num" ipa_uk="ˌeɪ̯tiːˈsɪks" ipa_us="ˌeɪ̯tiˈsɪks">86</eng>
       <eng class="num" tags="Roman">LXXXVI</eng>
-      <eng class="num">eighty-six</eng>
+      <eng class="num" ipa_uk="ˌeɪtiˈsɪks" ipa_us="ˌeɪtiˈsɪks">eighty-six</eng>
       <cat class="num">86</cat>
       <cat class="num" tags="romà">LXXXVI</cat>
       <cat class="num">vuitanta-sis</cat>
@@ -776,7 +776,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">90</eng>
       <eng class="num" tags="Roman">XC</eng>
-      <eng class="num">ninety</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti" ipa_us="ˈnaɪndi, ˈnaɪnti">ninety</eng>
       <cat class="num">90</cat>
       <cat class="num" tags="romà">XC</cat>
       <cat class="num">noranta</cat>
@@ -784,7 +784,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">91</eng>
       <eng class="num" tags="Roman">XCI</eng>
-      <eng class="num">ninety-one</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti wʌn" ipa_us="ˈnaɪnti wʌn">ninety-one</eng>
       <cat class="num">91</cat>
       <cat class="num" tags="romà">XCI</cat>
       <cat class="num">noranta-u</cat>
@@ -793,7 +793,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">92</eng>
       <eng class="num" tags="Roman">XCII</eng>
-      <eng class="num">ninety-two</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti tuː" ipa_us="ˈnaɪnti tuː">ninety-two</eng>
       <cat class="num">92</cat>
       <cat class="num" tags="romà">XCII</cat>
       <cat class="num" feminine="noranta-dues">noranta-dos</cat>
@@ -801,7 +801,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">93</eng>
       <eng class="num" tags="Roman">XCIII</eng>
-      <eng class="num">ninety-three</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti θɹiː" ipa_us="ˈnaɪnti θɹiː">ninety-three</eng>
       <cat class="num">93</cat>
       <cat class="num" tags="romà">XCIII</cat>
       <cat class="num">noranta-tres</cat>
@@ -809,7 +809,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">94</eng>
       <eng class="num" tags="Roman">XCIV</eng>
-      <eng class="num">ninety-four</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti fɔːɹ" ipa_us="ˈnaɪnti fɔːɹ">ninety-four</eng>
       <cat class="num">94</cat>
       <cat class="num" tags="romà">XCIV</cat>
       <cat class="num">noranta-quatre</cat>
@@ -817,7 +817,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">95</eng>
       <eng class="num" tags="Roman">XCV</eng>
-      <eng class="num">ninety-five</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti faɪv" ipa_us="ˈnaɪnti faɪv">ninety-five</eng>
       <cat class="num">95</cat>
       <cat class="num" tags="romà">XCV</cat>
       <cat class="num">noranta-cinc</cat>
@@ -825,7 +825,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">96</eng>
       <eng class="num" tags="Roman">XCVI</eng>
-      <eng class="num">ninety-six</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti sɪks" ipa_us="ˈnaɪnti sɪks">ninety-six</eng>
       <cat class="num">96</cat>
       <cat class="num" tags="romà">XCVI</cat>
       <cat class="num">noranta-sis</cat>
@@ -833,7 +833,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">97</eng>
       <eng class="num" tags="Roman">XCVII</eng>
-      <eng class="num">ninety-seven</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti ˈsɛvən" ipa_us="ˈnaɪnti ˈsɛvən">ninety-seven</eng>
       <cat class="num">97</cat>
       <cat class="num" tags="romà">XCVII</cat>
       <cat class="num">noranta-set</cat>
@@ -841,7 +841,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">98</eng>
       <eng class="num" tags="Roman">XCVIII</eng>
-      <eng class="num">ninety-eight</eng>
+      <eng class="num" ipa_uk="ˈnaɪnti eɪt" ipa_us="ˈnaɪnti eɪt">ninety-eight</eng>
       <cat class="num">98</cat>
       <cat class="num" tags="romà">XCVIII</cat>
       <cat class="num">noranta-vuit</cat>
@@ -857,11 +857,11 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">100</eng>
-      <eng class="num" tags="Roman">C</eng>
+      <eng class="num" tags="Roman" ipa_uk="siː, k" ipa_us="siː, k">C</eng>
       <eng class="num">one hundred</eng>
       <eng class="num">a hundred</eng>
-      <eng class="num">hundred</eng>
-      <eng class="num">century</eng>
+      <eng class="num" ipa_uk="ˈhʌndɹəd, -dɹɪd" ipa_us="ˈhʌndɹəd, -dɹɪd">hundred</eng>
+      <eng class="num" ipa_uk="ˈsɛnt͡ʃʊɹi, ˈsɛnt͡ʃɹi" ipa_us="ˈsɛn(t)ʃ(ə)ɹi">century</eng>
       <cat class="num">100</cat>
       <cat class="num" tags="romà">C</cat>
       <cat class="num">cent</cat>
@@ -870,8 +870,8 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">200</eng>
-      <eng class="num" tags="Roman">CC</eng>
-      <eng class="num">two hundred</eng>
+      <eng class="num" tags="Roman" ipa_uk="siːˈsiː" ipa_us="siːˈsiː">CC</eng>
+      <eng class="num" ipa_uk="ˌtuː ˈhʌndɹəd, ˌtuː ˈhʌndɹɪd" ipa_us="ˌtu ˈhʌndɹəd, ˌtu ˈhʌndɹɪd">two hundred</eng>
       <cat class="num">200</cat>
       <cat class="num" tags="romà">CC</cat>
       <cat class="num" feminine="dues-centes">dos-cents</cat>
@@ -879,31 +879,31 @@
     <e done="yes" src="" type="word">
       <eng class="num">300</eng>
       <eng class="num" tags="Roman">CCC</eng>
-      <eng class="num">three hundred</eng>
+      <eng class="num" ipa_uk="ˈθɹiː ˈhʌndɹəd, ˈθɹiː ˈhʌndɹɪd" ipa_us="ˈθɹi ˈhʌndɹəd, ˈθɹiː ˈhʌndɹɪd">three hundred</eng>
       <cat class="num">300</cat>
       <cat class="num" tags="romà">CCC</cat>
       <cat class="num" feminine="tres-centes">tres-cents</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">400</eng>
-      <eng class="num" tags="Roman">CD</eng>
-      <eng class="num">four hundred</eng>
+      <eng class="num" tags="Roman" ipa_uk="ˌsiːˈdiː" ipa_us="ˌsiːˈdiː">CD</eng>
+      <eng class="num" ipa_uk="ˈfɔː ˈhʌndɹəd, ˈfɔː ˈhʌndɹɪd" ipa_us="ˈfoɹ ˈhʌndɹəd, ˈfɔɹ ˈhʌndɹɪd">four hundred</eng>
       <cat class="num">400</cat>
       <cat class="num" tags="romà">CD</cat>
       <cat class="num" feminine="quatre-centes">quatre-cents</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">500</eng>
-      <eng class="num" tags="Roman">D</eng>
-      <eng class="num">five hundred</eng>
+      <eng class="num" tags="Roman" ipa_uk="d" ipa_us="d">D</eng>
+      <eng class="num" ipa_uk="ˈfaɪv ˈhʌndɹəd, ˈfaɪv ˈhʌndɹɪd" ipa_us="ˈfaɪv ˈhʌndɹəd, ˈfaɪv ˈhʌndɹɪd">five hundred</eng>
       <cat class="num">500</cat>
       <cat class="num" tags="romà">D</cat>
       <cat class="num" feminine="cinc-centes">cinc-cents</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">600</eng>
-      <eng class="num" tags="Roman">DC</eng>
-      <eng class="num">six hundred</eng>
+      <eng class="num" tags="Roman" ipa_us="ˌdiˈsi">DC</eng>
+      <eng class="num" ipa_uk="ˈsɪks ˈhʌndɹəd, ˈsɪks ˈhʌndɹɪd" ipa_us="ˈsɪks ˈhʌndɹəd, ˈsɪks ˈhʌndɹɪd">six hundred</eng>
       <cat class="num">600</cat>
       <cat class="num" tags="romà">DC</cat>
       <cat class="num" feminine="sis-centes">sis-cents</cat>
@@ -911,7 +911,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">700</eng>
       <eng class="num" tags="Roman">DCC</eng>
-      <eng class="num">seven hundred</eng>
+      <eng class="num" ipa_uk="ˈsɛvən ˈhʌndɹəd, ˈsɛvən ˈhʌndɹɪd" ipa_us="ˈsɛvən ˈhʌndɹəd, ˈsɛvən ˈhʌndɹɪd">seven hundred</eng>
       <cat class="num">700</cat>
       <cat class="num" tags="romà">DCC</cat>
       <cat class="num" feminine="set-centes">set-cents</cat>
@@ -919,7 +919,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">800</eng>
       <eng class="num" tags="Roman">DCCC</eng>
-      <eng class="num">eight hundred</eng>
+      <eng class="num" ipa_uk="ˈeɪt ˈhʌndɹəd, ˈeɪt ˈhʌndɹɪd" ipa_us="ˈeɪt ˈhʌndɹəd, ˈeɪt ˈhʌndɹɪd">eight hundred</eng>
       <cat class="num">800</cat>
       <cat class="num" tags="romà">DCCC</cat>
       <cat class="num" feminine="vuit-centes">vuit-cents</cat>
@@ -928,23 +928,23 @@
     <e done="yes" src="" type="word">
       <eng class="num">900</eng>
       <eng class="num" tags="Roman">CM</eng>
-      <eng class="num">nine hundred</eng>
+      <eng class="num" ipa_uk="ˈnaɪn ˈhʌndɹəd, ˈnaɪn ˈhʌndɹɪd" ipa_us="ˈnaɪn ˈhʌndɹəd, ˈnaɪn ˈhʌndɹɪd">nine hundred</eng>
       <cat class="num">900</cat>
       <cat class="num" tags="romà">CM</cat>
       <cat class="num" feminine="nou-centes">nou-cents</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">1,000</eng>
-      <eng class="num" tags="Roman">M</eng>
+      <eng class="num" tags="Roman" ipa_uk="ɛm" ipa_us="ɛm">M</eng>
       <eng class="num">a thousand</eng>
       <eng class="num">one thousand</eng>
-      <eng class="num">thousand</eng>
-      <eng class="num" tags="US">grand</eng>
-      <eng class="num" remark="after a number">k</eng>
-      <eng class="num" remark="after a number">m</eng>
-      <eng class="num" tags="US symbol">G</eng>
+      <eng class="num" ipa_uk="ˈθaʊz(ə)nd" ipa_us="ˈθaʊz(ə)n(d)">thousand</eng>
+      <eng class="num" tags="US" ipa_uk="ˈɡɹænd" ipa_us="ˈɡɹænd">grand</eng>
+      <eng class="num" remark="after a number" ipa_uk="keɪ" ipa_us="keɪ">k</eng>
+      <eng class="num" remark="after a number" ipa_uk="ɛm" ipa_us="ɛm">m</eng>
+      <eng class="num" tags="US symbol" ipa_uk="d͡ʒiː, ɡ" ipa_us="d͡ʒiː, ɡ">G</eng>
       <eng class="num" tags="colloquial">ten hundred</eng>
-      <eng class="num" tags="slang">thou</eng>
+      <eng class="num" tags="slang" ipa_uk="ðaʊ" ipa_us="ðaʊ">thou</eng>
       <cat class="num">1.000</cat>
       <cat class="num" tags="romà">M</cat>
       <cat class="num">mil</cat>
@@ -1016,7 +1016,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">2,000</eng>
-      <eng class="num">two thousand</eng>
+      <eng class="num" ipa_uk="ˌtuː ˈθaʊzənd" ipa_us="ˌtuː ˈθaʊzənd">two thousand</eng>
       <eng class="num" tags="rare">twenty hundred</eng>
       <cat class="num">2.000</cat>
       <cat class="num" feminine="dues mil">dos mil</cat>
@@ -1230,7 +1230,7 @@
     <e done="yes" src="" type="word">
       <eng class="num">5,000</eng>
       <eng class="num" tags="Roman">V̅</eng>
-      <eng class="num">five thousand</eng>
+      <eng class="num" ipa_uk="ˌfaɪv ˈθaʊzənd" ipa_us="ˌfaɪv ˈθaʊzənd">five thousand</eng>
       <eng class="num" tags="colloquial">fifty hundred</eng>
       <cat class="num">5.000</cat>
       <cat class="num" tags="romà">V̅</cat>
@@ -1597,7 +1597,7 @@
       <eng class="num">10,000</eng>
       <eng class="num" tags="Roman">X̅</eng>
       <eng class="num">ten thousand</eng>
-      <eng class="num" tags="old">myriad</eng>
+      <eng class="num" tags="old" ipa_uk="ˈmɪɹiæd, ˈmɪɹiəd" ipa_us="ˈmɪɹiæd, ˈmɪɹiəd">myriad</eng>
       <cat class="num">10.000</cat>
       <cat class="num" tags="romà">X̅</cat>
       <cat class="num">deu mil</cat>
@@ -1679,7 +1679,7 @@
       <eng class="num">one hundred thousand</eng>
       <eng class="num">a hundred thousand</eng>
       <eng class="num">hundred thousand</eng>
-      <eng class="num" tags="IN">lakh</eng>
+      <eng class="num" tags="IN" ipa_uk="lɑk, læk" ipa_us="lɑk, læk">lakh</eng>
       <cat class="num">100.000</cat>
       <cat class="num" tags="romà">C̅</cat>
       <cat class="num">cent mil</cat>
@@ -1697,8 +1697,8 @@
       <eng class="num" tags="Roman">M̅</eng>
       <eng class="num">a million</eng>
       <eng class="num">one million</eng>
-      <eng class="num">million</eng>
-      <eng class="num" remark="after a number">M</eng>
+      <eng class="num" ipa_uk="ˈmɪljən" ipa_us="ˈmɪljən">million</eng>
+      <eng class="num" remark="after a number" ipa_uk="ɛm" ipa_us="ɛm">M</eng>
       <cat class="num">1.000.000</cat>
       <cat class="num" tags="romà">M̅</cat>
       <cat class="num">un milió</cat>
@@ -1708,11 +1708,11 @@
     <e done="yes" src="" type="word">
       <eng class="num" remark="short scale">a billion</eng>
       <eng class="num" remark="short scale">one billion</eng>
-      <eng class="num" remark="short scale">billion</eng>
+      <eng class="num" remark="short scale" ipa_uk="ˈbɪljən" ipa_us="ˈbɪljən">billion</eng>
       <eng class="num">one thousand million</eng>
       <eng class="num" remark="long scale">a milliard</eng>
       <eng class="num" remark="long scale">one milliard</eng>
-      <eng class="num" remark="long scale">milliard</eng>
+      <eng class="num" remark="long scale" ipa_uk="ˈmɪlɪɑːd" ipa_us="ˈmɪliɑɹd">milliard</eng>
       <eng class="num">1,000,000,000</eng>
       <eng class="num">10⁹</eng>
       <cat class="num">mil milions</cat>
@@ -1724,11 +1724,11 @@
     <e done="yes" src="" type="word">
       <eng class="num" remark="short scale">a trillion</eng>
       <eng class="num" remark="short scale">one trillion</eng>
-      <eng class="num" remark="short scale">trillion</eng>
+      <eng class="num" remark="short scale" ipa_uk="ˈtɹɪljən" ipa_us="ˈtɹɪljən">trillion</eng>
       <eng class="num">one million million</eng>
       <eng class="num" remark="long scale">a billion</eng>
       <eng class="num" remark="long scale">one billion</eng>
-      <eng class="num" remark="long scale">billion</eng>
+      <eng class="num" remark="long scale" ipa_uk="ˈbɪljən" ipa_us="ˈbɪljən">billion</eng>
       <eng class="num">1,000,000,000,000</eng>
       <eng class="num">10¹²</eng>
       <cat class="num">un bilió</cat>
@@ -1739,11 +1739,11 @@
     <e done="yes" src="" type="word">
       <eng class="num" remark="short scale">a quadrillion</eng>
       <eng class="num" remark="short scale">one quadrillion</eng>
-      <eng class="num" remark="short scale">quadrillion</eng>
+      <eng class="num" remark="short scale" ipa_us="kwɑˈdɹɪliən, kwɑˈdɹɪljən">quadrillion</eng>
       <eng class="num">one thousand million million</eng>
       <eng class="num" remark="long scale">a billiard</eng>
       <eng class="num" remark="long scale">one billiard</eng>
-      <eng class="num" remark="long scale">billiard</eng>
+      <eng class="num" remark="long scale" ipa_uk="ˈbɪlɪəd" ipa_us="ˈbɪɫjɝd">billiard</eng>
       <eng class="num">1,000,000,000,000,000</eng>
       <eng class="num">10¹⁵</eng>
       <cat class="num">un biliard</cat>
@@ -1758,10 +1758,10 @@
       <eng class="num">one million million million</eng>
       <eng class="num" remark="long scale">a trillion</eng>
       <eng class="num" remark="long scale">one trillion</eng>
-      <eng class="num" remark="long scale">trillion</eng>
+      <eng class="num" remark="long scale" ipa_uk="ˈtɹɪljən" ipa_us="ˈtɹɪljən">trillion</eng>
       <eng class="num" remark="short scale">a quintillion</eng>
       <eng class="num" remark="short scale">one quintillion</eng>
-      <eng class="num" remark="short scale">quintillion</eng>
+      <eng class="num" remark="short scale" ipa_uk="kwɪnˈtɪljən" ipa_us="kwɪnˈtɪljən">quintillion</eng>
       <cat class="num">1.000.000.000.000.000.000</cat>
       <cat class="num">10¹⁸</cat>
       <cat class="num">un trilió</cat>
@@ -1771,12 +1771,12 @@
       <eng class="num">1,000,000,000,000,000,000,000</eng>
       <eng class="num">10²¹</eng>
       <eng class="num">one thousand million million million</eng>
-      <eng class="num" remark="long scale">a billiard</eng>
-      <eng class="num" remark="long scale">one billiard</eng>
-      <eng class="num" remark="long scale">billiard</eng>
-      <eng class="num" remark="short scale">a quadrillion</eng>
-      <eng class="num" remark="short scale">one quadrillion</eng>
-      <eng class="num" remark="short scale">quadrillion</eng>
+      <eng class="num" remark="long scale">a trilliard</eng>
+      <eng class="num" remark="long scale">one trilliard</eng>
+      <eng class="num" remark="long scale">trilliard</eng>
+      <eng class="num" remark="short scale">a sextillion</eng>
+      <eng class="num" remark="short scale">one sextillion</eng>
+      <eng class="num" remark="short scale">sextillion</eng>
       <cat class="num">1.000.000.000.000.000.000.000</cat>
       <cat class="num">10²¹</cat>
       <cat class="num">un triliard</cat>
@@ -1789,10 +1789,10 @@
       <eng class="num">one million million million million</eng>
       <eng class="num" remark="long scale">a quadrillion</eng>
       <eng class="num" remark="long scale">one quadrillion</eng>
-      <eng class="num" remark="long scale">quadrillion</eng>
+      <eng class="num" remark="long scale" ipa_us="kwɑˈdɹɪliən, kwɑˈdɹɪljən">quadrillion</eng>
       <eng class="num" remark="short scale">a septillion</eng>
       <eng class="num" remark="short scale">one septillion</eng>
-      <eng class="num" remark="short scale">septillion</eng>
+      <eng class="num" remark="short scale" ipa_uk="sɛpˈtɪljən" ipa_us="sɛpˈtɪljən">septillion</eng>
       <cat class="num">1.000.000.000.000.000.000.000.000</cat>
       <cat class="num">10²⁴</cat>
       <cat class="num">un quadrilió</cat>
@@ -1805,9 +1805,9 @@
       <eng class="num" remark="long scale">a quadrilliard</eng>
       <eng class="num" remark="long scale">one quadrilliard</eng>
       <eng class="num" remark="long scale">quadrilliard</eng>
-      <eng class="num" remark="short scale">an octilion</eng>
-      <eng class="num" remark="short scale">one octilion</eng>
-      <eng class="num" remark="short scale">octilion</eng>
+      <eng class="num" remark="short scale">an octillion</eng>
+      <eng class="num" remark="short scale">one octillion</eng>
+      <eng class="num" remark="short scale">octillion</eng>
       <cat class="num">1.000.000.000.000.000.000.000.000.000</cat>
       <cat class="num">10²⁷</cat>
       <cat class="num">un quadriliard</cat>
@@ -1820,7 +1820,7 @@
       <eng class="num">one million million million million million</eng>
       <eng class="num" remark="long scale">a quintillion</eng>
       <eng class="num" remark="long scale">one quintillion</eng>
-      <eng class="num" remark="long scale">quintillion</eng>
+      <eng class="num" remark="long scale" ipa_uk="kwɪnˈtɪljən" ipa_us="kwɪnˈtɪljən">quintillion</eng>
       <eng class="num" remark="short scale">a nonillion</eng>
       <eng class="num" remark="short scale">one nonillion</eng>
       <eng class="num" remark="short scale">nonillion</eng>
@@ -1831,7 +1831,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="num">one half</eng>
-      <eng class="num">half</eng>
+      <eng class="num" ipa_uk="ˈhɑːf" ipa_us="ˈhæf">half</eng>
       <eng class="num">fifty percent</eng>
       <cat class="num">la meitat</cat>
       <cat class="num">cinquanta per cent</cat>
@@ -1867,38 +1867,38 @@
       <cat class="num">deu per cent</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">1st</eng>
-      <eng class="adj">first</eng>
+      <eng class="adj" ipa_uk="fɜːst" ipa_us="fɝst">1st</eng>
+      <eng class="adj" ipa_uk="fɜːst" ipa_us="fɚst">first</eng>
       <cat class="adj" feminine="1a">1r</cat>
       <cat class="adj" feminine="primera">primer</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">2nd</eng>
-      <eng class="adj">second</eng>
+      <eng class="adj" ipa_uk="ˈsɛkənd" ipa_us="ˈsɛkənd">2nd</eng>
+      <eng class="adj" ipa_uk="ˈsɛkənd" ipa_us="ˈsɛkənd, ˈsɛkənt">second</eng>
       <cat class="adj" feminine="2a">2n</cat>
       <cat class="adj" feminine="segona">segon</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">2nd</eng>
-      <eng class="adj">third</eng>
+      <eng class="adj" ipa_uk="ˈsɛkənd" ipa_us="ˈsɛkənd">3nd</eng>
+      <eng class="adj" ipa_uk="θɜːd" ipa_us="θɚd">third</eng>
       <cat class="adj" feminine="3a">3r</cat>
       <cat class="adj" feminine="tercera">tercer</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">4th</eng>
-      <eng class="adj">fourth</eng>
+      <eng class="adj" ipa_uk="fɔːθ" ipa_us="fɔɹθ">4th</eng>
+      <eng class="adj" ipa_uk="fɔːθ" ipa_us="fɔɹθ">fourth</eng>
       <cat class="adj" feminine="4a">4t</cat>
       <cat class="adj" feminine="quarta">quart</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">14th</eng>
-      <eng class="adj">fourteenth</eng>
+      <eng class="adj" ipa_uk="ˌfɔːˈtiːnθ" ipa_us="ˌfɔɹˈtiːnθ">fourteenth</eng>
       <cat class="adj" feminine="14a">14è</cat>
       <cat class="adj" feminine="catorzena">catorzè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">100th</eng>
-      <eng class="adj">hundredth</eng>
+      <eng class="adj" ipa_uk="ˈhʌndɹə(d)θ, ˈhʌndɹə(t)θ" ipa_us="ˈhʌndɹə(d)θ, ˈhʌndɹə(t)θ">hundredth</eng>
       <cat class="adj" feminine="100a">100è</cat>
       <cat class="adj" feminine="centena">centè</cat>
     </e>
@@ -1910,141 +1910,141 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">55th</eng>
-      <eng class="adj">fifty-fifth</eng>
+      <eng class="adj" ipa_uk="ˌfɪfti ˈfɪ(f)θ" ipa_us="ˌfɪfti ˈfɪ(f)θ">fifty-fifth</eng>
       <cat class="adj" feminine="55a">55è</cat>
       <cat class="adj" feminine="cinquanta-cinquena">cinquanta-cinquè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">59th</eng>
-      <eng class="adj">fifty-ninth</eng>
+      <eng class="adj" ipa_uk="ˌfɪfti ˈnaɪnθ" ipa_us="ˌfɪfti ˈnaɪnθ">fifty-ninth</eng>
       <cat class="adj" feminine="59a">59è</cat>
       <cat class="adj" feminine="cinquanta-novena">cinquanta-novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">54th</eng>
-      <eng class="adj">fifty-fourth</eng>
+      <eng class="adj" ipa_uk="ˌfɪfti ˈfɔːθ" ipa_us="ˌfɪfti ˈfɔɹθ">fifty-fourth</eng>
       <cat class="adj" feminine="54a">54è</cat>
       <cat class="adj" feminine="cinquanta-quatrena">cinquanta-quatrè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">57th</eng>
-      <eng class="adj">fifty-seventh</eng>
+      <eng class="adj" ipa_uk="ˌfɪfti ˈsɛvənθ" ipa_us="ˌfɪfti ˈsɛvənθ">fifty-seventh</eng>
       <cat class="adj" feminine="57a">57è</cat>
       <cat class="adj" feminine="cinquanta-setena">cinquanta-setè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">56th</eng>
-      <eng class="adj">fifty-sixth</eng>
+      <eng class="adj" ipa_uk="ˌfɪfti ˈsɪk(s)θ, ˌfɪfti ˈsɪks" ipa_us="ˌfɪfti ˈsɪk(s)θ, ˌfɪfti ˈsɪks">fifty-sixth</eng>
       <cat class="adj" feminine="56a">56è</cat>
       <cat class="adj" feminine="cinquanta-sisena">cinquanta-sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">58th</eng>
-      <eng class="adj">fifty-eighth</eng>
+      <eng class="adj" ipa_uk="ˌfɪfti ˈeɪ(t)θ" ipa_us="ˌfɪfti ˈeɪ(t)θ">fifty-eighth</eng>
       <cat class="adj" feminine="58a">58è</cat>
       <cat class="adj" feminine="cinquanta-vuitena">cinquanta-vuitè</cat>
       <cat class="adj" tags="valencià" feminine="cinquanta-huitena">cinquanta-huitè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">50th</eng>
-      <eng class="adj">fiftieth</eng>
+      <eng class="adj" ipa_uk="ˈfɪftiəθ" ipa_us="ˈfɪftiəθ">fiftieth</eng>
       <cat class="adj" feminine="50a">50è</cat>
       <cat class="adj" feminine="cinquantena">cinquantè</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">5th</eng>
-      <eng class="adj">fifth</eng>
+      <eng class="adj" ipa_uk="fɪfθ" ipa_us="fɪfθ">5th</eng>
+      <eng class="adj" ipa_uk="fɪfθ" ipa_us="fɪfθ">fifth</eng>
       <cat class="adj" feminine="5a">5è</cat>
       <cat class="adj" feminine="cinquena">cinquè</cat>
       <cat class="adj" feminine="quinta">quint</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">10th</eng>
-      <eng class="adj">tenth</eng>
+      <eng class="adj" ipa_uk="tɛnθ" ipa_us="tɛnθ">tenth</eng>
       <cat class="adj" feminine="10a">10è</cat>
       <cat class="adj" feminine="desena">desè</cat>
       <cat class="adj" feminine="dècima">dècim</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">19th</eng>
-      <eng class="adj">nineteenth</eng>
+      <eng class="adj" ipa_uk="ˌnaɪnˈtiːnθ" ipa_us="ˌnaɪnˈtiːnθ">nineteenth</eng>
       <cat class="adj" feminine="19a">19è</cat>
       <cat class="adj" feminine="dinovena">dinovè</cat>
       <cat class="adj" tags="valencià" feminine="denovena">denovè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">17th</eng>
-      <eng class="adj">seventeenth</eng>
+      <eng class="adj" ipa_uk="ˌsɛvənˈtiːnθ" ipa_us="ˌsɛvənˈtiːnθ">seventeenth</eng>
       <cat class="adj" feminine="17a">17è</cat>
       <cat class="adj" feminine="dissetena">dissetè</cat>
       <cat class="adj" tags="valencià" feminine="dessetena">dessetè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">18th</eng>
-      <eng class="adj">eighteenth</eng>
+      <eng class="adj" ipa_uk="ˌeɪˈtiːnθ" ipa_us="ˌeɪˈtiːnθ">eighteenth</eng>
       <cat class="adj" feminine="18a">18è</cat>
       <cat class="adj" feminine="divuitena">divuitè</cat>
       <cat class="adj" tags="valencià" feminine="dihuitena">dihuitè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">200th</eng>
-      <eng class="adj">two-hundredth</eng>
+      <eng class="adj" ipa_uk="ˈtuː ˈhʌndɹədθ, ˈtuː ˈhʌndɹɪdθ" ipa_us="ˈtuː ˈhʌndɹədθ, ˈtuː ˈhʌndɹɪdθ">two-hundredth</eng>
       <cat class="adj" feminine="200a">200è</cat>
       <cat class="adj" feminine="dos-centena">dos-centè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">12th</eng>
-      <eng class="adj">twelfth</eng>
+      <eng class="adj" ipa_uk="twɛlfθ/ [tʰw̥ɛɫfθ], twɛlθ/ [tʰw̥ɛɤθ]" ipa_us="twɛlfθ/ [tʰw̥ɛɫfθ], twɛlθ/ [tʰw̥ɛɤθ]">twelfth</eng>
       <cat class="adj" feminine="12a">12è</cat>
       <cat class="adj" feminine="dotzena">dotzè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">1000th</eng>
-      <eng class="adj">thousandth</eng>
+      <eng class="adj" ipa_uk="ˈθaʊzən(d)θ, ˈθaʊzən(d)ð" ipa_us="ˈθaʊzən(d)θ, ˈθaʊzən(d)ð">thousandth</eng>
       <cat class="adj" feminine="1000a">1000è</cat>
       <cat class="adj" feminine="milena">milè</cat>
       <cat class="adj" feminine="mil·lèsima">mil·lèsim</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">95th</eng>
-      <eng class="adj">ninety-fifth</eng>
+      <eng class="adj" ipa_uk="ˌnaɪnti ˈfɪ(f)θ" ipa_us="ˌnaɪnti ˈfɪ(f)θ">ninety-fifth</eng>
       <cat class="adj" feminine="95a">95è</cat>
       <cat class="adj" feminine="noranta-cinquena">noranta-cinquè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">99th</eng>
-      <eng class="adj">ninety-ninth</eng>
+      <eng class="adj" ipa_uk="ˌnaɪnti ˈnaɪnθ" ipa_us="ˌnaɪnti ˈnaɪnθ">ninety-ninth</eng>
       <cat class="adj" feminine="99a">99è</cat>
       <cat class="adj" feminine="noranta-novena">noranta-novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">94th</eng>
-      <eng class="adj">ninety-fourth</eng>
+      <eng class="adj" ipa_uk="ˌnaɪnti ˈfɔːθ" ipa_us="ˌnaɪnti ˈfɔɹθ">ninety-fourth</eng>
       <cat class="adj" feminine="94a">94è</cat>
       <cat class="adj" feminine="noranta-quatrena">noranta-quatrè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">97th</eng>
-      <eng class="adj">ninety-seventh</eng>
+      <eng class="adj" ipa_uk="ˌnaɪnti ˈsɛvənθ" ipa_us="ˌnaɪnti ˈsɛvənθ">ninety-seventh</eng>
       <cat class="adj" feminine="97a">97è</cat>
       <cat class="adj" feminine="noranta-setena">noranta-setè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">96th</eng>
-      <eng class="adj">ninety-sixth</eng>
+      <eng class="adj" ipa_uk="ˌnaɪnti ˈsɪk(s)θ, ˌnaɪnti ˈsɪks" ipa_us="ˌnaɪnti ˈsɪk(s)θ, ˌnaɪnti ˈsɪks">ninety-sixth</eng>
       <cat class="adj" feminine="96a">96è</cat>
       <cat class="adj" feminine="noranta-sisena">noranta-sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">98th</eng>
-      <eng class="adj">ninety-eighth</eng>
+      <eng class="adj" ipa_uk="ˌnaɪnti ˈeɪ(t)θ" ipa_us="ˌnaɪnti ˈeɪ(t)θ">ninety-eighth</eng>
       <cat class="adj" feminine="98a">98è</cat>
       <cat class="adj" feminine="noranta-vuitena">noranta-vuitè</cat>
       <cat class="adj" tags="valencià" feminine="noranta-huitena">noranta-huitè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">90th</eng>
-      <eng class="adj">ninetieth</eng>
+      <eng class="adj" ipa_uk="ˈnaɪntiəθ" ipa_us="ˈnaɪntiəθ">ninetieth</eng>
       <cat class="adj" feminine="90a">90è</cat>
       <cat class="adj" feminine="norantena">norantè</cat>
     </e>
@@ -2055,57 +2055,57 @@
       <cat class="adj" feminine="nou-centena">nou-centè</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">9th</eng>
-      <eng class="adj">ninth</eng>
+      <eng class="adj" ipa_uk="naɪnθ" ipa_us="naɪnθ">9th</eng>
+      <eng class="adj" ipa_uk="naɪnθ" ipa_us="naɪnθ">ninth</eng>
       <cat class="adj" feminine="9a">9è</cat>
       <cat class="adj" feminine="novena">novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">11th</eng>
-      <eng class="adj">eleventh</eng>
+      <eng class="adj" ipa_uk="ɪˈlɛvənθ" ipa_us="ɪˈlɛvənθ, iˈlɛvənθ">eleventh</eng>
       <cat class="adj" feminine="11a">11è</cat>
       <cat class="adj" feminine="onzena">onzè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">45th</eng>
-      <eng class="adj">forty-fifth</eng>
+      <eng class="adj" ipa_uk="ˌfɔːti ˈfɪ(f)θ" ipa_us="ˌfɔɹti ˈfɪ(f)θ">forty-fifth</eng>
       <cat class="adj" feminine="45a">45è</cat>
       <cat class="adj" feminine="quaranta-cinquena">quaranta-cinquè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">49th</eng>
-      <eng class="adj">forty-ninth</eng>
+      <eng class="adj" ipa_uk="ˌfɔːti ˈnaɪnθ" ipa_us="ˌfɔɹti ˈnaɪnθ">forty-ninth</eng>
       <cat class="adj" feminine="49a">49è</cat>
       <cat class="adj" feminine="quaranta-novena">quaranta-novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">44th</eng>
-      <eng class="adj">forty-fourth</eng>
+      <eng class="adj" ipa_uk="ˌfɔːti ˈfɔːθ" ipa_us="ˌfɔɹti ˈfɔɹθ">forty-fourth</eng>
       <cat class="adj" feminine="44a">44è</cat>
       <cat class="adj" feminine="quaranta-quatrena">quaranta-quatrè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">47th</eng>
-      <eng class="adj">forty-seventh</eng>
+      <eng class="adj" ipa_uk="ˌfɔːti ˈsɛvənθ" ipa_us="ˌfɔɹti ˈsɛvənθ">forty-seventh</eng>
       <cat class="adj" feminine="47a">47è</cat>
       <cat class="adj" feminine="quaranta-setena">quaranta-setè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">46th</eng>
-      <eng class="adj">forty-sixth</eng>
+      <eng class="adj" ipa_uk="ˌfɔːti ˈsɪk(s)θ, ˌfɔːti ˈsɪks" ipa_us="ˌfɔɹti ˈsɪk(s)θ, ˌfɔɹti ˈsɪks">forty-sixth</eng>
       <cat class="adj" feminine="46a">46è</cat>
       <cat class="adj" feminine="quaranta-sisena">quaranta-sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">48th</eng>
-      <eng class="adj">forty-eighth</eng>
+      <eng class="adj" ipa_uk="ˌfɔːti ˈeɪ(t)θ" ipa_us="ˌfɔɹti ˈeɪ(t)θ">forty-eighth</eng>
       <cat class="adj" feminine="48a">48è</cat>
       <cat class="adj" feminine="quaranta-vuitena">quaranta-vuitè</cat>
       <cat class="adj" tags="valencià" feminine="quaranta-huitena">quaranta-huitè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">40th</eng>
-      <eng class="adj">fortieth</eng>
+      <eng class="adj" ipa_uk="ˈfɔːtiəθ" ipa_us="ˈfɔɹtiəθ">fortieth</eng>
       <cat class="adj" feminine="40a">40è</cat>
       <cat class="adj" feminine="quarantena">quarantè</cat>
       <cat class="adj" feminine="quadragèsima">quadragèsim</cat>
@@ -2118,50 +2118,50 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">15th</eng>
-      <eng class="adj">fifteenth</eng>
+      <eng class="adj" ipa_uk="ˌfɪfˈtiːnθ" ipa_us="ˌfɪfˈtiːnθ">fifteenth</eng>
       <cat class="adj" feminine="15a">15è</cat>
       <cat class="adj" feminine="quinzena">quinzè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">65th</eng>
-      <eng class="adj">sixty-fifth</eng>
+      <eng class="adj" ipa_uk="ˌsɪksti ˈfɪ(f)θ" ipa_us="ˌsɪksti ˈfɪ(f)θ">sixty-fifth</eng>
       <cat class="adj" feminine="65a">65è</cat>
       <cat class="adj" feminine="seixanta-cinquena">seixanta-cinquè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">69th</eng>
-      <eng class="adj">sixty-ninth</eng>
-      <cat class="adj" feminine="59a">59è</cat>
+      <eng class="adj" ipa_uk="ˌsɪksti ˈnaɪnθ" ipa_us="ˌsɪksti ˈnaɪnθ">sixty-ninth</eng>
+      <cat class="adj" feminine="69a">69è</cat>
       <cat class="adj" feminine="seixanta-novena">seixanta-novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">64th</eng>
-      <eng class="adj">sixty-fourth</eng>
+      <eng class="adj" ipa_uk="ˌsɪksti ˈfɔːθ" ipa_us="ˌsɪksti ˈfɔɹθ">sixty-fourth</eng>
       <cat class="adj" feminine="64a">64è</cat>
       <cat class="adj" feminine="seixanta-quatrena">seixanta-quatrè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">67th</eng>
-      <eng class="adj">sixty-seventh</eng>
+      <eng class="adj" ipa_uk="ˌsɪksti ˈsɛvənθ" ipa_us="ˌsɪksti ˈsɛvənθ">sixty-seventh</eng>
       <cat class="adj" feminine="67a">67è</cat>
       <cat class="adj" feminine="seixanta-setena">seixanta-setè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">66th</eng>
-      <eng class="adj">sixty-sixth</eng>
+      <eng class="adj" ipa_uk="ˌsɪksti ˈsɪk(s)θ, ˌsɪksti ˈsɪks" ipa_us="ˌsɪksti ˈsɪk(s)θ, ˌsɪksti ˈsɪks">sixty-sixth</eng>
       <cat class="adj" feminine="66a">66è</cat>
       <cat class="adj" feminine="seixanta-sisena">seixanta-sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">68th</eng>
-      <eng class="adj">sixty-eighth</eng>
+      <eng class="adj" ipa_uk="ˌsɪksti ˈeɪ(t)θ" ipa_us="ˌsɪksti ˈeɪ(t)θ">sixty-eighth</eng>
       <cat class="adj" feminine="68a">68è</cat>
       <cat class="adj" feminine="seixanta-vuitena">seixanta-vuitè</cat>
       <cat class="adj" tags="valencià" feminine="seixanta-huitena">seixanta-huitè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">60th</eng>
-      <eng class="adj">sixtieth</eng>
+      <eng class="adj" ipa_uk="ˈsɪkstiəθ" ipa_us="ˈsɪkstiəθ">sixtieth</eng>
       <cat class="adj" feminine="60a">60è</cat>
       <cat class="adj" feminine="seixantena">seixantè</cat>
     </e>
@@ -2173,56 +2173,56 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">75th</eng>
-      <eng class="adj">seventy-fifth</eng>
+      <eng class="adj" ipa_uk="ˌsɛvənti ˈfɪ(f)θ" ipa_us="ˌsɛvənti ˈfɪ(f)θ">seventy-fifth</eng>
       <cat class="adj" feminine="75a">75è</cat>
       <cat class="adj" feminine="setanta-cinquena">setanta-cinquè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">79th</eng>
-      <eng class="adj">seventy-ninth</eng>
+      <eng class="adj" ipa_uk="ˌsɛvənti ˈnaɪnθ" ipa_us="ˌsɛvənti ˈnaɪnθ">seventy-ninth</eng>
       <cat class="adj" feminine="79a">79è</cat>
       <cat class="adj" feminine="setanta-novena">setanta-novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">74th</eng>
-      <eng class="adj">seventy-fourth</eng>
+      <eng class="adj" ipa_uk="ˌsɛvənti ˈfɔːθ" ipa_us="ˌsɛvənti ˈfɔɹθ">seventy-fourth</eng>
       <cat class="adj" feminine="74a">74è</cat>
       <cat class="adj" feminine="setanta-quatrena">setanta-quatrè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">77th</eng>
-      <eng class="adj">seventy-seventh</eng>
+      <eng class="adj" ipa_uk="ˌsɛvənti ˈsɛvənθ" ipa_us="ˌsɛvənti ˈsɛvənθ">seventy-seventh</eng>
       <cat class="adj" feminine="77a">77è</cat>
       <cat class="adj" feminine="setanta-setena">setanta-setè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">76th</eng>
-      <eng class="adj">seventy-sixth</eng>
+      <eng class="adj" ipa_uk="ˌsɛvənti ˈsɪk(s)θ, ˌsɛvənti ˈsɪks" ipa_us="ˌsɛvənti ˈsɪk(s)θ, ˌsɛvənti ˈsɪks">seventy-sixth</eng>
       <cat class="adj" feminine="76a">76è</cat>
       <cat class="adj" feminine="setanta-sisena">setanta-sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">78th</eng>
-      <eng class="adj">seventy-eighth</eng>
+      <eng class="adj" ipa_uk="ˌsɛvənti ˈeɪ(t)θ" ipa_us="ˌsɛvənti ˈeɪ(t)θ">seventy-eighth</eng>
       <cat class="adj" feminine="78a">78è</cat>
       <cat class="adj" feminine="setanta-vuitena">setanta-vuitè</cat>
       <cat class="adj" tags="valencià" feminine="setanta-huitena">setanta-huitè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">70th</eng>
-      <eng class="adj">seventieth</eng>
+      <eng class="adj" ipa_uk="ˈsɛvntiəθ" ipa_us="ˈsɛvntiəθ">seventieth</eng>
       <cat class="adj" feminine="70a">70è</cat>
       <cat class="adj" feminine="setantena">setantè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">16th</eng>
-      <eng class="adj">sixteenth</eng>
+      <eng class="adj" ipa_uk="ˌsɪksˈtiːnθ" ipa_us="ˌsɪksˈtiːnθ">sixteenth</eng>
       <cat class="adj" feminine="16a">16è</cat>
       <cat class="adj" feminine="setzena">setzè</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">7th</eng>
-      <eng class="adj">seventh</eng>
+      <eng class="adj" ipa_uk="ˈsɛvnθ" ipa_us="ˈsɛvənθ">7th</eng>
+      <eng class="adj" ipa_uk="ˈsɛvnθ" ipa_us="ˈsɛvənθ">seventh</eng>
       <cat class="adj" feminine="7a">7è</cat>
       <cat class="adj" feminine="setena">setè</cat>
     </e>
@@ -2234,50 +2234,50 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">6th</eng>
-      <eng class="adj">sixth</eng>
+      <eng class="adj" ipa_uk="sɪksθ" ipa_us="sɪksθ">sixth</eng>
       <cat class="adj" feminine="6a">6è</cat>
       <cat class="adj" feminine="sisena">sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">35th</eng>
-      <eng class="adj">thirty-fifth</eng>
+      <eng class="adj" ipa_uk="ˌθɜːti ˈfɪ(f)θ" ipa_us="ˌθɚti ˈfɪ(f)θ">thirty-fifth</eng>
       <cat class="adj" feminine="35a">35è</cat>
       <cat class="adj" feminine="trenta-cinquena">trenta-cinquè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">39th</eng>
-      <eng class="adj">thirty-ninth</eng>
+      <eng class="adj" ipa_uk="ˌθɜːti ˈnaɪnθ" ipa_us="ˌθɚti ˈnaɪnθ">thirty-ninth</eng>
       <cat class="adj" feminine="39a">39è</cat>
       <cat class="adj" feminine="trenta-novena">trenta-novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">34th</eng>
-      <eng class="adj">thirty-fourth</eng>
+      <eng class="adj" ipa_uk="ˌθɜːti ˈfɔːθ" ipa_us="ˌθɚti ˈfɔɹθ">thirty-fourth</eng>
       <cat class="adj" feminine="34a">34è</cat>
       <cat class="adj" feminine="trenta-quatrena">trenta-quatrè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">37th</eng>
-      <eng class="adj">thirty-seventh</eng>
+      <eng class="adj" ipa_uk="ˌθɜːti ˈsɛvənθ" ipa_us="ˌθɚti ˈsɛvənθ">thirty-seventh</eng>
       <cat class="adj" feminine="37a">37è</cat>
       <cat class="adj" feminine="trenta-setena">trenta-setè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">36th</eng>
-      <eng class="adj">thirty-sixth</eng>
+      <eng class="adj" ipa_uk="ˌθɜːti ˈsɪk(s)θ, ˌθɜːti ˈsɪks" ipa_us="ˌθɚti ˈsɪk(s)θ, ˌθɚti ˈsɪks">thirty-sixth</eng>
       <cat class="adj" feminine="36a">36è</cat>
       <cat class="adj" feminine="trenta-sisena">trenta-sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">38th</eng>
-      <eng class="adj">thirty-eighth</eng>
+      <eng class="adj" ipa_uk="ˌθɜːti ˈeɪ(t)θ" ipa_us="ˌθɚti ˈeɪ(t)θ">thirty-eighth</eng>
       <cat class="adj" feminine="38a">38è</cat>
       <cat class="adj" feminine="trenta-vuitena">trenta-vuitè</cat>
       <cat class="adj" tags="valencià" feminine="trenta-huitena">trenta-huitè</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">30th</eng>
-      <eng class="adj">thirtieth</eng>
+      <eng class="adj" ipa_uk="ˈθɜːtiəθ" ipa_us="ˈθɝɾiəθ">30th</eng>
+      <eng class="adj" ipa_uk="ˈθɜːtiəθ" ipa_us="ˈθɝtiəθ">thirtieth</eng>
       <cat class="adj" feminine="30a">30è</cat>
       <cat class="adj" feminine="trentena">trentè</cat>
       <cat class="adj" feminine="trigèsima">trigèsim</cat>
@@ -2290,50 +2290,50 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">13th</eng>
-      <eng class="adj">thirteenth</eng>
+      <eng class="adj" ipa_uk="ˌθɜːˈtiːnθ" ipa_us="ˌθɝˈtiːnθ">thirteenth</eng>
       <cat class="adj" feminine="13a">13è</cat>
       <cat class="adj" feminine="tretzena">tretzè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">25th</eng>
-      <eng class="adj">twenty-fifth</eng>
+      <eng class="adj" ipa_uk="ˌtwɛnti ˈfɪ(f)θ" ipa_us="ˌtwɛnti ˈfɪ(f)θ">twenty-fifth</eng>
       <cat class="adj" feminine="25a">25è</cat>
       <cat class="adj" feminine="vint-i-cinquena">vint-i-cinquè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">29th</eng>
-      <eng class="adj">twenty-ninth</eng>
+      <eng class="adj" ipa_uk="ˌtwɛnti ˈnaɪnθ" ipa_us="ˌtwɛnti ˈnaɪnθ">twenty-ninth</eng>
       <cat class="adj" feminine="29a">29è</cat>
       <cat class="adj" feminine="vint-i-novena">vint-i-novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">24th</eng>
-      <eng class="adj">twenty-fourth</eng>
+      <eng class="adj" ipa_uk="ˌtwɛnti ˈfɔːθ" ipa_us="ˌtwɛnti ˈfɔɹθ">twenty-fourth</eng>
       <cat class="adj" feminine="24a">24è</cat>
       <cat class="adj" feminine="vint-i-quatrena">vint-i-quatrè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">27th</eng>
-      <eng class="adj">twenty-seventh</eng>
+      <eng class="adj" ipa_uk="ˌtwɛn(t)i ˈsɛvənθ" ipa_us="ˌtwɛn(t)i ˈsɛvənθ">twenty-seventh</eng>
       <cat class="adj" feminine="27a">27è</cat>
       <cat class="adj" feminine="vint-i-setena">vint-i-setè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">26th</eng>
-      <eng class="adj">twenty-sixth</eng>
+      <eng class="adj" ipa_uk="ˌtwɛnti ˈsɪk(s)θ, ˌtwɛnti ˈsɪks" ipa_us="ˌtwɛnti ˈsɪk(s)θ, ˌtwɛnti ˈsɪks">twenty-sixth</eng>
       <cat class="adj" feminine="26a">26è</cat>
       <cat class="adj" feminine="vint-i-sisena">vint-i-sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">28th</eng>
-      <eng class="adj">twenty-eighth</eng>
+      <eng class="adj" ipa_uk="ˌtwɛnti ˈeɪ(t)θ" ipa_us="ˌtwɛnti ˈeɪ(t)θ">twenty-eighth</eng>
       <cat class="adj" feminine="28a">28è</cat>
       <cat class="adj" feminine="vint-i-vuitena">vint-i-vuitè</cat>
       <cat class="adj" tags="valencià" feminine="vint-i-huitena">vint-i-huitè</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">20th</eng>
-      <eng class="adj">twentieth</eng>
+      <eng class="adj" ipa_uk="ˈtwɛntiəθ" ipa_us="ˈtwɛntiəθ">20th</eng>
+      <eng class="adj" ipa_uk="ˈtwɛntiəθ" ipa_us="ˈtwɛntiəθ, ˈtwɛniəθ">twentieth</eng>
       <cat class="adj" feminine="20a">20è</cat>
       <cat class="adj" feminine="vintena">vintè</cat>
       <cat class="adj" feminine="vigèsima">vigèsim</cat>
@@ -2346,56 +2346,56 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">85th</eng>
-      <eng class="adj">eighty-fifth</eng>
+      <eng class="adj" ipa_uk="ˌeɪti ˈfɪ(f)θ" ipa_us="ˌeɪti ˈfɪ(f)θ">eighty-fifth</eng>
       <cat class="adj" feminine="85a">85è</cat>
       <cat class="adj" feminine="vuitanta-cinquena">vuitanta-cinquè</cat>
       <cat class="adj" tags="valencià" feminine="huitanta-cinquena">huitanta-cinquè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">89th</eng>
-      <eng class="adj">eighty-ninth</eng>
+      <eng class="adj" ipa_uk="ˌeɪti ˈnaɪnθ" ipa_us="ˌeɪti ˈnaɪnθ">eighty-ninth</eng>
       <cat class="adj" feminine="89a">89è</cat>
       <cat class="adj" feminine="vuitanta-novena">vuitanta-novè</cat>
       <cat class="adj" tags="valencià" feminine="huitanta-novena">huitanta-novè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">84th</eng>
-      <eng class="adj">eighty-fourth</eng>
+      <eng class="adj" ipa_uk="ˌeɪti ˈfɔːθ" ipa_us="ˌeɪti ˈfɔɹθ">eighty-fourth</eng>
       <cat class="adj" feminine="84a">84è</cat>
       <cat class="adj" feminine="vuitanta-quatrena">vuitanta-quatrè</cat>
       <cat class="adj" tags="valencià" feminine="huitanta-quatrena">huitanta-quatrè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">87th</eng>
-      <eng class="adj">eighty-seventh</eng>
+      <eng class="adj" ipa_uk="ˌeɪti ˈsɛvənθ" ipa_us="ˌeɪti ˈsɛvənθ">eighty-seventh</eng>
       <cat class="adj" feminine="87a">87è</cat>
       <cat class="adj" feminine="vuitanta-setena">vuitanta-setè</cat>
       <cat class="adj" tags="valencià" feminine="huitanta-setena">huitanta-setè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">86th</eng>
-      <eng class="adj">eighty-sixth</eng>
+      <eng class="adj" ipa_uk="ˌeɪti ˈsɪk(s)θ, ˌeɪti ˈsɪks" ipa_us="ˌeɪti ˈsɪk(s)θ, ˌeɪti ˈsɪks">eighty-sixth</eng>
       <cat class="adj" feminine="86a">86è</cat>
       <cat class="adj" feminine="vuitanta-sisena">vuitanta-sisè</cat>
       <cat class="adj" tags="valencià" feminine="huitanta-sisena">huitanta-sisè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">88th</eng>
-      <eng class="adj">eighty-eighth</eng>
+      <eng class="adj" ipa_uk="ˌeɪti ˈeɪ(t)θ" ipa_us="ˌeɪti ˈeɪ(t)θ">eighty-eighth</eng>
       <cat class="adj" feminine="88a">88è</cat>
       <cat class="adj" feminine="vuitanta-vuitena">vuitanta-vuitè</cat>
       <cat class="adj" tags="valencià" feminine="huitanta-huitena">huitanta-huitè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">80th</eng>
-      <eng class="adj">eightieth</eng>
+      <eng class="adj" ipa_uk="ˈeɪtiəθ" ipa_us="ˈeɪtiəθ">eightieth</eng>
       <cat class="adj" feminine="80a">80è</cat>
       <cat class="adj" feminine="vuitantena">vuitantè</cat>
       <cat class="adj" tags="valencià" feminine="huitantena">huitantè</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="adj">8th</eng>
-      <eng class="adj">eighth</eng>
+      <eng class="adj" ipa_uk="eɪtθ" ipa_us="eɪtθ, eɪθ">8th</eng>
+      <eng class="adj" ipa_uk="eɪtθ" ipa_us="eɪtθ, eɪθ">eighth</eng>
       <cat class="adj" feminine="8a">8è</cat>
       <cat class="adj" feminine="vuitena">vuitè</cat>
       <cat class="adj" tags="valencià" feminine="huitena">huitè</cat>
@@ -2408,7 +2408,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">72nd</eng>
-      <eng class="adj">seventy-second</eng>
+      <eng class="adj" ipa_uk="ˌsɛvənti ˈsɛkənd, ˌsɛvənti ˈsɛkən(t)θ" ipa_us="ˌsɛvənti ˈsɛkənd, ˌsɛvənti ˈsɛkən(t)θ">seventy-second</eng>
       <cat class="adj" feminine="72a">72è</cat>
       <cat class="adj" feminine="setanta-dosena">setanta-dosè</cat>
     </e>
@@ -2420,21 +2420,21 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">81st</eng>
-      <eng class="adj">eighty-first</eng>
+      <eng class="adj" ipa_uk="ˈeɪti fɜːɹst" ipa_us="ˈeɪti fɜːɹst">eighty-first</eng>
       <cat class="adj" feminine="81a">81è</cat>
       <cat class="adj" feminine="vuitanta-unena">vuitanta-unè</cat>
       <cat class="adj" feminine="huitanta-unena" tags="valencià">huitanta-unè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">82nd</eng>
-      <eng class="adj">eighty-second</eng>
+      <eng class="adj" ipa_uk="ˌeɪti ˈsɛkənd, ˌeɪti ˈsɛkən(t)θ" ipa_us="ˌeɪti ˈsɛkənd, ˌeɪti ˈsɛkən(t)θ">eighty-second</eng>
       <cat class="adj" feminine="82a">82è</cat>
       <cat class="adj" feminine="vuitanta-dosena">vuitanta-dosè</cat>
       <cat class="adj" feminine="huitanta-dosena" tags="valencià">huitanta-dosè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">83rd</eng>
-      <eng class="adj">eighty-third</eng>
+      <eng class="adj" ipa_uk="ˈeɪti θɜːɹd" ipa_us="ˈeɪti θɜːɹd">eighty-third</eng>
       <cat class="adj" feminine="83a">83è</cat>
       <cat class="adj" feminine="vuitanta-tresena">vuitanta-tresè</cat>
       <cat class="adj" feminine="huitanta-tresena" tags="valencià">huitanta-tresè</cat>
@@ -2447,7 +2447,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">52nd</eng>
-      <eng class="adj">fifty-second</eng>
+      <eng class="adj" ipa_uk="ˌfɪfti ˈsɛkənd, ˌfɪfti ˈsɛkən(t)θ" ipa_us="ˌfɪfti ˈsɛkənd, ˌfɪfti ˈsɛkən(t)θ">fifty-second</eng>
       <cat class="adj" feminine="52a">52è</cat>
       <cat class="adj" feminine="cinquanta-dosena">cinquanta-dosè</cat>
     </e>
@@ -2465,7 +2465,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">42nd</eng>
-      <eng class="adj">forty-second</eng>
+      <eng class="adj" ipa_uk="ˌfɔːti ˈsɛkənd, ˌfɔːti ˈsɛkən(t)θ" ipa_us="ˌfɔɹti ˈsɛkənd, ˌfɔɹti ˈsɛkən(t)θ">forty-second</eng>
       <cat class="adj" feminine="42a">42è</cat>
       <cat class="adj" feminine="quaranta-dosena">quaranta-dosè</cat>
     </e>
@@ -2483,7 +2483,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">92nd</eng>
-      <eng class="adj">ninety-second</eng>
+      <eng class="adj" ipa_uk="ˌnaɪnti ˈsɛkənd, ˌnaɪnti ˈsɛkən(t)θ" ipa_us="ˌnaɪnti ˈsɛkənd, ˌnaɪnti ˈsɛkən(t)θ">ninety-second</eng>
       <cat class="adj" feminine="92a">92è</cat>
       <cat class="adj" feminine="noranta-dosena">noranta-dosè</cat>
     </e>
@@ -2501,7 +2501,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">62nd</eng>
-      <eng class="adj">sixty-second</eng>
+      <eng class="adj" ipa_uk="ˌsɪksti ˈsɛkənd, ˌsɪksti ˈsɛkən(t)θ" ipa_us="ˌsɪksti ˈsɛkənd, ˌsɪksti ˈsɛkən(t)θ">sixty-second</eng>
       <cat class="adj" feminine="62a">62è</cat>
       <cat class="adj" feminine="seixanta-dosena">seixanta-dosè</cat>
     </e>
@@ -2519,7 +2519,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">32nd</eng>
-      <eng class="adj">thirty-second</eng>
+      <eng class="adj" ipa_uk="ˌθɜːti ˈsɛkənd, ˌθɜːti ˈsɛkən(t)θ" ipa_us="ˌθɚti ˈsɛkənd, ˌθɚti ˈsɛkən(t)θ">thirty-second</eng>
       <cat class="adj" feminine="32a">32è</cat>
       <cat class="adj" feminine="trenta-dosena">trenta-dosè</cat>
     </e>
@@ -2531,13 +2531,13 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">21st</eng>
-      <eng class="adj">twenty-first</eng>
+      <eng class="adj" ipa_us="ˈtwɛntiˌfɝst">twenty-first</eng>
       <cat class="adj" feminine="21a">21è</cat>
       <cat class="adj" feminine="vint-i-unena">vint-i-unè</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj">22nd</eng>
-      <eng class="adj">twenty-second</eng>
+      <eng class="adj" ipa_uk="ˌtwɛnti ˈsɛkənd, ˌtwɛnti ˈsɛkən(t)θ" ipa_us="ˌtwɛnti ˈsɛkənd, ˌtwɛnti ˈsɛkən(t)θ">twenty-second</eng>
       <cat class="adj" feminine="22a">22è</cat>
       <cat class="adj" feminine="vint-i-dosena">vint-i-dosè</cat>
     </e>

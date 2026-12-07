@@ -2,37 +2,37 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e src="" type="word" done="yes">
-      <eng class="prep">off</eng>
+      <eng class="prep" ipa_uk="ɒf, ɔːf" ipa_us="ɔf">off</eng>
       <cat class="prep">de</cat>
       <example sent_eng="She fell off the chair." sent_cat="Va caure de la cadira." />
       <example sent_eng="Take it off the table." sent_cat="Lleva-ho de la taula." />
     </e>
     <e src="" done="yes">
-      <eng class="prep">off</eng>
+      <eng class="prep" ipa_uk="ɒf, ɔːf" ipa_us="ɔf">off</eng>
       <cat class="expr" no_lemma="yes">que surt de</cat>
       <cat class="expr" no_lemma="yes">que ix de</cat>
       <example sent_eng="a path off the main walk" sent_cat="un camí que surt del passeig principal" />
     </e>
     <e src="" done="yes">
-      <eng class="prep">off</eng>
+      <eng class="prep" ipa_uk="ɒf, ɔːf" ipa_us="ɔf">off</eng>
       <cat class="prep">a tocar de</cat>
       <example sent_eng="a shop just off the main street" sent_cat="una botiga a tocar del carrer principal" />
     </e>
     <e src="" done="yes" area="nàutica">
-      <eng class="prep">off</eng>
+      <eng class="prep" ipa_uk="ɒf, ɔːf" ipa_us="ɔf">off</eng>
       <cat class="prep" variants="davant de">davant</cat>
       <example sent_eng="Gulf of Maine, a gulf off the coast of the U.S. state" sent_cat="El golf de Maine, un golf davant la costa d'aquest estat dels EUA." />
       <example sent_eng="two miles off shore" sent_cat="dues milles davant la costa" />
     </e>
     <e src="" done="yes">
-      <eng class="prep">off</eng>
+      <eng class="prep" ipa_uk="ɒf, ɔːf" ipa_us="ɔf">off</eng>
       <cat class="expr" no_lemma="yes">a algú o a alguna cosa</cat>
       <example sent_eng="Someone stole his wallet off him." sent_cat="Li van robar la cartera." />
       <example sent_eng="They took the knife off him." sent_cat="Li van prendre el ganivet." />
       <example sent_eng="She borrowed a book off her sister." sent_cat="Va demanar prestat un llibre a la seva germana." />
     </e>
     <e src="" done="yes">
-      <eng class="prep">off</eng>
+      <eng class="prep" ipa_uk="ɒf, ɔːf" ipa_us="ɔf">off</eng>
       <cat class="prep">per davall de</cat>
       <cat class="prep">per sota de</cat>
       <example sent_eng="off his game" sent_cat="per davall del seu nivell de joc" />
@@ -48,19 +48,19 @@
       <cat class="prep" variants="davant de">davant</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">under</eng>
+      <eng class="prep" ipa_uk="ˈʌndə" ipa_us="ˈʌndɚ">under</eng>
       <cat class="prep">a l'empara de</cat>
       <cat class="prep">en aplicació de</cat>
       <cat class="prep">en virtut de</cat>
       <cat class="prep">d'acord amb</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">under</eng>
+      <eng class="prep" ipa_uk="ˈʌndə" ipa_us="ˈʌndɚ">under</eng>
       <cat class="prep">al peu de</cat>
       <example sent_eng="under the mountain" sent_cat="al peu de la muntanya" />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">of</eng>
+      <eng class="prep" ipa_uk="ɒv" ipa_us="ʌv">of</eng>
       <cat class="prep">de</cat>
       <example sent_eng="The smell of bread." sent_cat="L'olor de pa." />
       <example sent_eng="Jesus of Nazareth." sent_cat="Jesús de Natzaret." />
@@ -68,9 +68,9 @@
       <example sent_eng="The city of Barcelona." sent_cat="La ciutat de Barcelona." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">without</eng>
+      <eng class="prep" ipa_uk="wɪðˈaʊt, wɪθˈaʊt" ipa_us="wɪθˈaʊt, wɪðˈaʊt">without</eng>
       <eng class="prep">with no</eng>
-      <eng class="prep" tags="literary">sans</eng>
+      <eng class="prep" tags="literary" ipa_uk="sænz, sɑ̃" ipa_us="sænz, sɑ̃">sans</eng>
       <cat class="prep">sense</cat>
       <cat class="prep" tags="inusual">sens</cat>
       <example sent_eng="A man without a job." sent_cat="Un home sense feina." />
@@ -79,12 +79,12 @@
       <example sent_eng="sans the constraints" sent_cat="sense les restriccions" />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">alongside</eng>
+      <eng class="prep" ipa_uk="əˌlɒŋˈsaɪd" ipa_us="əˌlɔŋˈsaɪd, əˌlɑŋˈsaɪd">alongside</eng>
       <cat class="prep">al costat de</cat>
       <cat class="prep">vora</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">alongside</eng>
+      <eng class="prep" ipa_uk="əˌlɒŋˈsaɪd" ipa_us="əˌlɔŋˈsaɪd, əˌlɑŋˈsaɪd">alongside</eng>
       <cat class="prep">en paral·lel a</cat>
       <cat class="prep">paral·lelament a</cat>
     </e>
@@ -118,7 +118,7 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep">on the verge of</eng>
-      <eng class="prep">on the brink of</eng>
+      <eng class="prep" ipa_uk="ɒn ðə brɪŋk əv" ipa_us="ɒn ðə brɪŋk əv">on the brink of</eng>
       <eng class="prep">on the edge of</eng>
       <eng class="prep">on the point of</eng>
       <eng class="prep">on the threshold of</eng>
@@ -143,7 +143,7 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep">under pain of</eng>
-      <eng class="prep">on pain of</eng>
+      <eng class="prep" ipa_uk="ɒn ˈpeɪn əv" ipa_us="ɑn ˈpeɪn əv">on pain of</eng>
       <cat class="prep">sota pena de</cat>
     </e>
     <e src="" type="word" done="yes">
@@ -151,15 +151,15 @@
       <cat class="prep">a la mercè de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="adj">lacking</eng>
+      <eng class="adj" ipa_uk="ˈlækɪŋ" ipa_us="ˈlækɪŋ">lacking</eng>
       <cat class="prep">a falta de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">next to</eng>
+      <eng class="prep" ipa_uk="ˈnɛkst ˌtuː, ˈnekst ˌtuː" ipa_us="ˈnɛkst ˌtu, -tə">next to</eng>
       <cat class="prep">juntament amb</cat>
       <cat class="prep">després de</cat>
       <cat class="prep">a més a més de</cat>
-      <example sent_eng="Next to coffe, tea is my favourite drink." sent_cat="El te és la meva beguda preferida juntament amb el cafè." />
+      <example sent_eng="Next to coffee, tea is my favourite drink." sent_cat="El te és la meva beguda preferida juntament amb el cafè." />
       <example sent_eng="Next to you, my neighbour is who has helped me the most." sent_cat="Després de tu, el meu veí és qui més m'ha ajudat." />
       <example sent_eng="Next to Narnia, Earthsea is my favourite book series." sent_cat="A més a més de Nàrnia, Terramar és la meva sèrie de llibres preferida." />
     </e>
@@ -178,7 +178,7 @@
       <cat class="expr">tenint present</cat>
     </e>
     <e type="word" src="" done="yes">
-      <eng class="prep">athwart</eng>
+      <eng class="prep" ipa_uk="əˈθwɔːt" ipa_us="əˈθwɔɹt">athwart</eng>
       <cat class="prep">enfront de</cat>
       <cat class="prep">a través de</cat>
     </e>
@@ -208,7 +208,7 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep">in the absence of</eng>
-      <eng class="prep">failing</eng>
+      <eng class="prep" ipa_us="ˈfeɪlɪŋ">failing</eng>
       <cat class="prep">a falta de</cat>
       <cat class="prep">a manca de</cat>
       <cat class="prep">en defecte de</cat>
@@ -223,12 +223,12 @@
       <cat class="prep">segons</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">across</eng>
+      <eng class="prep" ipa_uk="əˈkɹɒs" ipa_us="əˈkɹɔs">across</eng>
       <cat class="prep">a través de</cat>
       <cat class="prep">d'un costat a l'altre</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">against</eng>
+      <eng class="prep" ipa_uk="əˈɡɛnst, əˈɡeɪnst" ipa_us="əˈɡɛnst">against</eng>
       <cat class="prep">contra</cat>
       <cat class="prep">en contra de</cat>
       <example sent_eng="We fight against racism." sent_cat="Lluitem contra el racisme." />
@@ -246,8 +246,8 @@
       <cat class="prep">al final de tot de</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">during</eng>
-      <eng class="prep">throughout</eng>
+      <eng class="prep" ipa_uk="ˈdjʊəɹɪŋ, ˈdjɔːɹɪŋ" ipa_us="ˈdjʊəɹɪŋ, ˈdjɔːɹɪŋ">during</eng>
+      <eng class="prep" ipa_uk="θɹuːˈaʊt, tɹʲuːˈæʊ" ipa_us="θɹuːˈaʊt, tɹʲuːˈæʊ">throughout</eng>
       <cat class="prep">al llarg de</cat>
       <cat class="prep">durant</cat>
       <example sent_eng="We will accept applications throughout January." sent_cat="Acceptarem sol·licituds al llarg del mes de gener." />
@@ -256,7 +256,7 @@
     <e type="word" src="" done="yes">
       <eng class="prep">relative to</eng>
       <eng class="prep" variants="compared with">compared to</eng>
-      <eng class="prep">vis-à-vis</eng>
+      <eng class="prep" ipa_uk="viːzɑːˈviː, viːzæˈviː" ipa_us="vizɑˈvi, vizəˈvi">vis-à-vis</eng>
       <cat class="prep">en comparació amb</cat>
       <cat class="prep">en comparació de</cat>
       <cat class="prep">en comparació a</cat>
@@ -270,22 +270,22 @@
       <eng class="prep">relative to</eng>
       <eng class="prep">in relation to</eng>
       <eng class="prep">in connection with</eng>
-      <eng class="prep">vis-à-vis</eng>
+      <eng class="prep" ipa_uk="viːzɑːˈviː, viːzæˈviː" ipa_us="vizɑˈvi, vizəˈvi">vis-à-vis</eng>
       <cat class="prep">en relació amb</cat>
       <cat class="prep">amb relació a</cat>
     </e>
     <e type="word" src="" done="yes">
       <eng class="prep">in front of</eng>
-      <eng class="prep">before</eng>
-      <eng class="prep">facing</eng>
-      <eng class="prep">vis-à-vis</eng>
+      <eng class="prep" ipa_uk="bɪˈfɔː" ipa_us="bɪˈfoɹ, biˈfoɹ">before</eng>
+      <eng class="prep" ipa_uk="ˈfeɪsɪŋ" ipa_us="ˈfeɪsɪŋ">facing</eng>
+      <eng class="prep" ipa_uk="viːzɑːˈviː, viːzæˈviː" ipa_us="vizɑˈvi, vizəˈvi">vis-à-vis</eng>
       <cat class="prep">enfront de</cat>
       <cat class="prep" variants="davant de">davant</cat>
       <example sent_eng="The statue was placed before the palace." sent_cat="Col·locaren l'estàtua davant del palau." />
       <example sent_eng="They sat vis-à-vis each other during the entire dinner." sent_cat="Van seure l'un davant de l'altre durant tot el sopar." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep" tags="formal">notwithstanding</eng>
+      <eng class="prep" tags="formal" ipa_uk="ˌnɒtwɪðˈstændɪŋ" ipa_us="ˌnɑtwɪθˈstændɪŋ">notwithstanding</eng>
       <cat class="prep">tot i</cat>
       <cat class="prep">malgrat</cat>
       <cat class="prep">a pesar de</cat>
@@ -293,7 +293,7 @@
       <example sent_eng="Notwithstanding some health issues, he lived many more years." sent_cat="Tot i alguns problemes de salut, va viure molts anys més." />
     </e>
     <e type="word" src="" done="yes" def_eng="facing someone or something but on the other side">
-      <eng class="prep">opposite</eng>
+      <eng class="prep" ipa_uk="ˈɒpəzɪt, ˈɒpəsɪt" ipa_us="ˈɑpəsɪt, ˈɑpsɪt">opposite</eng>
       <cat class="prep">enfront de</cat>
       <cat class="prep">davant per davant</cat>
     </e>
@@ -336,20 +336,20 @@
       <cat class="prep">arran de</cat>
     </e>
     <e src="" type="word" done="yes" remark="Causa o bescanvi.">
-      <eng class="prep">for</eng>
+      <eng class="prep" ipa_uk="fɔː, fə" ipa_us="fɔɹ, fɚ">for</eng>
       <cat class="prep">per</cat>
       <example sent_eng="Thanks for helping us out." sent_cat="Gràcies per donar-nos un cop de mà." />
       <example sent_eng="You can have this for 50 euros." sent_cat="T'ho pots quedar per cinquanta euros." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">to</eng>
+      <eng class="prep" ipa_uk="təʊ" ipa_us="toʊ">to</eng>
       <cat class="prep">per</cat>
       <cat class="prep">per a</cat>
       <example sent_eng="You went to Rome just to see her?" sent_cat="Vas anar a Roma només per a veure-la?" />
       <example sent_eng="I have some secrets to explain." sent_cat="Tinc alguns secrets per explicar." />
     </e>
     <e src="" type="word" done="yes" def_eng="For each or every.">
-      <eng class="prep">a</eng>
+      <eng class="prep" ipa_uk="eɪ̯" ipa_us="eɪ̯">a</eng>
       <cat class="prep">per</cat>
       <cat class="prep">a</cat>
       <example sent_eng="Twice a week." sent_cat="Dues vegades per setmana." />
@@ -364,8 +364,8 @@
       <example sent_eng="A prize for each victory." sent_cat="Un premi per cada victòria." />
     </e>
     <e src="" type="word" done="yes" def_eng="For each or every.">
-      <eng class="prep">for</eng>
-      <eng class="prep">per</eng>
+      <eng class="prep" ipa_uk="fɔː, fə" ipa_us="fɔɹ, fɚ">for</eng>
+      <eng class="prep" ipa_uk="pɜː" ipa_us="pɝ">per</eng>
       <cat class="prep">per</cat>
       <cat class="prep">a</cat>
       <example sent_eng="Two gold pieces per sword." sent_cat="Dues peces d'or per espasa." />
@@ -373,29 +373,29 @@
       <example sent_eng="There were three warriors from our team for each of them." sent_cat="Hi havia tres guerrers del nostre equip per cada un dels altres." />
     </e>
     <e src="" type="word" done="yes" def_cat="Receptor o destinatari.">
-      <eng class="prep">for</eng>
+      <eng class="prep" ipa_uk="fɔː, fə" ipa_us="fɔɹ, fɚ">for</eng>
       <cat class="prep">per a</cat>
       <example sent_eng="I bought a present for my sister." sent_cat="He comprat un regal per a la meva germana." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">for</eng>
+      <eng class="prep" ipa_uk="fɔː, fə" ipa_us="fɔɹ, fɚ">for</eng>
       <cat class="prep">per</cat>
       <example sent_eng="For me, you have helped them enough." sent_cat="Per mi, ja els has ajudat prou." />
     </e>
     <e src="" type="word" done="yes" remark="Direcció.">
-      <eng class="prep">at</eng>
+      <eng class="prep" ipa_uk="æt, ət" ipa_us="æt, ət">at</eng>
       <cat class="prep">a</cat>
       <cat class="prep">contra</cat>
       <example sent_eng="Do not shout at me, kid." sent_cat="A mi no em cridis, marrec." />
       <example sent_eng="He threw the hammer at the teacher." sent_cat="Va llançar el martell contra el mestre." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">with</eng>
+      <eng class="prep" ipa_uk="wɪð, wɪ" ipa_us="wɪθ, wɪð">with</eng>
       <cat class="prep">amb</cat>
       <example sent_eng="Women with power." sent_cat="Dones amb poder." />
     </e>
     <e src="" type="word" done="yes" remark="Indica l'edat.">
-      <eng class="prep">at</eng>
+      <eng class="prep" ipa_uk="æt, ət" ipa_us="æt, ət">at</eng>
       <eng class="expr">at the age of</eng>
       <cat class="prep">a</cat>
       <cat class="prep">amb</cat>
@@ -403,27 +403,27 @@
       <example sent_eng="He died at ninety-three." sent_cat="Va morir amb noranta-tres anys." />
     </e>
     <e src="" type="word" done="yes" remark="Indica un moment concret.">
-      <eng class="prep">at</eng>
+      <eng class="prep" ipa_uk="æt, ət" ipa_us="æt, ət">at</eng>
       <cat class="prep">a</cat>
       <example sent_eng="We met at 10 am." sent_cat="Ens vam trobar a les deu." />
       <example sent_eng="Shadows grow larger at night." sent_cat="A la nit, les ombres creixen." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep" tags="informal">because</eng>
+      <eng class="prep" tags="informal" ipa_uk="bɪkəz, bɪˈkɒz" ipa_us="bɪkəz, bɪˈkɒz">because</eng>
       <cat class="prep">per</cat>
       <cat class="prep">per culpa de</cat>
       <example sent_eng="She did it because boredom." sent_cat="Ho ha fet per avorriment." />
       <example sent_eng="I was late because traffic." sent_cat="He fet tard per culpa del trànsit." />
     </e>
     <e src="" type="word" done="yes" def_eng="duration of time for which an event occurs">
-      <eng class="prep">for</eng>
+      <eng class="prep" ipa_uk="fɔː, fə" ipa_us="fɔɹ, fɚ">for</eng>
       <cat class="prep">durant</cat>
       <cat class="prep">per</cat>
       <example sent_eng="We will be there for two weeks." sent_cat="Hi serem durant dues setmanes." />
       <example sent_eng="They have signed a peace agreement for three years." sent_cat="Han firmat la pau per tres anys." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">through</eng>
+      <eng class="prep" ipa_uk="θɹuː" ipa_us="θɹu">through</eng>
       <cat class="prep">per</cat>
       <cat class="prep">a través de</cat>
       <cat class="v" grammar="tr">travessar</cat>
@@ -434,65 +434,65 @@
       <example sent_eng="The bullet went through his heart." sent_cat="La bala li va travessar el cor." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">through</eng>
+      <eng class="prep" ipa_uk="θɹuː" ipa_us="θɹu">through</eng>
       <cat class="prep">per</cat>
       <cat class="conj">perquè</cat>
       <example sent_eng="We failed through ignorance." sent_cat="Hem fracassat per ignorants." />
     </e>
     <e src="" type="word" done="yes" remark="Amb verbs de moviment.">
-      <eng class="prep">to</eng>
-      <eng class="prep">into</eng>
-      <eng class="prep" tags="UK">down</eng>
+      <eng class="prep" ipa_uk="təʊ" ipa_us="toʊ">to</eng>
+      <eng class="prep" ipa_uk="ˈɪntuː" ipa_us="ˈɪntu, ɪnˈtu">into</eng>
+      <eng class="prep" tags="UK" ipa_uk="ˈdaʊ̯n" ipa_us="ˈdaʊ̯n">down</eng>
       <cat class="prep">a</cat>
       <example sent_cat="Vaig a Tortosa." sent_eng="I'm going to Tortosa." />
       <example sent_cat="No entris a la nostra habitació." sent_eng="Do not come into our room." />
       <example sent_eng="I'm going down the shop." sent_cat="Vaig a la botiga." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">into</eng>
+      <eng class="prep" ipa_uk="ˈɪntuː" ipa_us="ˈɪntu, ɪnˈtu">into</eng>
       <cat class="prep">dins</cat>
       <cat class="prep">dintre</cat>
       <cat class="prep">a</cat>
       <example sent_cat="Va ficar els diners a la motxilla." sent_eng="He put the money into his bag." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">for</eng>
+      <eng class="prep" ipa_uk="fɔː, fə" ipa_us="fɔɹ, fɚ">for</eng>
       <cat class="prep">de</cat>
       <example sent_cat="Introduïu el nom del servidor." sent_eng="Please enter the name for your server." />
     </e>
     <e src="" type="word" done="yes" remark="Destinatari o complement indirecte.">
-      <eng class="prep">to</eng>
+      <eng class="prep" ipa_uk="təʊ" ipa_us="toʊ">to</eng>
       <cat class="prep">a</cat>
       <example sent_eng="Send this to my friends." sent_cat="Envia això als meus amics." />
       <example sent_eng="Don't tell the truth to anyone." sent_cat="No expliquis la veritat a ningú." />
     </e>
     <e src="" type="word" done="yes" remark="Amb verbs com 'robar' o 'comprar'.">
-      <eng class="prep">from</eng>
+      <eng class="prep" ipa_uk="ˈfɹɒm" ipa_us="ˈfɹʌm">from</eng>
       <cat class="prep">a</cat>
       <example sent_eng="I bought this from the local store." sent_cat="Ho he comprat a la botiga del poble." />
       <example sent_eng="She stole it from me." sent_cat="M'ho va robar a mi." />
     </e>
     <e src="" type="word" done="yes" remark="En resultats i comparacions.">
-      <eng class="prep">to</eng>
+      <eng class="prep" ipa_uk="təʊ" ipa_us="toʊ">to</eng>
       <cat class="prep">a</cat>
       <cat class="prep">contra</cat>
       <example sent_eng="The match was won three to one." sent_cat="Van guanyar el partit tres a un." />
       <example sent_eng="His party lost one vote to five." sent_cat="El seu partit va perdre amb un vot contra cinc." />
     </e>
     <e src="" type="word" done="yes" remark="Duració d'un procés.">
-      <eng class="prep">in</eng>
+      <eng class="prep" ipa_uk="ən, ɪn" ipa_us="ən, ɪn">in</eng>
       <cat class="prep">en</cat>
       <example sent_eng="He wrote the song in 2 hours." sent_cat="Va compondre la cançó en dues hores." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">in</eng>
+      <eng class="prep" ipa_uk="ən, ɪn" ipa_us="ən, ɪn">in</eng>
       <cat class="prep">en</cat>
       <example sent_eng="They were singing in Flemish." sent_cat="Cantaven en flamenc." />
       <example sent_eng="In Catalan, there are some words ending in -ívol." sent_cat="En català, hi ha algunes paraules que acaben en -ívol." />
       <example sent_eng="The pilot is in a coma." sent_cat="El pilot està en coma." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">about</eng>
+      <eng class="prep" ipa_uk="əˈbaʊ̯t" ipa_us="əˈbaʊ̯t">about</eng>
       <cat class="prep">sobre</cat>
       <cat class="prep">al voltant de</cat>
       <cat class="prep">de</cat>
@@ -502,8 +502,8 @@
       <example sent_eng="We will talk about another book." sent_cat="Parlarem d'un altre llibre." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">concerning</eng>
-      <eng class="prep">regarding</eng>
+      <eng class="prep" ipa_uk="kənˈsɜːnɪŋ" ipa_us="kənˈsɝnɪŋ">concerning</eng>
+      <eng class="prep" ipa_uk="ɹɪˈɡɑːdɪŋ" ipa_us="ɹɪˈɡɑɹdɪŋ">regarding</eng>
       <eng class="prep">relating to</eng>
       <cat class="prep">sobre</cat>
       <cat class="prep">referent a</cat>
@@ -522,31 +522,19 @@
       <cat class="prep">conforme a</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">after</eng>
+      <eng class="prep" ipa_uk="ˈɑːftə" ipa_us="ˈæftəɹ">after</eng>
       <cat class="prep">darrere</cat>
       <cat class="prep">darrere de</cat>
       <cat class="prep">rere</cat>
       <example sent_eng="The tornado left great chaos after him." sent_cat="L'huracà va deixar un caos enorme darrere seu." />
     </e>
-    <e done="yes" src="" type="word">
-      <eng class="prep">after</eng>
-      <eng class="prep">following</eng>
-      <eng class="prep">immediately after</eng>
-      <cat class="prep">acabat de</cat>
-      <cat class="prep">després de</cat>
-      <cat class="prep">en acabat de</cat>
-      <cat class="prep">arran de</cat>
-      <cat class="prep" tags="col·loquial">encabat de</cat>
-      <example sent_eng="After the match, we would go to the bar." sent_cat="En acabat del partit, anàvem al bar." />
-      <example sent_eng="Following the flight, they took a bus." sent_cat="Després del vol, van agafar un autobús." />
-    </e>
     <e src="" type="word" done="yes" remark="Indica el final d'un període de temps.">
-      <eng class="prep">after</eng>
+      <eng class="prep" ipa_uk="ˈɑːftə" ipa_us="ˈæftəɹ">after</eng>
       <cat class="prep">al cap de</cat>
       <example sent_eng="After ten minutes, there were only two books left." sent_cat="Al cap de deu minuts, només quedaven dos llibres." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">after</eng>
+      <eng class="prep" ipa_uk="ˈɑːftə" ipa_us="ˈæftəɹ">after</eng>
       <cat class="prep">després de</cat>
       <cat class="prep">darrere</cat>
       <cat class="prep">darrere de</cat>
@@ -554,7 +542,7 @@
       <example sent_eng="In the race, my brother finished after me." sent_cat="A la cursa, el meu germà va arribar després de mi." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">after</eng>
+      <eng class="prep" ipa_uk="ˈɑːftə" ipa_us="ˈæftəɹ">after</eng>
       <cat class="v" grammar="tr">buscar</cat>
       <cat class="v" grammar="tr">cercar</cat>
       <cat class="v" grammar="tr">perseguir</cat>
@@ -563,7 +551,7 @@
       <example sent_eng="The police are after you!" sent_cat="La policia t'està perseguint!" />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">after</eng>
+      <eng class="prep" ipa_uk="ˈɑːftə" ipa_us="ˈæftəɹ">after</eng>
       <eng class="prep">right after</eng>
       <cat class="prep">damunt</cat>
       <cat class="prep">damunt de</cat>
@@ -593,20 +581,20 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep">along with</eng>
-      <eng class="prep">together with</eng>
-      <eng class="prep">alongside</eng>
+      <eng class="prep" ipa_uk="tʊˈɡɛðə(ɹ)wɪð" ipa_us="tʊˈɡɛðɚ wɪθ">together with</eng>
+      <eng class="prep" ipa_uk="əˌlɒŋˈsaɪd" ipa_us="əˌlɔŋˈsaɪd, əˌlɑŋˈsaɪd">alongside</eng>
       <cat class="prep">juntament amb</cat>
       <cat class="prep">junt amb</cat>
       <cat class="prep">en companyia de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">along</eng>
+      <eng class="prep" ipa_uk="əˈlɒŋ" ipa_us="əˈɫɔŋ">along</eng>
       <cat class="prep">al llarg de</cat>
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep">in the middle of</eng>
-      <eng class="prep" tags="formal" after="abstract noun">amid</eng>
-      <eng class="prep" tags="literary" after="abstract noun">amidst</eng>
+      <eng class="prep" tags="formal" after="abstract noun" ipa_uk="əˈmɪd" ipa_us="əˈmɪd">amid</eng>
+      <eng class="prep" tags="literary" after="abstract noun" ipa_uk="aˈmɪdst, əˈmɪtst" ipa_us="aˈmɪdst, əˈmɪtst">amidst</eng>
       <eng class="prep" tags="literary">in the midst of</eng>
       <cat class="prep">enmig de</cat>
       <cat class="prep">entremig de</cat>
@@ -614,14 +602,14 @@
       <example sent_eng="He winked at me and vanished in the middle of the confusion." sent_cat="Em va picar l'ullet i es va fer fonedís entremig de la confusió." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">among</eng>
-      <eng class="prep" tags="literary">amongst</eng>
+      <eng class="prep" ipa_uk="əˈmʌŋ" ipa_us="əˈmʌŋ">among</eng>
+      <eng class="prep" tags="literary" ipa_uk="əˈmʌŋst" ipa_us="əˈmʌŋst">amongst</eng>
       <cat class="prep">de</cat>
       <example sent_eng="He is among the few who have won this grueling race." sent_cat="És dels pocs que ha guanyat aquesta cursa esgotadora." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">among</eng>
-      <eng class="prep" tags="literary">amongst</eng>
+      <eng class="prep" ipa_uk="əˈmʌŋ" ipa_us="əˈmʌŋ">among</eng>
+      <eng class="prep" tags="literary" ipa_uk="əˈmʌŋst" ipa_us="əˈmʌŋst">amongst</eng>
       <cat class="prep">entre</cat>
       <cat class="prep">enmig de</cat>
       <cat class="prep">entremig de</cat>
@@ -631,13 +619,13 @@
     <e src="" type="word" done="yes" def_cat="exceptuant">
       <eng class="prep">apart from</eng>
       <eng class="prep">aside from</eng>
-      <eng class="prep">besides</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪdz" ipa_us="bɪˈsaɪdz, bəˈsaɪdz">besides</eng>
       <cat class="prep">a part de</cat>
       <cat class="prep">a banda de</cat>
     </e>
     <e src="" type="word" done="yes" def_cat="a més de">
-      <eng class="prep">besides</eng>
-      <eng class="prep">as well as</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪdz" ipa_us="bɪˈsaɪdz, bəˈsaɪdz">besides</eng>
+      <eng class="prep" ipa_uk="əz ˈwɛl æz, əz ˈwɛl əz" ipa_us="əz ˈwɛl æz, əz ˈwɛl əz">as well as</eng>
       <cat class="prep">a més de</cat>
       <cat class="prep">a més a més de</cat>
       <cat class="prep">a part de</cat>
@@ -645,7 +633,7 @@
     </e>
     <e done="yes" src="" type="word">
       <eng class="prep">in addition to</eng>
-      <eng class="prep">alongside</eng>
+      <eng class="prep" ipa_uk="əˌlɒŋˈsaɪd" ipa_us="əˌlɔŋˈsaɪd, əˌlɑŋˈsaɪd">alongside</eng>
       <cat class="prep">a més de</cat>
       <cat class="prep">a més a més de</cat>
     </e>
@@ -658,7 +646,7 @@
       <example sent_eng="Apropos of your email, I have a few questions." sent_cat="Quant al teu correu, tinc unes quantes preguntes." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="adj">mid</eng>
+      <eng class="adj" ipa_uk="mɪd" ipa_us="mɪd">mid</eng>
       <eng class="prep">around the middle of</eng>
       <eng class="prep">in the middle of</eng>
       <cat class="prep">a mitjan</cat>
@@ -666,8 +654,8 @@
       <example sent_eng="mid-August" sent_cat="a mitjan agost" />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep" tags="UK">round</eng>
-      <eng class="prep" tags="US">around</eng>
+      <eng class="prep" tags="UK" ipa_uk="ˈɹaʊ̯nd" ipa_us="ˈɹaʊ̯nd">round</eng>
+      <eng class="prep" tags="US" ipa_uk="əˈɹaʊnd" ipa_us="əˈɹaʊnd">around</eng>
       <cat class="prep">al voltant de</cat>
       <cat class="adv">al voltant</cat>
       <cat class="v" grammar="tr">envoltar</cat>
@@ -676,9 +664,9 @@
       <example sent_eng="There were many people around the dog." sent_cat="El gos tenia molta gent tot al voltant." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep" tags="UK">round</eng>
-      <eng class="prep" tags="US">around</eng>
-      <eng class="prep">about</eng>
+      <eng class="prep" tags="UK" ipa_uk="ˈɹaʊ̯nd" ipa_us="ˈɹaʊ̯nd">round</eng>
+      <eng class="prep" tags="US" ipa_uk="əˈɹaʊnd" ipa_us="əˈɹaʊnd">around</eng>
+      <eng class="prep" ipa_uk="əˈbaʊ̯t" ipa_us="əˈbaʊ̯t">about</eng>
       <cat class="prep">al voltant de</cat>
       <cat class="prep">arreu de</cat>
       <cat class="prep" feminine="per tota">per tot</cat>
@@ -688,21 +676,11 @@
       <example sent_eng="There were people running about the factory." sent_cat="Hi havia gent corrent per la fàbrica." />
       <example sent_eng="We will set our stalls about the square." sent_cat="Muntarem les parades al voltant de la plaça." />
     </e>
-    <e done="yes" src="" type="word" def_eng="As a consequence of something." def_cat="Com a conseqüència d'alguna cosa.">
-      <eng class="prep">as a consequence of</eng>
-      <eng class="prep">following</eng>
-      <eng class="prep">due to</eng>
-      <eng class="prep">as a result of</eng>
-      <cat class="prep">a conseqüència de</cat>
-      <cat class="prep">arran de</cat>
-      <cat class="prep">per obra de</cat>
-      <cat class="expr">obra de</cat>
-    </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">as for</eng>
+      <eng class="prep" ipa_uk="æz fə, æz fɔːɹ" ipa_us="æz fə, æz fɔːɹ">as for</eng>
       <eng class="prep">as regards</eng>
       <eng class="prep">in regard to</eng>
-      <eng class="prep">regarding</eng>
+      <eng class="prep" ipa_uk="ɹɪˈɡɑːdɪŋ" ipa_us="ɹɪˈɡɑɹdɪŋ">regarding</eng>
       <eng class="prep">with regard to</eng>
       <cat class="prep">a propòsit de</cat>
       <cat class="prep">amb relació a</cat>
@@ -718,7 +696,7 @@
       <example sent_eng="As for the rest, you are all welcome." sent_cat="Quant a la resta, sou tots benvinguts." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">as</eng>
+      <eng class="prep" ipa_uk="əz, æz" ipa_us="əz, æz">as</eng>
       <cat class="prep">com a</cat>
       <cat class="prep">en qualitat de</cat>
       <example sent_eng="As the coach, what do you think?" sent_cat="Com a entrenador, què en penses?" />
@@ -755,11 +733,11 @@
       <example sent_eng="The school is 5 minutes away from home." sent_cat="L'escola és a cinc minuts de casa." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">bar</eng>
-      <eng class="prep">barring</eng>
-      <eng class="prep">but</eng>
+      <eng class="prep" ipa_uk="bɑː" ipa_us="bɑɹ">bar</eng>
+      <eng class="prep" ipa_uk="ˈbɑːɹɪŋ(ɡ)" ipa_us="ˈbɑɹɪŋ">barring</eng>
+      <eng class="prep" ipa_uk="ˈbʌt, ˈbət" ipa_us="ˈbʌt, ˈbət">but</eng>
       <eng class="prep">except for</eng>
-      <eng class="prep">except</eng>
+      <eng class="prep" ipa_uk="ɪkˈsɛpt, ɛkˈsɛpt" ipa_us="ɪkˈsɛpt, ɛkˈsɛpt">except</eng>
       <cat class="prep">excepte</cat>
       <cat class="prep">llevat de</cat>
       <cat class="prep">menys</cat>
@@ -804,156 +782,156 @@
       <example sent_eng="She was excluded by reason of her health." sent_cat="La'n van excloure per la seva salut." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">before</eng>
+      <eng class="prep" ipa_uk="bɪˈfɔː" ipa_us="bɪˈfoɹ, biˈfoɹ">before</eng>
       <cat class="prep">abans de</cat>
       <example sent_eng="This will all be over before Christmas." sent_cat="Tot això s'haurà acabat abans de Nadal." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">before</eng>
+      <eng class="prep" ipa_uk="bɪˈfɔː" ipa_us="bɪˈfoɹ, biˈfoɹ">before</eng>
       <cat class="prep">per sobre de</cat>
       <example sent_eng="We value quality before quantity." sent_cat="Valorem la qualitat per sobre de la quantitat." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="prep">at the back of</eng>
-      <eng class="prep">behind</eng>
+      <eng class="prep" ipa_uk="bɪˈhaɪnd, bəˈhaɪnd" ipa_us="ˈbiˌhaɪnd, biˈhaɪnd">behind</eng>
       <cat class="prep">darrere de</cat>
       <cat class="prep">darrere</cat>
       <cat class="prep">rere</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">below</eng>
+      <eng class="prep" ipa_uk="bɪˈləʊ" ipa_us="bɪˈloʊ">below</eng>
       <cat class="prep">sota</cat>
       <cat class="prep">a sota</cat>
       <cat class="prep">sota de</cat>
       <cat class="prep">a sota de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">below</eng>
-      <eng class="prep">underneath</eng>
+      <eng class="prep" ipa_uk="bɪˈləʊ" ipa_us="bɪˈloʊ">below</eng>
+      <eng class="prep" ipa_uk="ˌʌndəˈniːθ" ipa_us="ˌʌndɚˈniθ, ˌʌndɚˈnið">underneath</eng>
       <cat class="prep">davall</cat>
       <cat class="prep">davall de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beneath</eng>
+      <eng class="prep" ipa_uk="bɪˈniːθ" ipa_us="bɪˈniːθ">beneath</eng>
       <cat class="prep">per sota</cat>
       <cat class="prep">per sota de</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">by</eng>
-      <eng class="prep">beside</eng>
-      <eng class="prep">besides</eng>
-      <eng class="prep">next to</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪd" ipa_us="bɪˈsaɪd, biˈsaɪd">beside</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪdz" ipa_us="bɪˈsaɪdz, bəˈsaɪdz">besides</eng>
+      <eng class="prep" ipa_uk="ˈnɛkst ˌtuː, ˈnekst ˌtuː" ipa_us="ˈnɛkst ˌtu, -tə">next to</eng>
       <cat class="prep">al costat de</cat>
       <example sent_eng="The gym is by the river." sent_cat="El gimnàs és al costat del riu." />
       <example sent_eng="There are two mice beside the cat." sent_cat="Hi ha dos ratolins al costat del gat." />
       <example sent_eng="My sister stands next to the coach." sent_cat="La meva germana és al costat de l'entrenadora." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beside</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪd" ipa_us="bɪˈsaɪd, biˈsaɪd">beside</eng>
       <cat class="prep">a prop de</cat>
       <cat class="prep">a la vora de</cat>
       <cat class="prep">vora</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beside</eng>
-      <eng class="prep">besides</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪd" ipa_us="bɪˈsaɪd, biˈsaɪd">beside</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪdz" ipa_us="bɪˈsaɪdz, bəˈsaɪdz">besides</eng>
       <cat class="prep">a més a més de</cat>
       <cat class="prep">a més de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beside</eng>
-      <eng class="prep">besides</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪd" ipa_us="bɪˈsaɪd, biˈsaɪd">beside</eng>
+      <eng class="prep" ipa_uk="bɪˈsaɪdz" ipa_us="bɪˈsaɪdz, bəˈsaɪdz">besides</eng>
       <eng class="prep">outside of</eng>
       <cat class="prep">fora de</cat>
       <cat class="prep">llevat de</cat>
       <cat class="prep">a part de</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep" after="two options">between</eng>
+      <eng class="prep" after="two options" ipa_uk="bɪˈtwiːn" ipa_us="bəˈtwin, bɪˈtwin">between</eng>
       <cat class="prep">entre</cat>
       <example sent_eng="I placed the book between the table and the window." sent_cat="Vaig posar el llibre entre la taula i la finestra." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beyond</eng>
+      <eng class="prep" ipa_uk="bɪˈjɒnd" ipa_us="biˈ(j)ɑnd">beyond</eng>
       <cat class="prep">més enllà de</cat>
       <cat class="prep" tags="antic">allèn de</cat>
       <example sent_eng="He lives beyond the mountains." sent_cat="Viu més enllà de les muntanyes." />
       <example sent_eng="The answer lies beyond the valley." sent_cat="La resposta rau allèn de la vall." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beyond</eng>
-      <eng class="prep">past</eng>
+      <eng class="prep" ipa_uk="bɪˈjɒnd" ipa_us="biˈ(j)ɑnd">beyond</eng>
+      <eng class="prep" ipa_uk="pɑːst" ipa_us="pæst">past</eng>
       <cat class="prep">passant</cat>
       <cat class="prep" feminine="passada">passat</cat>
       <example sent_eng="No swimming beyond the bridge." sent_cat="Prohibit nedar passat el pont." />
       <example sent_eng="No swimming past the bridge." sent_cat="Prohibit nedar passat el pont." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">past</eng>
+      <eng class="prep" ipa_uk="pɑːst" ipa_us="pæst">past</eng>
       <cat class="expr" no_lemma="yes">s'usa per a indicar el temps passat des d'una hora</cat>
       <example sent_eng="half past two" sent_cat="dos quarts de tres" />
       <example sent_eng="a quarter past two" sent_cat="un quart de tres" />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">to</eng>
+      <eng class="prep" ipa_uk="təʊ" ipa_us="toʊ">to</eng>
       <cat class="expr" no_lemma="yes">s'usa per a expressa el temps fins a una hora</cat>
       <example sent_eng="a quarter to three" sent_cat="tres quarts de tres" />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beyond</eng>
+      <eng class="prep" ipa_uk="bɪˈjɒnd" ipa_us="biˈ(j)ɑnd">beyond</eng>
       <cat class="prep">per sobre de</cat>
       <cat class="v" grammar="tr">superar</cat>
       <example sent_eng="Your result was beyond our expectations." sent_cat="El teu resultat va superar les nostres expectatives." />
       <example sent_eng="The task was beyond his capabilities." sent_cat="La tasca estava per sobre de les seves capacitats." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beyond</eng>
+      <eng class="prep" ipa_uk="bɪˈjɒnd" ipa_us="biˈ(j)ɑnd">beyond</eng>
       <cat class="prep">fora de</cat>
       <cat class="v" grammar="intr">escapar a</cat>
       <example sent_eng="The book was beyond our grasp." sent_cat="El llibre estava fora del nostre abast." />
       <example sent_eng="Her reasoning was beyond our comprehension." sent_cat="El seu raonament escapava a la nostra comprensió." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">beyond</eng>
+      <eng class="prep" ipa_uk="bɪˈjɒnd" ipa_us="biˈ(j)ɑnd">beyond</eng>
       <cat class="prep">per sobre de</cat>
       <cat class="prep">més de</cat>
       <example sent_eng="Only one woman has lived beyond 120 years." sent_cat="Només una persona ha viscut més de cent vint anys." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep">by repeatedly</eng>
-      <eng class="prep" tags="formal">by dint of</eng>
+      <eng class="prep" tags="formal" ipa_uk="baɪ ˈdɪnt ɒv" ipa_us="baɪ ˈdɪnt ʌv">by dint of</eng>
       <cat class="prep">a força de</cat>
       <cat class="prep">a còpia de</cat>
       <example sent_eng="You can soften it by repeatedly adding water to it." sent_cat="Ho pots estovar a força de tirar-hi aigua." />
       <example sent_eng="We will achieve our goal by dint of working day and night." sent_cat="Atenyerem el nostre fi a còpia de treballar nit i dia." />
     </e>
     <e src="" type="word" done="yes" remark="En quantitats.">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">a</cat>
       <example sent_eng="By the dozen." sent_cat="A dotzenes." />
     </e>
     <e src="" type="word" done="yes" remark="Indica un progrés.">
-      <eng class="prep">by</eng>
-      <eng class="prep">after</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
+      <eng class="prep" ipa_uk="ˈɑːftə" ipa_us="ˈæftəɹ">after</eng>
       <cat class="prep">a</cat>
       <cat class="prep">rere</cat>
       <example sent_eng="Day by day" sent_cat="Dia a dia." />
       <example sent_eng="Year after year." sent_cat="Any rere any." />
     </e>
     <e src="" type="word" done="yes" remark="En quantitats.">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">de</cat>
       <example sent_eng="Success rate has increased by 7%." sent_cat="La taxa d'èxit ha augmentat d'un 7%." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">en</cat>
       <cat class="prep">per</cat>
       <example sent_eng="By pressing down this special key, you will hear a melody." sent_cat="En prémer aquesta tecla especial, sentiràs una melodia." />
       <example sent_eng="By doing this, you will get an award." sent_cat="Us donaran un premi per haver fet això." />
     </e>
     <e src="" type="word" done="yes" remark="Indica el mitjà, la forma o la manera.">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">amb</cat>
       <cat class="prep">per</cat>
       <cat class="prep">per mitjà de</cat>
@@ -961,37 +939,37 @@
       <example sent_eng="Death by exhaustion." sent_cat="Mort per extenuació." />
     </e>
     <e src="" type="word" done="yes" remark="Indica el mitjà.">
-      <eng class="prep">via</eng>
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="ˈvaɪə, ˈviːə" ipa_us="ˈvaɪə, ˈviːə">via</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">mitjançant</cat>
       <cat class="prep">per mitjà de</cat>
       <cat class="prep">per</cat>
       <example sent_eng="We will send the results via post." sent_cat="Enviarem els resultats per correu postal." />
     </e>
     <e src="" type="word" done="yes" remark="En mesures.">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">per</cat>
       <example sent_eng="4 by 4 meters." sent_cat="4 metres per 4." />
     </e>
     <e src="" type="word" done="yes" remark="Indica l'agent o l'autor.">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">de</cat>
       <example sent_eng="A play by Shakespeare." sent_cat="Una obra de Shakespeare." />
     </e>
     <e src="" type="word" done="yes" remark="Indica l'agent o la causa.">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">per</cat>
       <cat class="prep">per part de</cat>
       <example sent_eng="Works published by him are usually good." sent_cat="Les obres publicades per ell solen ser bones." />
       <example sent_eng="The proposal was well accepted by the students." sent_cat="La proposta va ser ben rebuda per part dels estudiants." />
     </e>
     <e src="" type="word" done="yes" def_eng="past, close to">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">per davant de</cat>
       <cat class="prep">prop de</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <eng class="prep">in accordance with</eng>
       <cat class="prep">segons</cat>
       <cat class="prep">d'acord amb</cat>
@@ -1003,7 +981,7 @@
       <cat class="prep">a l'empara de</cat>
     </e>
     <e src="" type="word" done="yes" def_eng="time at or before">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">abans que</cat>
       <cat class="prep">abans de</cat>
       <cat class="prep">no més tard que</cat>
@@ -1015,14 +993,14 @@
       <example sent_eng="By the time they get here, we will be long gone." sent_cat="Quan arribin, ja farà estona que haurem marxat." />
     </e>
     <e src="" type="word" done="yes" remark="Indica un mitjà de transport.">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">amb</cat>
       <cat class="prep">en</cat>
       <example sent_eng="We will travel by plane." sent_cat="Viatjarem amb avió." />
       <example sent_eng="They came by car." sent_cat="Han vingut en cotxe." />
     </e>
     <e src="" type="word" done="yes" remark="Indica una part del dia.">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">de</cat>
       <cat class="prep">a</cat>
       <example sent_eng="We will meet by night." sent_cat="Ens trobarem de nit." />
@@ -1030,7 +1008,7 @@
     </e>
     <e src="" type="word" done="yes" def_cat="Punt intermig per on passa quelcom.">
       <eng class="prep">by way of</eng>
-      <eng class="prep">via</eng>
+      <eng class="prep" ipa_uk="ˈvaɪə, ˈviːə" ipa_us="ˈvaɪə, ˈviːə">via</eng>
       <cat class="prep">per</cat>
       <cat class="prep">via</cat>
       <cat class="prep">passant per</cat>
@@ -1038,19 +1016,19 @@
       <example sent_eng="We took the train to Berlin via Düsseldorf." sent_cat="Vam agafar el tren que anava a Berlín passant per Düsseldorf." />
     </e>
     <e src="" type="word" done="yes" def_eng="meaning">
-      <eng class="prep">by</eng>
+      <eng class="prep" ipa_uk="baɪ" ipa_us="baɪ">by</eng>
       <cat class="prep">amb</cat>
       <cat class="prep">per</cat>
       <example sent_eng="What do you mean by 'finished'?" sent_cat="Què vols dir amb 'acabat'?" />
       <example sent_eng="What do you understand by 'finished'?" sent_cat="Què entens per 'acabat'?" />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">considering</eng>
+      <eng class="prep" ipa_uk="kənˈsɪdəɹɪŋ" ipa_us="kənˈsɪdəɹɪŋ">considering</eng>
       <cat class="prep">tenint en compte</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">considering</eng>
-      <eng class="prep">given</eng>
+      <eng class="prep" ipa_uk="kənˈsɪdəɹɪŋ" ipa_us="kənˈsɪdəɹɪŋ">considering</eng>
+      <eng class="prep" ipa_uk="ˈɡɪvən" ipa_us="ˈɡɪvən">given</eng>
       <cat class="adv">atenent</cat>
       <cat class="adv">considerant</cat>
       <cat class="prep">en vista de</cat>
@@ -1059,7 +1037,7 @@
       <example sent_eng="Given the situation, we decided to call 911." sent_cat="En vista de la situació, vam decidir de trucar al 112." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">despite</eng>
+      <eng class="prep" ipa_uk="dɪˈspaɪt" ipa_us="dɪˈspaɪt">despite</eng>
       <eng class="prep">in spite of</eng>
       <cat class="prep">malgrat</cat>
       <cat class="prep">tot i</cat>
@@ -1068,23 +1046,23 @@
       <example sent_eng="Despite his age, he held firmly." sent_cat="Malgrat la seva edat, va aguantar amb fermesa." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">despite</eng>
+      <eng class="prep" ipa_uk="dɪˈspaɪt" ipa_us="dɪˈspaɪt">despite</eng>
       <cat class="prep">amb indiferència de</cat>
       <cat class="prep">al marge de</cat>
       <cat class="prep">malgrat</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">down</eng>
+      <eng class="prep" ipa_uk="ˈdaʊ̯n" ipa_us="ˈdaʊ̯n">down</eng>
       <cat class="adv">avall</cat>
       <example sent_eng="I fell down the slope." sent_cat="Vaig caure pendent avall." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">down</eng>
+      <eng class="prep" ipa_uk="ˈdaʊ̯n" ipa_us="ˈdaʊ̯n">down</eng>
       <cat class="prep">per</cat>
       <example sent_eng="She was walking down the street." sent_cat="Caminava pel carrer." />
     </e>
     <e done="yes" src="" type="word" remark="Indica el moment en què comença quelcom.">
-      <eng class="prep">from</eng>
+      <eng class="prep" ipa_uk="ˈfɹɒm" ipa_us="ˈfɹʌm">from</eng>
       <eng class="prep">starting from</eng>
       <cat class="prep">a partir de</cat>
       <cat class="prep">des de</cat>
@@ -1095,21 +1073,21 @@
       <example sent_eng="Starting from this release, all books will be numbered." sent_cat="A partir d'aquest llançament, tots els llibres estaran numerats." />
     </e>
     <e done="yes" src="" type="word" remark="Lloc.">
-      <eng class="prep">from</eng>
+      <eng class="prep" ipa_uk="ˈfɹɒm" ipa_us="ˈfɹʌm">from</eng>
       <cat class="prep">des de</cat>
       <cat class="prep">de</cat>
       <example sent_eng="The athletes will be running from Girona to Tarragona." sent_cat="Els atletes correran de Girona a Tarragona." />
       <example sent_eng="Many people send letters from Antarctica." sent_cat="Molta gent envia cartes des de l'Antàrtida." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">from</eng>
+      <eng class="prep" ipa_uk="ˈfɹɒm" ipa_us="ˈfɹʌm">from</eng>
       <cat class="prep">de</cat>
       <cat class="prep" feminine="oriünda de">oriünd de</cat>
       <example sent_eng="He is from New Zealand." sent_cat="És de Nova Zelanda." />
       <example sent_eng="The first rider from Eritrea." sent_cat="El primer ciclista oriünd d'Eritrea." />
     </e>
     <e src="" done="yes">
-      <eng class="prep">from</eng>
+      <eng class="prep" ipa_uk="ˈfɹɒm" ipa_us="ˈfɹʌm">from</eng>
       <cat class="prep">de</cat>
       <cat class="adj">procedent de</cat>
       <cat class="adj">provinent de</cat>
@@ -1146,8 +1124,8 @@
       <cat class="prep">a canvi de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">pro</eng>
-      <eng class="prep">for</eng>
+      <eng class="prep" ipa_uk="pɹəʊ" ipa_us="pɹoʊ">pro</eng>
+      <eng class="prep" ipa_uk="fɔː, fə" ipa_us="fɔɹ, fɚ">for</eng>
       <eng class="prep" tags="UK">in favour of</eng>
       <eng class="prep" tags="US">in favor of</eng>
       <cat class="pfx">pro</cat>
@@ -1181,7 +1159,7 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep">in the middle of</eng>
-      <eng class="prep">during</eng>
+      <eng class="prep" ipa_uk="ˈdjʊəɹɪŋ, ˈdjɔːɹɪŋ" ipa_us="ˈdjʊəɹɪŋ, ˈdjɔːɹɪŋ">during</eng>
       <cat class="prep">enmig de</cat>
       <cat class="prep">a mitjan</cat>
       <cat class="prep" feminine="a mitja">a mig</cat>
@@ -1197,7 +1175,7 @@
       <cat class="prep">en vista de</cat>
     </e>
     <e done="yes" src="" type="word" remark="Lloc.">
-      <eng class="prep">in</eng>
+      <eng class="prep" ipa_uk="ən, ɪn" ipa_us="ən, ɪn">in</eng>
       <cat class="prep">a</cat>
       <cat class="prep">en</cat>
       <example sent_eng="The book is in the classroom." sent_cat="El llibre és a la classe." />
@@ -1205,7 +1183,7 @@
       <example sent_eng="He lives in a small town." sent_cat="Viu en un poble petit." />
     </e>
     <e src="" type="word" done="yes" remark="Lloc.">
-      <eng class="prep">at</eng>
+      <eng class="prep" ipa_uk="æt, ət" ipa_us="æt, ət">at</eng>
       <cat class="prep">a</cat>
       <cat class="prep">en</cat>
       <example sent_eng="She is at school." sent_cat="És a l'escola." />
@@ -1213,9 +1191,9 @@
       <example sent_eng="To be at Mass." sent_cat="Ser a missa." />
     </e>
     <e done="yes" remark="Lloc." src="" type="word">
-      <eng class="prep">in</eng>
-      <eng class="prep">inside</eng>
-      <eng class="prep">within</eng>
+      <eng class="prep" ipa_uk="ən, ɪn" ipa_us="ən, ɪn">in</eng>
+      <eng class="prep" ipa_uk="ˈɪnsaɪd, ˌɪnˈsaɪd" ipa_us="ˈɪnsaɪd, ˌɪnˈsaɪd">inside</eng>
+      <eng class="prep" ipa_uk="wɪðˈɪn" ipa_us="wɪðˈɪn, wɪˈθɪn">within</eng>
       <cat class="prep">a</cat>
       <cat class="prep">en</cat>
       <cat class="prep">dins</cat>
@@ -1229,26 +1207,26 @@
       <example sent_eng="The keys are inside the drawer." sent_cat="Les claus són dintre del calaix." />
     </e>
     <e src="" type="word" done="yes" remark="Indica el temps que falta perquè passi quelcom.">
-      <eng class="prep">in</eng>
-      <eng class="prep">within</eng>
+      <eng class="prep" ipa_uk="ən, ɪn" ipa_us="ən, ɪn">in</eng>
+      <eng class="prep" ipa_uk="wɪðˈɪn" ipa_us="wɪðˈɪn, wɪˈθɪn">within</eng>
       <cat class="prep">d'aquí a</cat>
       <cat class="prep">dins de</cat>
       <cat class="prep">dintre de</cat>
       <example sent_eng="The match will start within five minutes." sent_cat="El partit començarà d'aquí a cinc minuts." />
     </e>
     <e src="" type="word" done="yes" remark="Indica el temps màxim que falta perquè passi quelcom.">
-      <eng class="prep">within</eng>
+      <eng class="prep" ipa_uk="wɪðˈɪn" ipa_us="wɪðˈɪn, wɪˈθɪn">within</eng>
       <cat class="prep">en menys de</cat>
       <example sent_eng="I can read this book within two days." sent_cat="Puc llegir aquest llibre en menys de dos dies." />
     </e>
     <e src="" type="word" done="yes" remark="Distància.">
-      <eng class="prep">within</eng>
+      <eng class="prep" ipa_uk="wɪðˈɪn" ipa_us="wɪðˈɪn, wɪˈθɪn">within</eng>
       <cat class="prep">a menys de</cat>
       <example sent_eng="The village is within five miles." sent_cat="El poble és a menys de vuit quilòmetres." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="prep">instead of</eng>
-      <eng class="prep" tags="formal">in lieu of</eng>
+      <eng class="prep" tags="formal" ipa_uk="ɪn ljuː əv, ɪn ljuː ɒv" ipa_us="ɪn luː əv, ɪn luː ɑːv">in lieu of</eng>
       <cat class="prep">en comptes de</cat>
       <cat class="prep">en lloc de</cat>
     </e>
@@ -1270,7 +1248,7 @@
       <example sent_eng="The gas station is across from the store." sent_cat="La gasolinera és davant per davant de la botiga." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">across</eng>
+      <eng class="prep" ipa_uk="əˈkɹɒs" ipa_us="əˈkɹɔs">across</eng>
       <eng class="prep">just across</eng>
       <eng class="prep">straight across</eng>
       <eng class="prep">right across</eng>
@@ -1283,46 +1261,46 @@
       <example sent_eng="You will find one just across this street." sent_cat="En trobaràs un a l'altra banda d'aquest carrer." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">like</eng>
+      <eng class="prep" ipa_uk="laɪ̯k, lɔɪ̯k" ipa_us="laɪ̯k, lɔɪ̯k">like</eng>
       <cat class="adv">com</cat>
       <example sent_eng="This is for people like you." sent_cat="Això és per a gent com tu." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">like</eng>
+      <eng class="prep" ipa_uk="laɪ̯k, lɔɪ̯k" ipa_us="laɪ̯k, lɔɪ̯k">like</eng>
       <eng class="prep">such as</eng>
       <cat class="adv">com</cat>
       <cat class="adv">com ara</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">like</eng>
+      <eng class="prep" ipa_uk="laɪ̯k, lɔɪ̯k" ipa_us="laɪ̯k, lɔɪ̯k">like</eng>
       <cat class="adj" feminine="pròpia de">propi de</cat>
       <cat class="adj" feminine="típica de">típic de</cat>
       <example sent_eng="That's just like him." sent_cat="Això és típic d'ell." />
       <example sent_eng="This is not like her." sent_cat="Això no és propi d'ella." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep" tags="informal">minus</eng>
+      <eng class="prep" tags="informal" ipa_uk="ˈmaɪnəs" ipa_us="ˈmaɪnəs">minus</eng>
       <cat class="prep">sense</cat>
       <example sent_eng="I had to ride my bike minus my helmet." sent_cat="Vaig haver de pedalar sense casc." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">minus</eng>
+      <eng class="prep" ipa_uk="ˈmaɪnəs" ipa_us="ˈmaɪnəs">minus</eng>
       <cat class="expr">sota zero</cat>
       <example sent_eng="It was minus seven." sent_cat="Hi havia set graus sota zero." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">minus</eng>
+      <eng class="prep" ipa_uk="ˈmaɪnəs" ipa_us="ˈmaɪnəs">minus</eng>
       <cat class="adv">menys</cat>
       <example sent_eng="Ten minus four is six." sent_cat="Deu menys quatre fa sis." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">plus</eng>
+      <eng class="prep" ipa_uk="ˈplʌs" ipa_us="ˈplʌs">plus</eng>
       <cat class="adv">més</cat>
       <example sent_eng="Four plus six is ten." sent_cat="Quatre més sis fa deu." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="prep">close to</eng>
-      <eng class="prep">near</eng>
+      <eng class="prep" ipa_uk="nɪə" ipa_us="nɪɹ">near</eng>
       <cat class="prep">arran de</cat>
       <cat class="prep">prop</cat>
       <cat class="prep">prop de</cat>
@@ -1336,7 +1314,7 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep">on top of</eng>
-      <eng class="prep">atop</eng>
+      <eng class="prep" ipa_uk="əˈtɒp" ipa_us="əˈtɒp">atop</eng>
       <cat class="prep">damunt de</cat>
       <cat class="prep">al cim de</cat>
       <cat class="prep">al capdamunt de</cat>
@@ -1350,8 +1328,8 @@
       <example sent_eng="On top of insulting me, they also punched me." sent_cat="A més d'insultar-me, també em van clavar un cop de puny." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">on</eng>
-      <eng class="prep" tags="formal">upon</eng>
+      <eng class="prep" ipa_uk="ɒn" ipa_us="ˈɑn, ˈɔn">on</eng>
+      <eng class="prep" tags="formal" ipa_uk="əˈpɒn" ipa_us="əˈpɑn">upon</eng>
       <cat class="prep">a</cat>
       <cat class="prep">en</cat>
       <example sent_eng="A poster hanging on the wall." sent_cat="Un pòster penjat a la paret." />
@@ -1360,15 +1338,15 @@
       <example sent_eng="My teacher is on a plane right now." sent_cat="Ara mateix, el meu professor és en un avió." />
     </e>
     <e src="" type="word" done="yes" remark="Amb verbs de moviment.">
-      <eng class="prep">onto</eng>
+      <eng class="prep" ipa_uk="ˈɒntuː, ˈɒntə" ipa_us="ˈɑntu, ˈɔntu">onto</eng>
       <cat class="prep">sobre</cat>
       <cat class="prep">a</cat>
       <example sent_eng="The helicopter landed onto the roof." sent_cat="L'helicòpter va aterrar a la teulada." />
       <example sent_eng="She jumped onto the platform." sent_cat="Va saltar sobre la plataforma." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">above</eng>
-      <eng class="prep">over</eng>
+      <eng class="prep" ipa_uk="əˈbʌv" ipa_us="əˈbʌv">above</eng>
+      <eng class="prep" ipa_uk="ˈəʊ̯və" ipa_us="ˈoʊ̯vɚ">over</eng>
       <cat class="prep">per sobre de</cat>
       <cat class="prep">per damunt de</cat>
       <cat class="prep">per damunt</cat>
@@ -1377,8 +1355,8 @@
       <example sent_eng="Over my dead body." sent_cat="Per sobre del meu cadàver." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">above</eng>
-      <eng class="prep">over</eng>
+      <eng class="prep" ipa_uk="əˈbʌv" ipa_us="əˈbʌv">above</eng>
+      <eng class="prep" ipa_uk="ˈəʊ̯və" ipa_us="ˈoʊ̯vɚ">over</eng>
       <cat class="prep">dalt de</cat>
       <cat class="prep">dalt</cat>
       <cat class="prep">damunt de</cat>
@@ -1388,9 +1366,9 @@
       <example sent_eng="He placed a shelf above his desk." sent_cat="Va posar un prestatge damunt de l'escriptori." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">on</eng>
+      <eng class="prep" ipa_uk="ɒn" ipa_us="ˈɑn, ˈɔn">on</eng>
       <eng class="prep">on top of</eng>
-      <eng class="prep" tags="formal">upon</eng>
+      <eng class="prep" tags="formal" ipa_uk="əˈpɒn" ipa_us="əˈpɑn">upon</eng>
       <cat class="prep">damunt de</cat>
       <cat class="prep">damunt</cat>
       <cat class="prep">sobre</cat>
@@ -1401,28 +1379,28 @@
       <example sent_eng="There's a doll on top of the car." sent_cat="Dalt del cotxe hi ha una nina." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">out of</eng>
+      <eng class="prep" ipa_uk="ˈaʊt əv, ˈaʊtə" ipa_us="ˈaʊt əv, ˈaʊtə">out of</eng>
       <cat class="prep">fora de</cat>
       <example sent_eng="Please get out of the classroom." sent_cat="Surt a fora de la classe, si us plau." />
       <example sent_eng="Leave the book out of the box." sent_cat="Deixa el llibre fora de la caixa." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">out of</eng>
+      <eng class="prep" ipa_uk="ˈaʊt əv, ˈaʊtə" ipa_us="ˈaʊt əv, ˈaʊtə">out of</eng>
       <cat class="prep">de</cat>
       <example sent_eng="She appeared out of nowhere." sent_cat="Va aparèixer del no-res." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">out of</eng>
+      <eng class="prep" ipa_uk="ˈaʊt əv, ˈaʊtə" ipa_us="ˈaʊt əv, ˈaʊtə">out of</eng>
       <cat class="prep">per</cat>
       <example sent_eng="I helped you out of pity." sent_cat="T'he ajudat per compassió." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">out of</eng>
+      <eng class="prep" ipa_uk="ˈaʊt əv, ˈaʊtə" ipa_us="ˈaʊt əv, ˈaʊtə">out of</eng>
       <cat class="prep">de</cat>
       <example sent_eng="We found a statue made out of bones." sent_cat="Hem trobat una estàtua feta d'ossos." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">out of</eng>
+      <eng class="prep" ipa_uk="ˈaʊt əv, ˈaʊtə" ipa_us="ˈaʊt əv, ˈaʊtə">out of</eng>
       <cat class="prep">de cada</cat>
       <cat class="prep">entre</cat>
       <cat class="prep">de</cat>
@@ -1430,23 +1408,23 @@
       <example sent_eng="Two shots out of five." sent_cat="Dos tirs de cinc." />
     </e>
     <e src="" type="word" done="yes" remark="Moviment, de dins cap a fora.">
-      <eng class="prep">out</eng>
+      <eng class="prep" ipa_uk="ˈäʊ̯t" ipa_us="ˈaʊ̯t">out</eng>
       <cat class="prep">a través de</cat>
       <cat class="prep">per</cat>
       <example sent_eng="She was looking out the window." sent_cat="Estava mirant per la finestra." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">outside</eng>
+      <eng class="prep" ipa_uk="aʊtˈsaɪd" ipa_us="aʊtˈsaɪd">outside</eng>
       <cat class="prep">fora de</cat>
       <example sent_eng="She lived outside the old town." sent_cat="Vivia fora del barri antic." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">over</eng>
+      <eng class="prep" ipa_uk="ˈəʊ̯və" ipa_us="ˈoʊ̯vɚ">over</eng>
       <cat class="prep">més de</cat>
       <example sent_eng="There were over a thousand people." sent_cat="Hi havia més d'un miler de persones." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">over</eng>
+      <eng class="prep" ipa_uk="ˈəʊ̯və" ipa_us="ˈoʊ̯vɚ">over</eng>
       <cat class="prep">durant</cat>
       <example sent_eng="Over the month of January, we played 7 matches." sent_cat="Durant el mes de gener, vam disputar set partits." />
     </e>
@@ -1471,7 +1449,7 @@
       <cat class="prep">poc abans de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">since</eng>
+      <eng class="prep" ipa_uk="sɪn(t)s" ipa_us="sɪn(t)s">since</eng>
       <cat class="prep">des de</cat>
       <cat class="prep">d'ençà de</cat>
       <example sent_eng="My cousin was never the same since the accident." sent_cat="D'ençà de l'accident, el meu cosí no va tornar a ser el mateix." />
@@ -1488,8 +1466,8 @@
       <example sent_eng="There were wild animals such as lions." sent_cat="Hi havia animals salvatges com, per exemple, lleons." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">throughout</eng>
-      <eng class="prep">through</eng>
+      <eng class="prep" ipa_uk="θɹuːˈaʊt, tɹʲuːˈæʊ" ipa_us="θɹuːˈaʊt, tɹʲuːˈæʊ">throughout</eng>
+      <eng class="prep" ipa_uk="θɹuː" ipa_us="θɹu">through</eng>
       <cat class="prep">durant</cat>
       <cat class="prep" feminine="al llarg de tota">al llarg de tot</cat>
       <cat class="prep" feminine="durant tota">durant tot</cat>
@@ -1497,18 +1475,18 @@
       <example sent_eng="Some bears hibernate throughout the winter." sent_cat="Alguns ossos hibernen al llarg de tot l'hivern." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">through</eng>
-      <eng class="prep">by means of</eng>
+      <eng class="prep" ipa_uk="θɹuː" ipa_us="θɹu">through</eng>
+      <eng class="prep" ipa_uk="baɪ miːnz əv" ipa_us="baɪ miːnz əv">by means of</eng>
       <cat class="prep">mitjançant</cat>
       <cat class="prep">per mitjà de</cat>
       <example sent_eng="I contacted him through my mother." sent_cat="Vaig contactar-hi per mitjà de ma mare." />
       <example sent_eng="They bore a hole by means of a hammer." sent_cat="Van fer un forat mitjançant un martell." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">until</eng>
-      <eng class="prep" tags="US informal">through</eng>
-      <eng class="prep" tags="informal">til</eng>
-      <eng class="prep" tags="informal">till</eng>
+      <eng class="prep" ipa_uk="ˈʌntəl" ipa_us="ʌnˈtɪl, ənˈtɪl">until</eng>
+      <eng class="prep" tags="US informal" ipa_uk="θɹuː" ipa_us="θɹu">through</eng>
+      <eng class="prep" tags="informal" ipa_uk="tɪl" ipa_us="tɪl">til</eng>
+      <eng class="prep" tags="informal" ipa_uk="tɪl" ipa_us="tɪl">till</eng>
       <cat class="prep">fins</cat>
       <cat class="prep">fins a</cat>
       <cat class="prep">a</cat>
@@ -1525,8 +1503,8 @@
       <cat class="prep">fins al punt de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">to</eng>
-      <eng class="prep">up to</eng>
+      <eng class="prep" ipa_uk="təʊ" ipa_us="toʊ">to</eng>
+      <eng class="prep" ipa_uk="ˈʌp tuː, ˈʌp tə" ipa_us="ˈʌp tə">up to</eng>
       <cat class="prep">fins</cat>
       <cat class="prep">fins a</cat>
       <cat class="expr" remark="En quantitats.">un màxim de</cat>
@@ -1534,9 +1512,9 @@
       <example sent_eng="He went up to the forest searching for her." sent_cat="Va arribar fins al bosc buscant-la." />
     </e>
     <e src="" type="word" done="yes" def_cat="Direcció.">
-      <eng class="prep" tags="US">toward</eng>
-      <eng class="prep" tags="UK">towards</eng>
-      <eng class="prep">to</eng>
+      <eng class="prep" tags="US" ipa_uk="təˈwɔːd" ipa_us="tɔɹd, ˈtwɔɹd">toward</eng>
+      <eng class="prep" tags="UK" ipa_uk="təˈwɔːdz" ipa_us="tʊˈwɔɹdz, ˈtɔɹdz">towards</eng>
+      <eng class="prep" ipa_uk="təʊ" ipa_us="toʊ">to</eng>
       <cat class="prep">cap a</cat>
       <cat class="prep">vers</cat>
       <cat class="prep">envers</cat>
@@ -1545,31 +1523,31 @@
       <example sent_eng="The children started to run toward the lake." sent_cat="La canalla arrencà a córrer vers el llac." />
     </e>
     <e done="yes" src="" type="word" remark="En relació amb.">
-      <eng class="prep" tags="US">toward</eng>
-      <eng class="prep" tags="UK">towards</eng>
+      <eng class="prep" tags="US" ipa_uk="təˈwɔːd" ipa_us="tɔɹd, ˈtwɔɹd">toward</eng>
+      <eng class="prep" tags="UK" ipa_uk="təˈwɔːdz" ipa_us="tʊˈwɔɹdz, ˈtɔɹdz">towards</eng>
       <cat class="prep">envers</cat>
       <example sent_eng="He supported a helpful movement towards the project." sent_cat="Va donar suport a un moviment útil envers el projecte." />
     </e>
     <e done="yes" src="" type="word" remark="Al voltant de, aproximadament.">
-      <eng class="prep" tags="US">toward</eng>
-      <eng class="prep" tags="UK">towards</eng>
+      <eng class="prep" tags="US" ipa_uk="təˈwɔːd" ipa_us="tɔɹd, ˈtwɔɹd">toward</eng>
+      <eng class="prep" tags="UK" ipa_uk="təˈwɔːdz" ipa_us="tʊˈwɔɹdz, ˈtɔɹdz">towards</eng>
       <cat class="prep">cap a</cat>
       <cat class="prep">vers</cat>
       <example sent_eng="She lives toward the church." sent_cat="Viu vers l'església." />
       <example sent_eng="My grandad was born towards the 1930s." sent_cat="El meu avi va néixer cap als anys trenta." />
     </e>
     <e src="" type="word" done="yes" remark="Amb l'objectiu de, pensant en.">
-      <eng class="prep" tags="US">toward</eng>
-      <eng class="prep" tags="UK">towards</eng>
+      <eng class="prep" tags="US" ipa_uk="təˈwɔːd" ipa_us="tɔɹd, ˈtwɔɹd">toward</eng>
+      <eng class="prep" tags="UK" ipa_uk="təˈwɔːdz" ipa_us="tʊˈwɔɹdz, ˈtɔɹdz">towards</eng>
       <cat class="prep">per</cat>
       <cat class="prep">per a</cat>
       <example sent_eng="I am studying hard toward the exam." sent_cat="Estic estudiant de valent per a l'examen." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">under</eng>
-      <eng class="prep">underneath</eng>
-      <eng class="prep">below</eng>
-      <eng class="prep">beneath</eng>
+      <eng class="prep" ipa_uk="ˈʌndə" ipa_us="ˈʌndɚ">under</eng>
+      <eng class="prep" ipa_uk="ˌʌndəˈniːθ" ipa_us="ˌʌndɚˈniθ, ˌʌndɚˈnið">underneath</eng>
+      <eng class="prep" ipa_uk="bɪˈləʊ" ipa_us="bɪˈloʊ">below</eng>
+      <eng class="prep" ipa_uk="bɪˈniːθ" ipa_us="bɪˈniːθ">beneath</eng>
       <cat class="prep">sota</cat>
       <cat class="prep">a sota</cat>
       <cat class="prep">sota de</cat>
@@ -1583,29 +1561,29 @@
       <example sent_eng="A house was built underneath the bridge." sent_cat="Varen construir una casa davall del pont." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">unlike</eng>
+      <eng class="prep" ipa_uk="ʌnˈlaɪk" ipa_us="ʌnˈlaɪk">unlike</eng>
       <cat class="prep">a diferència de</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">unlike</eng>
+      <eng class="prep" ipa_uk="ʌnˈlaɪk" ipa_us="ʌnˈlaɪk">unlike</eng>
       <cat class="prep">al contrari de</cat>
       <cat class="prep">contràriament a</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">up</eng>
+      <eng class="prep" ipa_uk="ʌp" ipa_us="ʌp">up</eng>
       <cat class="prep">cap amunt de</cat>
       <cat class="prep">dalt</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">up</eng>
+      <eng class="prep" ipa_uk="ʌp" ipa_us="ʌp">up</eng>
       <cat class="v" grammar="intr_pron">enfilar-se</cat>
       <cat class="v" grammar="intr">pujar</cat>
       <example sent_eng="The squirrel climbed up the tree." sent_cat="L'esquirol es va enfilar a l'arbre." />
       <example sent_eng="She ran up the stairs." sent_cat="Va pujar l'escala corrent." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">versus</eng>
-      <eng class="prep">vs.</eng>
+      <eng class="prep" ipa_uk="ˈvɜːsəs, ˈvɜːsɪz" ipa_us="ˈvɝsəs, ˈvɝsəz">versus</eng>
+      <eng class="prep" ipa_us="ˈvɝsəz">vs.</eng>
       <cat class="prep" tags="llatí">versus</cat>
       <cat class="prep" tags="llatí">vs.</cat>
       <cat class="prep">contra</cat>
@@ -1632,17 +1610,17 @@
       <cat class="prep">sense perjudici de</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="prep">with</eng>
+      <eng class="prep" ipa_uk="wɪð, wɪ" ipa_us="wɪθ, wɪð">with</eng>
       <cat class="prep">de</cat>
       <example sent_eng="Filled with water." sent_cat="Ple d'aigua." />
       <example sent_eng="Covered with blood." sent_cat="Cobert de sang." />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="prep">outside</eng>
+      <eng class="prep" ipa_uk="aʊtˈsaɪd" ipa_us="aʊtˈsaɪd">outside</eng>
       <cat class="prep">al marge de</cat>
     </e>
     <e done="yes" src="" def_cat="Preposició utilitzada per a marcar els verbs en infinitiu." type="word">
-      <eng class="prep" remark="infinitive marker">to</eng>
+      <eng class="prep" remark="infinitive marker" ipa_uk="təʊ" ipa_us="toʊ">to</eng>
       <cat class="prep">∅</cat>
       <example sent_eng="The verb &quot;to sing&quot; can be transitive or intransitive." sent_cat="El verb «cantar» pot ser transitiu o intransitiu." />
       <example sent_eng="She asked me what to do." sent_cat="Em va preguntar què fer." />
@@ -1650,6 +1628,28 @@
     <e src="" type="word" done="yes">
       <eng class="prep">at the end of</eng>
       <cat class="prep">a les acaballes de</cat>
+    </e>
+    <e done="yes" src="" type="word">
+      <eng class="prep" ipa_uk="ˈɑːftə" ipa_us="ˈæftəɹ">after</eng>
+      <eng class="prep" ipa_uk="ˈfɒləʊɪŋ" ipa_us="ˈfɑloʊɪŋ">following</eng>
+      <eng class="prep">immediately after</eng>
+      <cat class="prep">acabat de</cat>
+      <cat class="prep">després de</cat>
+      <cat class="prep">en acabat de</cat>
+      <cat class="prep">arran de</cat>
+      <cat class="prep" tags="col·loquial">encabat de</cat>
+      <example sent_eng="After the match, we would go to the bar." sent_cat="En acabat del partit, anàvem al bar." />
+      <example sent_eng="Following the flight, they took a bus." sent_cat="Després del vol, van agafar un autobús." />
+    </e>
+    <e done="yes" src="" type="word" def_eng="As a consequence of something." def_cat="Com a conseqüència d'alguna cosa.">
+      <eng class="prep">as a consequence of</eng>
+      <eng class="prep" ipa_uk="ˈfɒləʊɪŋ" ipa_us="ˈfɑloʊɪŋ">following</eng>
+      <eng class="prep">due to</eng>
+      <eng class="prep">as a result of</eng>
+      <cat class="prep">a conseqüència de</cat>
+      <cat class="prep">arran de</cat>
+      <cat class="prep">per obra de</cat>
+      <cat class="expr">obra de</cat>
     </e>
   </entries>
 </root>

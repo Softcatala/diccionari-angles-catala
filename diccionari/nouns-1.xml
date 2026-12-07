@@ -2,7 +2,7 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e src="" type="word" done="yes" area="catolicisme">
-      <eng class="n">Trinitarian</eng>
+      <eng class="n" ipa_uk="ˌtɹɪnɪˈtɛəɹiən" ipa_us="ˌtɹɪnɪˈtɛɹiən">Trinitarian</eng>
       <cat class="m" feminine="trinitària">trinitari</cat>
     </e>
     </entries>

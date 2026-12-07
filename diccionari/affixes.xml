@@ -2,8 +2,8 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e src="" type="word" done="yes">
-      <eng class="prefix">anti-</eng>
-      <cat class="prefix">anti-</cat>
+      <eng class="pfx" ipa_uk="ˈænˌti, ˈæntɪ" ipa_us="ˈænti, ˈænˌtaɪ">anti-</eng>
+      <cat class="pfx">anti-</cat>
     </e>
     </entries>
 </root>

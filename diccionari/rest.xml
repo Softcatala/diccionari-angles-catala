@@ -2,33 +2,16 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e src="" type="word" done="yes">
-      <eng class="adj" before="a country">-led</eng>
-      <cat class="adj" after="un país">encapçalat per</cat>
-      <example sent_eng="A United States-led offensive." sent_cat="Una ofensiva encapçalada pels Estats Units." />
-    </e>
-    <e src="" type="word" done="yes" def_cat="Batista de cotó amb petits claps imitant el brodat, però produïts en el mateix teler en fabricar la roba (DCVB).">
-      <eng class="n">Swiss muslin</eng>
-      <eng class="n">dotted Swiss</eng>
-      <cat class="m">plumetis</cat>
-    </e>
-    <e src="" type="word" done="yes">
-      <eng class="expr" tags="informal">by the by</eng>
-      <eng class="expr" tags="informal">by the bye</eng>
-      <cat class="expr">tot sigui dit</cat>
-      <cat class="expr">sigui dit de passada</cat>
-      <cat class="adv">per cert</cat>
-    </e>
-    <e src="" type="word" done="yes">
       <eng class="n">cotton-wool</eng>
       <eng class="n">cottonwool</eng>
       <cat class="f">sensació d'atordiment</cat>
-      <cat class="v" grammar="intr">tenir el cap emboirat</cat>
-      <cat class="v" grammar="intr">tenir el cap espès</cat>
+      <cat class="expr">tenir el cap emboirat</cat>
+      <cat class="expr">tenir el cap espès</cat>
     </e>
     <e src="" type="word" done="yes">
       <eng class="adj" variants="as cute as a button">cute as a button</eng>
       <cat class="adj">bonic com un sol</cat>
-      <cat class="adj">que llueix com un sol</cat>
+      <cat class="adj" no_lemma="yes">que llueix com un sol</cat>
     </e>
     <e src="" type="word" done="yes">
       <eng class="n">deadly remark</eng>
@@ -48,10 +31,6 @@
       <cat class="f">insígnia de roba</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="expr">end of story</eng>
-      <cat class="expr">s'ha acabat el bròquil</cat>
-    </e>
-    <e src="" type="word" done="yes">
       <eng class="adj" variants="as free as air">free as air</eng>
       <cat class="adj">lliure com un ocell</cat>
     </e>
@@ -62,12 +41,12 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="n">house-warming party</eng>
-      <eng class="n">house warming party</eng>
       <cat class="f">festa d'inauguració d'una casa</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="adv" before="about">half the size</eng>
-      <cat class="adv" before="cap a">la meitat de gran</cat>
+      <eng class="adv">half the size</eng>
+      <cat class="adv">la meitat de gran</cat>
+      <example sent_eng="about half the size" sent_cat="cap a la meitat de gran" />
     </e>
     <e src="" type="word" done="yes">
       <eng class="n">hand puppet</eng>
@@ -99,16 +78,12 @@
       <cat class="m">joc psicològic</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="expr" before="and">no wonder</eng>
+      <eng class="expr" variants="and no wonder">no wonder</eng>
       <cat class="expr">és normal</cat>
     </e>
     <e src="" type="word" done="yes">
       <eng class="n">privileged few</eng>
       <cat class="f">minoria privilegiada</cat>
-    </e>
-    <e src="" type="word" done="yes">
-      <eng class="adv">properly speaking</eng>
-      <cat class="adv">objectivament</cat>
     </e>
     <e src="" type="word" done="yes">
       <eng class="n">site-specific art</eng>
@@ -156,24 +131,6 @@
       <cat class="v" grammar="intr">caure a pic</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="expr">to hold water</eng>
-      <cat class="expr">tenir lògica</cat>
-      <cat class="expr">tenir fonament</cat>
-      <cat class="expr">estar fonamentat</cat>
-      <cat class="expr">ser convincent</cat>
-      <cat class="v" grammar="intr_pron">sostenir-se</cat>
-      <example sent_eng="This argument doesn't hold water." sent_cat="Aquest argument no se sosté." />
-    </e>
-    <e src="" type="word" done="yes">
-      <eng class="v" grammar="intr">to run as fast as you can</eng>
-      <cat class="v" grammar="intr">córrer tant com pots</cat>
-    </e>
-    <e src="" type="word" done="yes">
-      <eng class="v" grammar="intr">to sleep rough</eng>
-      <cat class="v" grammar="intr">dormir al ras</cat>
-      <cat class="v" grammar="intr">dormir a la intempèrie</cat>
-    </e>
-    <e src="" type="word" done="yes">
       <eng class="v" grammar="intr" before="something" after="for someone">to sound a distant chord</eng>
       <cat class="v" grammar="intr" before="una cosa" after="a algú">sonar vagament</cat>
     </e>
@@ -197,6 +154,12 @@
     <e src="" type="word" done="yes" area="boxa">
       <eng class="n">one-two</eng>
       <cat class="m">un-dos</cat>
+    </e>
+    <e src="" type="word" done="yes" area="administració política">
+      <eng class="n">village hall</eng>
+      <cat class="m">ajuntament</cat>
+      <cat class="f">casa consistorial</cat>
+      <cat class="f">casa de la vila</cat>
     </e>
     </entries>
 </root>
