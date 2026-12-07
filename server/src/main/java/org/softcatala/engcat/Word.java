@@ -12,7 +12,12 @@ public class Word {
   String plural = "";
   String before = "";
   String after = "";
+  String ipaUk = "";
+  String ipaUs = "";
   String area = "";
+  String inflection = "";
+  String inflectedForms = "";
+  boolean english = false;
   boolean primary = false;
   boolean isNotLemma = false;
   int priority = 0;// és el lema principal
@@ -34,6 +39,11 @@ public class Word {
     this.before = w.before;
     this.after = w.after;
     this.area = area;
+    this.ipaUk = w.ipaUk;
+    this.ipaUs = w.ipaUs;
+    this.inflection = w.inflection;
+    this.inflectedForms = w.inflectedForms;
+    this.english = w.english;
     this.priority = w.priority;
     this.alternativeForms = w.alternativeForms;
     this.ocurrences = 0;
@@ -65,6 +75,20 @@ public class Word {
       forms.add(af.text);
     }
     return new ArrayList<>(forms);
+  }
+
+  /**
+   * Retorna les formes flexionades del verb anglès en un sol camp. Si la paraula
+   * té atribut inflection, s'usa tal qual; si no, es generen. Per a la resta de
+   * paraules retorna una cadena buida.
+   *
+   * @return formes flexionades separades per punt i coma (variants per comes)
+   */
+  public String getInflectedForms() {
+    if (english && grammarClass.equals("v")) {
+      return VerbInflector.inflectedForms(text.replaceAll("^to ", ""), inflection);
+    }
+    return inflection;
   }
 
   public String toString() {
@@ -133,7 +157,8 @@ public class Word {
         && this.grammarAux.equals(oWord2.grammarAux)
         && this.tags.equals(oWord2.tags)
         && this.feminine.equals(oWord2.feminine)
-        && this.plural.equals(oWord2.plural);
+        && this.plural.equals(oWord2.plural)
+        && this.inflection.equals(oWord2.inflection);
         //&& this.remark.equals(oWord2.remark); // Si comprovem el "remark", hi ha separacions de lemes no desitjades (per exemple, "de")
   }
 
@@ -148,6 +173,7 @@ public class Word {
         && this.feminine.equals(oWord2.feminine)
         && this.plural.equals(oWord2.plural)
         && this.area.equals(oWord2.area)
+        && this.inflection.equals(oWord2.inflection)
         && entry.remark.equals(oWord2.remark);
   }
   

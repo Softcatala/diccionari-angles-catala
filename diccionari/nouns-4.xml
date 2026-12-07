@@ -2,7 +2,7 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e src="" type="word" done="yes">
-      <eng class="n">stickler</eng>
+      <eng class="n" ipa_uk="ˈstɪklə" ipa_us="ˈstɪkəɫɝ, ˈstɪkɫɝ">stickler</eng>
       <cat class="mf">rigorista</cat>
     </e>
     </entries>

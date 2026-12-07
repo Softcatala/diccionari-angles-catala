@@ -41,81 +41,8 @@
       <cat class="mp">400 m estils</cat>
       <cat class="mp">400 m estils individual</cat>
     </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">African plain martin</eng>
-      <eng class="n">brown-throated martin</eng>
-      <eng class="n">plain martin</eng>
-      <cat class="f">oreneta de ribera africana</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">African river martin</eng>
-      <cat class="f">oreneta de ribera ullvermella</cat>
-    </e>
-    <e src="" type="word" area="agricultura" done="yes">
-      <eng class="n">Alicante Bouschet</eng>
-      <cat class="f">garnatxa tintorera</cat>
-      <cat class="f">tintorera</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Andean swallow</eng>
-      <cat class="f">oreneta andina</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Angolan swallow</eng>
-      <cat class="f">oreneta d'Angola</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Asian house martin</eng>
-      <cat class="f">oreneta cuablanca asiàtica</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Asian plain martin</eng>
-      <eng class="n">grey-throated martin</eng>
-      <cat class="f">oreneta de ribera asiàtica</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Bahama swallow</eng>
-      <cat class="f">oreneta de les Bahames</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Brazza's martin</eng>
-      <cat class="f">oreneta de Brazzà</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Caribbean martin</eng>
-      <cat class="f">oreneta del Carib</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Chilean swallow</eng>
-      <cat class="f">oreneta de Xile</cat>
-    </e>
-    <e src="" type="word" done="yes" area="entomologia">
-      <eng class="n">Chironomidae</eng>
-      <cat class="mp">quironòmids</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n" primary="yes">Congo martin</eng>
-      <eng class="n">Congo sand martin</eng>
-      <cat class="f">oreneta de ribera del Congo</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Cuban martin</eng>
-      <cat class="f">oreneta de Cuba</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Eastern house martin</eng>
-      <cat class="f">oreneta cuablanca oriental</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Ethiopian swallow</eng>
-      <cat class="f">oreneta d'Etiòpia</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Galapagos martin</eng>
-      <cat class="f">oreneta de les Galápagos</cat>
-    </e>
     <e src="" type="word" area="llengües" done="yes">
-      <eng class="n">Ha</eng>
+      <eng class="n" ipa_uk="hɑː" ipa_us="hɑː">Ha</eng>
       <eng class="n">Gha</eng>
       <eng class="n">Igiha</eng>
       <eng class="n">Ikiha</eng>
@@ -126,49 +53,8 @@
       <cat class="m">ikiha</cat>
       <cat class="m">kiha</cat>
     </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Madagascar plain martin</eng>
-      <cat class="f">oreneta de ribera de Madagascar</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Mascarene martin</eng>
-      <cat class="f">oreneta de les Mascarenyes</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Nepal house martin</eng>
-      <cat class="f">oreneta cuablanca del Nepal</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Northern rough-winged swallow</eng>
-      <cat class="f">oreneta eriçada septentrional</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Peruvian martin</eng>
-      <cat class="f">oreneta del Perú</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Preuss's swallow</eng>
-      <cat class="f">oreneta de Preuss</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Red sea swallow</eng>
-      <cat class="f">oreneta del mar Roig</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Ridgway's swallow</eng>
-      <eng class="n">Yucatan rough-winged swallow</eng>
-      <cat class="f">oreneta eriçada de Yucatán</cat>
-    </e>
-    <e src="" type="word" area="geologia" done="yes" oldarea="Ciència &gt; Ciències naturals i aplicades (3606)">
-      <eng class="n">San Andreas fault</eng>
-      <cat class="f">falla de San Andrés</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">Sinaloa martin</eng>
-      <cat class="f">oreneta de Sinaloa</cat>
-    </e>
     <e src="" type="word" area="medicina" done="yes">
-      <eng class="n">agnosia</eng>
+      <eng class="n" ipa_uk="æɡˈnoʊʒə" ipa_us="æɡˈnoʊʒə">agnosia</eng>
       <cat class="f">agnòsia</cat>
     </e>
     <e src="" type="word" area="ensenyament" done="yes">
@@ -185,25 +71,13 @@
       <eng class="n">asset securitization fund</eng>
       <cat class="m">fons de titulització d'actius</cat>
     </e>
-    <e src="" type="word" done="yes">
-      <eng class="n">average age</eng>
-      <eng class="n">mean age</eng>
-      <cat class="f">edat mitjana</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">barn swallow</eng>
-      <cat class="f">oreneta comuna</cat>
-      <cat class="f">oreneta vulgar</cat>
-    </e>
     <e src="" type="word" area="natació" done="yes" def_cat="figura de natació artística">
-      <eng class="n">barracuda</eng>
+      <eng class="n" ipa_uk="ˌbæɹəˈkuːdə" ipa_us="ˌbɛɹəˈkudə">barracuda</eng>
       <cat class="f">tintorera</cat>
     </e>
     <e done="yes" src="" area="medicina" type="word">
       <eng class="n">base excess</eng>
-      <eng class="n" tags="initialism">BE</eng>
       <cat class="m">excés de base</cat>
-      <cat class="m" tags="sigla">EB</cat>
     </e>
     <e src="" type="word" area="construcció" done="yes" oldarea="indústria; energia">
       <eng class="n">basement wall</eng>
@@ -214,7 +88,7 @@
     <e src="" type="word" area="zoologia" done="yes" oldarea="Ciències de la vida 1&gt;Biologia general, zoologia i botànica&gt;Zoologia">
       <eng class="pl_n">blind mosquitoes</eng>
       <eng class="pl_n">common midges</eng>
-      <eng class="pl_n">midges</eng>
+      <eng class="pl_n" ipa_us="ˈmɪd͡ʒəz, ˈmɪd͡ʒɪz">midges</eng>
       <eng class="pl_n">non-biting midges</eng>
       <cat class="mp">quironòmids</cat>
     </e>
@@ -229,7 +103,7 @@
       <cat class="f">venjança de sang</cat>
     </e>
     <e src="" type="word" area="micologia" done="yes">
-      <eng class="n" remark="Terme general.">bolete</eng>
+      <eng class="n" remark="Terme general." ipa_uk="boʊˈlit" ipa_us="boʊˈlit">bolete</eng>
       <cat class="m">cep</cat>
       <cat class="m">sureny</cat>
     </e>
@@ -244,7 +118,7 @@
     </e>
     <e src="" type="word" area="màrqueting" done="yes" oldarea="societat de la informació; internet">
       <eng class="n">brand storytelling</eng>
-      <eng class="n">storytelling</eng>
+      <eng class="n" ipa_us="ˈstɔɹiˌtɛɫɪŋ">storytelling</eng>
       <cat class="m">relat de marca</cat>
     </e>
     <e src="" type="word" area="màrqueting" done="yes" oldarea="economia; empresa">
@@ -258,7 +132,7 @@
     <e src="" type="word" area="alimentació" def_eng="cod purée" done="yes" oldarea="alimentació; gastronomia">
       <eng class="n">brandade</eng>
       <cat class="f">brandada</cat>
-      <example sent_eng="brandada de bacallà" sent_cat="cod brandade" />
+      <example sent_eng="cod brandade" sent_cat="brandada de bacallà" />
     </e>
     <e src="" type="word" area="begudes" done="yes" def_eng="coffee, milk and brandy">
       <eng class="n">brandy triphase</eng>
@@ -270,7 +144,7 @@
       <cat class="m">líquid de cobertura</cat>
     </e>
     <e src="" type="word" area="zoologia" done="yes" oldarea="Zoologia &gt; Insectes">
-      <eng class="n">cinnabar</eng>
+      <eng class="n" ipa_uk="ˈsɪnəˌbɑː(ɹ)" ipa_us="ˈsɪnəˌbɑɹ">cinnabar</eng>
       <eng class="n">cinnabar moth</eng>
       <cat class="m">àrctid del seneci</cat>
       <cat class="f">jacobea</cat>
@@ -283,47 +157,28 @@
       <cat class="m">historial clínic</cat>
     </e>
     <e done="yes" src="" area="anatomia" type="word">
-      <eng class="n">coccyx</eng>
+      <eng class="n" ipa_uk="ˈkɒksɪks" ipa_us="ˈkɑksɪks">coccyx</eng>
       <eng class="n">coccygeal vertebra</eng>
-      <eng class="n">tailbone</eng>
+      <eng class="n" ipa_uk="ˈteɪlˌbəʊn" ipa_us="ˈteɪlˌboʊn">tailbone</eng>
       <eng class="n">tail bone</eng>
       <cat class="m">còccix</cat>
       <cat class="f">vèrtebra coccígia</cat>
-    </e>
-    <e src="" type="word" area="ornitologia" done="yes">
-      <eng class="n">common house martin</eng>
-      <eng class="n">Northern house martin</eng>
-      <cat class="f">oreneta cuablanca comuna</cat>
-      <cat class="f">oreneta cuablanca</cat>
-    </e>
-    <e src="" type="word" area="política" done="yes">
-      <eng class="n">counter-terrorism</eng>
-      <eng class="n">fight against terrorism</eng>
-      <eng class="n" tags="abbreviation">CT</eng>
-      <cat class="m">contraterrorisme</cat>
-      <cat class="m">antiterrorisme</cat>
-      <cat class="f">lluita contra el terrorisme</cat>
-    </e>
-    <e src="" type="word" done="yes" area="política">
-      <eng class="n">anti-terrorism</eng>
-      <eng class="n">antiterrorism</eng>
-      <cat class="m">antiterrorisme</cat>
     </e>
     <e src="" type="word" done="yes">
       <eng class="n">pivotal line</eng>
       <cat class="m">eix fonamental</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">no-show</eng>
+      <eng class="n" ipa_us="ˈnoʊ ˌʃoʊ">no-show</eng>
       <cat class="m" feminine="no presentada">no presentat</cat>
     </e>
     <e src="" type="word" done="yes" area="ensenyament">
-      <eng class="n">absent</eng>
+      <eng class="n" ipa_uk="ˈæbsn̩t" ipa_us="ˈæbsn̩t">absent</eng>
       <cat class="m" feminine="no presentada">no presentat</cat>
     </e>
     <e done="yes" src="" area="medi_ambient" type="word">
       <eng class="n">dissolved oxygen</eng>
-      <eng class="n" tags="initialism">DO</eng>
+      <eng class="n" tags="initialism" ipa_uk="dəʊ" ipa_us="doʊ">DO</eng>
       <cat class="m">oxigen dissolt</cat>
       <cat class="m" tags="sigla">OD</cat>
     </e>
@@ -347,11 +202,11 @@
       <cat class="f">participació electoral</cat>
     </e>
     <e src="" type="word" area="química" done="yes" oldarea="Ciències&gt;Química&gt;Química analítica">
-      <eng class="n">elution</eng>
+      <eng class="n" ipa_uk="əˈl(j)uːʃən" ipa_us="əˈl(j)uːʃən">elution</eng>
       <cat class="f">elució</cat>
     </e>
     <e src="" type="word" area="mecànica" done="yes">
-      <eng class="n">fairing</eng>
+      <eng class="n" ipa_uk="ˈfɛəɹɪŋ" ipa_us="ˈfɛɹɪŋ">fairing</eng>
       <cat class="m">carenat</cat>
     </e>
     <e src="" type="word" area="medi_ambient" done="yes">
@@ -361,7 +216,7 @@
     <e src="" type="word" area="silvicultura vehicle" done="yes" oldarea="Enginyeria forestal">
       <eng class="n">forest tractor</eng>
       <eng class="n">haulage tractor</eng>
-      <eng class="n">skidder</eng>
+      <eng class="n" ipa_uk="ˈskɪdə(ɹ)" ipa_us="ˈskɪdɚ">skidder</eng>
       <eng class="n">winch skidder</eng>
       <cat class="m">tractor forestal</cat>
       <cat class="m">tractor forestal arrossegador</cat>
@@ -370,7 +225,7 @@
     </e>
     <e src="" type="word" area="tecnologia" done="yes" oldarea="Indústria &gt; Indústria mecànica (6821)">
       <eng class="n">coarse file</eng>
-      <eng class="n">rasp</eng>
+      <eng class="n" ipa_uk="ɹɑːsp, ɹæsp" ipa_us="ɹæsp">rasp</eng>
       <cat class="f">raspa</cat>
     </e>
     <e src="" type="word" done="yes" oldarea="indústria; energia">
@@ -380,7 +235,7 @@
       <cat class="f">aigua calcària</cat>
     </e>
     <e src="" type="word" area="zoologia" done="yes" oldarea="ciències de la vida">
-      <eng class="n">humpback whale</eng>
+      <eng class="n" ipa_uk="ˈhʌmpbæk ˌweɪl, ˈhʌmpbæk ˌʍeɪl" ipa_us="ˈhʌmpbæk ˌweɪl, ˈhʌmpbæk ˌʍeɪl">humpback whale</eng>
       <cat class="f">balena amb gep</cat>
       <cat class="f">balena geperuda</cat>
       <cat class="m">rorqual geperut</cat>
@@ -403,33 +258,6 @@
     <e src="" type="word" area="dret" done="yes">
       <eng class="n">international child abduction</eng>
       <cat class="m">segrest internacional de menors</cat>
-    </e>
-    <e src="" type="word" area="construcció" done="yes" oldarea="indústria; energia">
-      <eng class="n">load bearing wall</eng>
-      <cat class="f">paret de càrrega</cat>
-      <cat class="f">paret mestra</cat>
-      <cat class="f">paret portant</cat>
-    </e>
-    <e done="yes" src="" area="zoologia" type="word">
-      <eng class="n">meow</eng>
-      <eng class="n">meaow</eng>
-      <eng class="n">miaou</eng>
-      <eng class="n">miaow</eng>
-      <cat class="m">miol</cat>
-      <cat class="m">meu</cat>
-      <cat class="m">marrameu</cat>
-      <cat class="m">garrameu</cat>
-      <cat class="m">marramau</cat>
-    </e>
-    <e src="" type="word" area="ensenyament" done="yes" oldarea="ensenyança">
-      <eng class="n">official master's degree</eng>
-      <cat class="m">màster oficial</cat>
-    </e>
-    <e src="" type="word" area="energia" done="yes" oldarea="Energia &gt; Energia neta (6626)">
-      <eng class="n">photovoltaic panel</eng>
-      <eng class="n">PV panel</eng>
-      <eng class="n">solar panel</eng>
-      <cat class="f">placa solar</cat>
     </e>
     <e done="yes" src="" area="mecànica" type="word">
       <eng class="n">planet gear</eng>
@@ -463,7 +291,7 @@
       <cat class="f">rinorrea</cat>
     </e>
     <e src="" type="word" area="silvicultura" done="yes">
-      <eng class="n">seedling</eng>
+      <eng class="n" ipa_uk="ˈsiːdlɪŋ" ipa_us="ˈsiːdlɪŋ">seedling</eng>
       <cat class="m">seminal</cat>
     </e>
     <e src="" type="word" done="yes">
@@ -480,7 +308,7 @@
       <cat class="m">tractor forestal amb grapa</cat>
     </e>
     <e src="" type="word" area="silvicultura vehicle" done="yes" oldarea="Enginyeria forestal">
-      <eng class="n">skidder</eng>
+      <eng class="n" ipa_uk="ˈskɪdə(ɹ)" ipa_us="ˈskɪdɚ">skidder</eng>
       <cat class="f">talladora-apiladora</cat>
     </e>
     <e src="" type="word" area="basquetbol" done="yes">
@@ -489,7 +317,7 @@
     </e>
     <e done="yes" src="" area="física" type="word">
       <eng class="n">universal time</eng>
-      <eng class="n" tags="initialism">UT</eng>
+      <eng class="n" tags="initialism" ipa_uk="ʊt, ʌt" ipa_us="ut, ʌt">UT</eng>
       <cat class="m">temps universal</cat>
       <cat class="m" tags="sigla">TU</cat>
     </e>

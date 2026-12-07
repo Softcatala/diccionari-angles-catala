@@ -1,3 +1,8 @@
+<?php
+// Base de la carpeta del client, perquè les rutes de les fonts funcionin
+// tant si s'accedeix com a /engcat/ com amb URL boniques /engcat/index.php/paraula
+$basePath = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/');
+?>
 <!DOCTYPE html>
 <html>
  <head>
@@ -6,6 +11,13 @@
    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@1,200&display=swap" rel="stylesheet">
   <style>
+@font-face {
+  font-family: 'Charis SIL';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('<?php echo $basePath; ?>/fonts/Charis-Regular.woff2') format('woff2');
+}
 body{
   width: 600px;
   margin-left: 20px;
@@ -17,6 +29,23 @@ body{
 }
 .monospace {
   font-family: 'Roboto Mono', monospace;
+}
+.ipa {
+  font-family: 'Charis SIL', 'Doulos SIL', 'Gentium Plus', 'Noto Sans', 'DejaVu Sans', serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: .85em;
+  color: #555;
+  white-space: nowrap;
+}
+.ipa .ipavar {
+  font-size: .8em;
+  color: #999;
+  vertical-align: super;
+  margin-right: 1px;
+}
+h2.originalword .ipa {
+  font-size: .7em;
 }
 .smallcaps {
   font-variant: small-caps;
@@ -179,6 +208,43 @@ function sendSearchWord(word) {
   req.send();
 }
 
+function formatPronunciation(word) {
+  var us = word.ipaUs || "";
+  var uk = word.ipaUk || "";
+  if (!us && !uk) {
+    return "";
+  }
+  // Si coincideixen, una sola transcripció i sense marca dialectal
+  if (us && uk && us === uk) {
+    return '<span class="ipa">/' + us + '/</span>';
+  }
+  var parts = [];
+  // Primer l'americà i després el britànic
+  if (us) {
+    parts.push('<span class="ipavar">US</span>/' + us + '/');
+  }
+  if (uk) {
+    parts.push('<span class="ipavar">UK</span>/' + uk + '/');
+  }
+  return '<span class="ipa">' + parts.join('&nbsp;&nbsp;') + '</span>';
+}
+
+// Formes flexionades en un sol camp: 3a;gerundi;passat;participi (variants per comes)
+function formatInflectedForms(field) {
+  var labels = ["3a", "ger.", "pass.", "part."];
+  var forms = field.split(";");
+  var parts = [];
+  for (var i = 0; i < forms.length; i++) {
+    var variants = forms[i].split(",").join(", ");
+    if (i < labels.length) {
+      parts.push('<span class="gray">' + labels[i] + '</span>&nbsp;' + variants);
+    } else {
+      parts.push(variants);
+    }
+  }
+  return parts.join(';&nbsp;');
+}
+
 function fullGrammarTag(word) {
   var grammarTag = word.grammarClass;
   if (word.feminine && grammarTag=="m") {
@@ -208,6 +274,10 @@ function prepareLemmaHeading(word) {
   if (word.remark) {
     output += ' [&rArr; '+word.remark+'] ';
   }
+  var ipa = formatPronunciation(word);
+  if (ipa) {
+    output += '&nbsp;' + ipa + '&nbsp;';
+  }
   if (word.alternativeForms || word.plural) {
     var separator = "";
     output += '<br/><span class="variantssmall">';
@@ -225,6 +295,9 @@ function prepareLemmaHeading(word) {
       }
     }
     output += '</span>';
+  }
+  if (word.inflectedForms) {
+    output += '<br/><span class="variantssmall">' + formatInflectedForms(word.inflectedForms) + '</span>';
   }
   output += '</h2>';
   return output.trim();
@@ -296,6 +369,10 @@ function prepareWord(word, prevFullGTag) {
   }
   if (word.remark) {
     output += ' [&rArr; '+word.remark+'] ';
+  }
+  var ipa = formatPronunciation(word);
+  if (ipa) {
+    output += '&nbsp;' + ipa;
   }
   return output.trim();
 }

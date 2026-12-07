@@ -1,16 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
+    <e src="" type="word" done="yes">
+      <eng class="ij">that's of no importance</eng>
+      <cat class="ij">això rai</cat>
+    </e>
+    <e src="" type="word" done="yes">
+      <eng class="ij">damn you</eng>
+      <cat class="ij">la mare que et va parir</cat>
+    </e>
     <e src="" type="expression" done="yes">
-      <eng class="ij">tough</eng>
-      <eng class="ij" tags="informal">bad luck</eng>
+      <eng class="ij" ipa_uk="tʌf" ipa_us="tʌf">tough</eng>
+      <eng class="ij" tags="informal" ipa_uk="bæd lʌk" ipa_us="bæd lʌk">bad luck</eng>
       <eng class="ij" tags="informal">hard luck</eng>
       <eng class="ij" tags="informal">hard cheese</eng>
       <eng class="ij" tags="old slang">hard lines</eng>
       <cat class="ij">mala sort</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">of course</eng>
+      <eng class="ij" ipa_uk="əv ˈkɔːs" ipa_us="əv ˈkɔɹs">of course</eng>
       <cat class="ij">és clar</cat>
     </e>
     <e src="" type="word" done="yes">
@@ -19,21 +27,21 @@
       <cat class="ij" tags="literari">grans mercès</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">thank you</eng>
-      <eng class="ij" tags="colloquial">thanks</eng>
-      <eng class="ij" tags="colloquial">cheers</eng>
+      <eng class="ij" ipa_uk="ˈfæŋk ˌju" ipa_us="ˈθæŋk ˌju, ˈðæŋk ˌju">thank you</eng>
+      <eng class="ij" tags="colloquial" ipa_uk="ˈθæŋks" ipa_us="ˈθæŋks">thanks</eng>
+      <eng class="ij" tags="colloquial" ipa_uk="t͡ʃɪəz" ipa_us="t͡ʃɪɹz">cheers</eng>
       <cat class="ij">gràcies</cat>
       <cat class="ij" tags="literari">mercès</cat>
       <cat class="ij" tags="col·loquial">merci</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">glory</eng>
+      <eng class="ij" ipa_uk="ˈɡlɔːɹi" ipa_us="ˈɡloɹi">glory</eng>
       <eng class="ij">glory be</eng>
       <cat class="ij">gràcies a Déu</cat>
       <cat class="ij">al·leluia</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">hush</eng>
+      <eng class="ij" ipa_uk="hʌʃ, hʊʃ" ipa_us="hʌʃ, hʊʃ">hush</eng>
       <cat class="ij">muts</cat>
       <cat class="ij">silenci</cat>
     </e>
@@ -57,7 +65,7 @@
       <cat class="ij">belluga't</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">end</eng>
+      <eng class="ij" ipa_uk="ɛnd, iːnd" ipa_us="ɛnd, iːnd">end</eng>
       <cat class="ij">no a</cat>
       <example sent_eng="End the war!" sent_cat="No a la guerra!" />
     </e>
@@ -69,7 +77,7 @@
       <cat class="ij">au va!</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">hold</eng>
+      <eng class="ij" ipa_uk="həʊld" ipa_us="hoʊld">hold</eng>
       <cat class="ij" primary="yes">espera un moment</cat>
       <cat class="ij">un moment</cat>
     </e>
@@ -79,23 +87,23 @@
       <cat class="ij">Mare de Déu</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">hell's bells</eng>
+      <eng class="ij" ipa_uk="ˌhɛlz ˈbɛlz" ipa_us="ˌhɛlz ˈbɛlz">hell's bells</eng>
       <cat class="ij" variants="maleït sigui">maleït siga</cat>
       <cat class="ij">redeu</cat>
       <cat class="ij">collons</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">honestly</eng>
+      <eng class="ij" ipa_uk="ˈɒnɪstli" ipa_us="ˈɑnɪstli, ˈɑnəstli">honestly</eng>
       <cat class="ij">t'ho juro</cat>
       <cat class="ij">t'ho dic de veritat</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">howay</eng>
+      <eng class="ij" ipa_uk="haˈweː, həˈweː" ipa_us="haˈweː, həˈweː">howay</eng>
       <cat class="ij">som-hi</cat>
       <cat class="ij">au</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">imagine</eng>
+      <eng class="ij" ipa_uk="ɪˈmæd͡ʒɪn, əˈmæd͡ʒɪn" ipa_us="ɪˈmæd͡ʒɪn, əˈmæd͡ʒɪn">imagine</eng>
       <cat class="ij">sembla mentida</cat>
     </e>
     <e done="yes" src="" type="word">
@@ -113,23 +121,23 @@
       <cat class="ij">de cap de les maneres</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">my</eng>
+      <eng class="ij" ipa_uk="mɪ, mi" ipa_us="mɪ, mi">my</eng>
       <cat class="ij">renoi</cat>
       <cat class="ij">carai</cat>
       <cat class="ij">ostres</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">brilliant</eng>
+      <eng class="ij" ipa_uk="ˈbɹɪljənt, ˈbɹɪliənt" ipa_us="ˈbɹɪljənt, ˈbɹɪliənt">brilliant</eng>
       <cat class="ij">genial</cat>
       <cat class="ij">perfecte</cat>
       <cat class="ij">oli en un llum</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">indeed</eng>
+      <eng class="ij" ipa_uk="ɪnˈdiːd" ipa_us="ɪnˈdid">indeed</eng>
       <cat class="ij">i tant</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">indeed</eng>
+      <eng class="ij" ipa_uk="ɪnˈdiːd" ipa_us="ɪnˈdid">indeed</eng>
       <cat class="ij">estic d'acord</cat>
     </e>
     <e done="yes" src="" type="word">
@@ -140,16 +148,16 @@
       <cat class="ij">hola una altra vegada</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">hello</eng>
-      <eng class="ij">hi</eng>
+      <eng class="ij" ipa_uk="həˈləʊ, hɛˈləʊ" ipa_us="hɛˈloʊ, həˈloʊ">hello</eng>
+      <eng class="ij" ipa_uk="haɪ" ipa_us="haɪ">hi</eng>
       <cat class="ij">hola</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij" tags="UK">hallo</eng>
-      <eng class="ij" tags="UK old">hullo</eng>
-      <eng class="ij" tags="informal">hey</eng>
-      <eng class="ij" tags="UK informal">hiya</eng>
-      <eng class="n" tags="US informal">howdy</eng>
+      <eng class="ij" tags="UK" ipa_uk="həˈləʊ, hæˈləʊ" ipa_us="həˈləʊ, hæˈləʊ">hallo</eng>
+      <eng class="ij" tags="UK old" ipa_uk="hʌˈləʊ, həˈləʊ">hullo</eng>
+      <eng class="ij" tags="informal" ipa_uk="heɪ" ipa_us="heɪ">hey</eng>
+      <eng class="ij" tags="UK informal" ipa_uk="ˈhaɪ(j)ə" ipa_us="ˈhaɪ(j)ə">hiya</eng>
+      <eng class="n" tags="US informal" ipa_uk="ˈhaʊdi" ipa_us="ˈhaʊdi">howdy</eng>
       <cat class="ij">hola</cat>
       <cat class="ij">ei</cat>
       <cat class="ij">ep</cat>
@@ -160,7 +168,7 @@
       <cat class="ij">com anem?</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">ahoy</eng>
+      <eng class="ij" ipa_uk="əˈhɔɪ" ipa_us="əˈhɔɪ">ahoy</eng>
       <cat class="ij">a la vista</cat>
       <example sent_eng="ship ahoy" sent_cat="vaixell a la vista" />
     </e>
@@ -180,7 +188,7 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="ij">thank goodness</eng>
-      <eng class="ij">thank God</eng>
+      <eng class="ij" ipa_uk="ˈθæŋk ˌɡɒd" ipa_us="ˈθæŋk ˌɡɑd, ˈθeɪ̯ŋk ˌɡɑd">thank God</eng>
       <eng class="ij">thank heaven</eng>
       <eng class="ij">thank heavens</eng>
       <eng class="ij">thank the Lord</eng>
@@ -204,7 +212,7 @@
       <example sent_eng="I don't know if he will come, but at least he called." sent_cat="No sé si vindrà, però en tot cas ha trucat." />
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij" tags="literary">Godspeed</eng>
+      <eng class="ij" tags="literary" ipa_uk="ˌɡɒdˈspiːd" ipa_us="ˌɡɑdˈspid">Godspeed</eng>
       <cat class="ij">bona sort</cat>
       <cat class="ij">Déu l'acompanyi i l'àngel bo</cat>
       <cat class="ij">Déu l'empari</cat>
@@ -219,7 +227,7 @@
       <cat class="ij">tots al compàs!</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">good riddance</eng>
+      <eng class="ij" ipa_uk="ˌɡʊd ˈɹɪd(ə)n(t)s" ipa_us="ˌɡʊd ˈɹɪdn̩(t)s">good riddance</eng>
       <cat class="ij">bon vent i barca nova</cat>
       <cat class="ij">ja s'ho farà</cat>
       <cat class="ij">que li faci bon profit</cat>
@@ -230,25 +238,25 @@
       <cat class="expr">sort que ja s'ha acabat</cat>
     </e>
     <e src="" type="expression" done="yes">
-      <eng class="expr">good riddance to bad rubbish</eng>
+      <eng class="expr" ipa_uk="ˌɡʊd ˈɹɪd(ə)ns tə ˌbæd ˈɹʌbɪʃ" ipa_us="ˌɡʊd ˈɹɪdns tə ˌbæd ˈɹʌbɪʃ, -ˈɹəbɪʃ">good riddance to bad rubbish</eng>
       <cat class="expr">bon vent</cat>
       <cat class="expr">bon vent i foc al cul</cat>
       <cat class="expr" tags="vulgar">a la merda</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">hooray</eng>
-      <eng class="ij" tags="UK">hurrah</eng>
-      <eng class="ij" tags="US">hoorah</eng>
+      <eng class="ij" ipa_uk="həˈɹeɪ, hʊˈɹeɪ" ipa_us="həˈɹeɪ, hʊˈɹeɪ">hooray</eng>
+      <eng class="ij" tags="UK" ipa_uk="həˈɹɑː" ipa_us="həˈɹɑː">hurrah</eng>
+      <eng class="ij" tags="US" ipa_uk="ˈhuɹɑː, həˈɹɑː" ipa_us="ˈhuɹɑː, həˈɹɑː">hoorah</eng>
       <cat class="ij">hurra</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">yippee</eng>
+      <eng class="ij" ipa_us="ˌjɪˈpi">yippee</eng>
       <cat class="ij">iupi</cat>
       <cat class="ij">hurra</cat>
       <cat class="ij">visca</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">enter</eng>
+      <eng class="ij" ipa_uk="ˈɛntə(ɹ)" ipa_us="ˈɛntɚ">enter</eng>
       <cat class="ij">avant</cat>
       <cat class="ij">endavant</cat>
     </e>
@@ -274,33 +282,33 @@
       <cat class="ij">sí i no</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">yes</eng>
-      <eng class="ij">aye</eng>
-      <eng class="ij">absolutely</eng>
+      <eng class="ij" ipa_uk="jɛs" ipa_us="jɛs">yes</eng>
+      <eng class="ij" ipa_uk="eɪ" ipa_us="eɪ">aye</eng>
+      <eng class="ij" ipa_uk="ˈæbsəˌl(j)uːtli, ˌæbsəˈl(j)uːtli" ipa_us="ˌæbsəˈlutli, ˈæbsəˌlutli">absolutely</eng>
       <eng class="ij">that's right</eng>
-      <eng class="ij" tags="argot">yeah</eng>
-      <eng class="ij" tags="argot">yep</eng>
-      <eng class="ij" tags="argot">uh-huh</eng>
+      <eng class="ij" tags="slang" ipa_uk="jɛ(ə), jaː" ipa_us="jɛ(ə), jaː">yeah</eng>
+      <eng class="ij" tags="slang" ipa_uk="jɛp" ipa_us="jɛp">yep</eng>
+      <eng class="ij" tags="slang" ipa_uk="ʌˈhʌ" ipa_us="ʌˈhʌ">uh-huh</eng>
       <cat class="ij">sí</cat>
       <cat class="ij" tags="col·loquial">oi</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">wow</eng>
-      <eng class="ij" tags="UK">blimey</eng>
+      <eng class="ij" ipa_uk="waʊ, ʋɑʋ" ipa_us="waʊ, ʋɑʋ">wow</eng>
+      <eng class="ij" tags="UK" ipa_uk="ˈblaɪmi" ipa_us="ˈblaɪmi">blimey</eng>
       <cat class="ij">renoi</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">wow</eng>
+      <eng class="ij" ipa_uk="waʊ, ʋɑʋ" ipa_us="waʊ, ʋɑʋ">wow</eng>
       <eng class="ij">that's impressive</eng>
       <cat class="ij">Déu n'hi do</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">wow</eng>
+      <eng class="ij" ipa_uk="waʊ, ʋɑʋ" ipa_us="waʊ, ʋɑʋ">wow</eng>
       <cat class="ij">quina passada</cat>
       <cat class="ij">que fort</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">unspeakable</eng>
+      <eng class="ij" ipa_us="ənˈspikəbəɫ">unspeakable</eng>
       <cat class="ij">monstruós</cat>
       <cat class="ij">quin desastre</cat>
     </e>
@@ -320,20 +328,20 @@
       <cat class="ij">canvi i fora</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">goodbye</eng>
-      <eng class="ij">good-bye</eng>
-      <eng class="ij">bye</eng>
-      <eng class="ij">bye-bye</eng>
+      <eng class="ij" ipa_uk="ɡʊdˈbaɪ" ipa_us="ɡʊdˈbaɪ, ɡədˈbaɪ">goodbye</eng>
+      <eng class="ij" ipa_us="ˈɡʊdˌbaɪ, ɡɪdˈbaɪ">good-bye</eng>
+      <eng class="ij" ipa_uk="baɪ" ipa_us="baɪ">bye</eng>
+      <eng class="ij" ipa_uk="baɪˈbaɪ, ˈbaɪbaɪ" ipa_us="baɪˈbaɪ, ˈbaɪbaɪ">bye-bye</eng>
       <eng class="ij">bye bye</eng>
-      <eng class="ij">farewell</eng>
+      <eng class="ij" ipa_uk="fɛəˈwɛl" ipa_us="fɛɹˈwɛl">farewell</eng>
       <eng class="ij">see you later</eng>
       <eng class="ij" tags="rare">good-by</eng>
-      <eng class="ij" tags="rare">goodby</eng>
-      <eng class="ij" tags="UK">tata</eng>
-      <eng class="ij" tags="UK">ta-ta</eng>
-      <eng class="ij">later</eng>
+      <eng class="ij" tags="rare" ipa_us="ˈɡʊdˌbaɪ">goodby</eng>
+      <eng class="ij" tags="UK" ipa_us="ˈtɑtɑ">tata</eng>
+      <eng class="ij" tags="UK" ipa_uk="tɑːˈtɑː, təˈtɑː" ipa_us="tɑːˈtɑː, təˈtɑː">ta-ta</eng>
+      <eng class="ij" ipa_uk="ˈleɪtə" ipa_us="ˈleɪtɚ">later</eng>
       <eng class="ij" tags="formal old">good day</eng>
-      <eng class="ij" tags="UK informal">cheerio</eng>
+      <eng class="ij" tags="UK informal" ipa_uk="ˈt͡ʃɪəɹiəʊ" ipa_us="ˈt͡ʃɪɹioʊ">cheerio</eng>
       <eng class="ij" tags="informal">so long</eng>
       <cat class="ij">adeu</cat>
       <cat class="ij" tags="ortografia_2017">adéu</cat>
@@ -358,12 +366,12 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="ij" tags="vulgar">holy crap</eng>
-      <eng class="ij" tags="vulgar">goddam</eng>
+      <eng class="ij" tags="vulgar" ipa_us="ˈɡɑdˌdæm">goddam</eng>
       <cat class="ij" tags="vulgar">me cago en Déu</cat>
     </e>
     <e done="yes" src="" type="word" remark="quan s'ha comès un error">
-      <eng class="ij">whoops</eng>
-      <eng class="ij">oops</eng>
+      <eng class="ij" ipa_uk="wʊps, wuːps" ipa_us="wʊps">whoops</eng>
+      <eng class="ij" ipa_uk="uːps, ʊps" ipa_us="ups, ʊps">oops</eng>
       <cat class="ij">ai</cat>
       <cat class="ij">ui</cat>
       <cat class="ij">perdó</cat>
@@ -375,7 +383,7 @@
     <e src="" type="word" done="yes">
       <eng class="ij" tags="vulgar">damn it</eng>
       <eng class="ij" tags="vulgar">God damn it</eng>
-      <eng class="ij" tags="vulgar">damnit</eng>
+      <eng class="ij" tags="vulgar" ipa_uk="dæmɪt" ipa_us="dæmɪt">damnit</eng>
       <cat class="ij" tags="vulgar">collons</cat>
       <cat class="ij" tags="vulgar">merda</cat>
       <cat class="ij" tags="vulgar">quina putada</cat>
@@ -389,7 +397,7 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="ij">lo and behold</eng>
-      <eng class="ij">lo</eng>
+      <eng class="ij" ipa_uk="ləʊ" ipa_us="loʊ">lo</eng>
       <cat class="ij">heus ací</cat>
       <cat class="ij">heus aquí</cat>
       <cat class="ij">vet ací</cat>
@@ -397,43 +405,43 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="ij">lo and behold</eng>
-      <eng class="ij">lo</eng>
+      <eng class="ij" ipa_uk="ləʊ" ipa_us="loʊ">lo</eng>
       <cat class="ij">ves per on</cat>
       <cat class="adv">com per art d'encantament</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">great</eng>
+      <eng class="ij" ipa_uk="ˈɡɹeɪt" ipa_us="ˈɡɹeɪt">great</eng>
       <cat class="ij" tags="col·loquial">collonut</cat>
       <cat class="ij" tags="col·loquial">de conya</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">enough</eng>
+      <eng class="ij" ipa_uk="ɪˈnʌf" ipa_us="ɪˈnʌf, i-">enough</eng>
       <cat class="ij">deixem-ho estar</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">aha</eng>
-      <eng class="ij">eureka</eng>
+      <eng class="ij" ipa_uk="ɑːhɑː" ipa_us="ˌɑˈhɑ">aha</eng>
+      <eng class="ij" ipa_uk="jəˈɹiːkə" ipa_us="jʊˈɹiːkə">eureka</eng>
       <cat class="ij">eureka</cat>
       <cat class="ij">ja ho tinc</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="expr">aha</eng>
+      <eng class="expr" ipa_uk="ɑːhɑː" ipa_us="ˌɑˈhɑ">aha</eng>
       <cat class="expr">moment d'il·luminació</cat>
       <cat class="expr">se li encén la bombeta</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">aha</eng>
+      <eng class="ij" ipa_uk="ɑːhɑː" ipa_us="ˌɑˈhɑ">aha</eng>
       <cat class="ij">que bé</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">aha</eng>
+      <eng class="ij" ipa_uk="ɑːhɑː" ipa_us="ˌɑˈhɑ">aha</eng>
       <cat class="ij">vaja</cat>
       <cat class="ij">ah caram</cat>
     </e>
     <e src="" type="word" done="yes">
       <eng class="ij">keep you voice down</eng>
-      <eng class="ij">sh</eng>
-      <eng class="ij">shush</eng>
+      <eng class="ij" ipa_us="ʃ">sh</eng>
+      <eng class="ij" ipa_uk="ʃʊʃ, ʃʌʃ" ipa_us="ʃʊʃ, ʃʌʃ">shush</eng>
       <eng class="ij">zip it</eng>
       <eng class="ij" tags="vulgar">shut the fuck up</eng>
       <eng class="ij" tags="informal" remark="to keep a secret">mum's the word</eng>
@@ -447,24 +455,24 @@
       <cat class="ij" tags="valencià">mut i callosa</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">damn</eng>
-      <eng class="ij">dammit</eng>
+      <eng class="ij" ipa_uk="ˈdæm" ipa_us="ˈdæm">damn</eng>
+      <eng class="ij" ipa_uk="ˈdæmɪt, ˈdæmət" ipa_us="ˈdæmɪt, ˈdæmət">dammit</eng>
       <cat class="ij">punyeta</cat>
       <cat class="ij">òndia</cat>
       <cat class="ij">ostres</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">come on</eng>
+      <eng class="ij" ipa_uk="ˌkʌm ˈɒn" ipa_us="ˌkʌm ˈɔn">come on</eng>
       <eng class="ij">let's go</eng>
       <eng class="ij">chop chop</eng>
-      <eng class="ij">chop-chop</eng>
+      <eng class="ij" ipa_us="ˈt͡ʃɑpˈt͡ʃɑp">chop-chop</eng>
       <cat class="ij">som-hi</cat>
       <cat class="ij">va</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">devil</eng>
-      <eng class="ij">deuce</eng>
-      <eng class="ij">dickens</eng>
+      <eng class="ij" ipa_uk="ˈdɛvəl, ˈdɛvɪl" ipa_us="ˈdɛvəl, ˈdɛvɪl">devil</eng>
+      <eng class="ij" ipa_uk="djuːs" ipa_us="dus">deuce</eng>
+      <eng class="ij" ipa_uk="ˈdɪkɪnz, ˈdɪkənz" ipa_us="ˈdɪkɪnz, ˈdɪkənz">dickens</eng>
       <cat class="ij">diable</cat>
       <cat class="ij">diantre</cat>
       <cat class="ij">dimoni</cat>
@@ -481,37 +489,37 @@
       <cat class="ij">no pas</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">certainly</eng>
+      <eng class="ij" ipa_uk="ˈsɜːtn̩li" ipa_us="ˈsɝtn̩li">certainly</eng>
       <cat class="ij">ara mateix</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">Christ</eng>
+      <eng class="ij" ipa_uk="kɹaɪst" ipa_us="kɹaɪst">Christ</eng>
       <cat class="ij" tags="vulgar">hòstia noi</cat>
       <cat class="ij" tags="vulgar">hòstia puta</cat>
       <cat class="ij" tags="vulgar">collons</cat>
     </e>
     <e src="" type="word" done="yes">
       <eng class="ij">bloody hell</eng>
-      <eng class="ij">bollocks</eng>
+      <eng class="ij" ipa_uk="ˈbɒləks" ipa_us="ˈbɔɫɔks">bollocks</eng>
       <cat class="ij">collons</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">bollocks</eng>
+      <eng class="ij" ipa_uk="ˈbɒləks" ipa_us="ˈbɔɫɔks">bollocks</eng>
       <cat class="ij">collons</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">bollocks</eng>
+      <eng class="ij" ipa_uk="ˈbɒləks" ipa_us="ˈbɔɫɔks">bollocks</eng>
       <cat class="ij">i una merda</cat>
     </e>
     <e done="yes" src="" type="word">
       <eng class="ij">good afternoon</eng>
-      <eng class="ij">afternoon</eng>
+      <eng class="ij" ipa_uk="ˌɑːftəˈnuːn" ipa_us="ˌæftɚˈnun">afternoon</eng>
       <cat class="ij">bona tarda</cat>
       <cat class="ij" tags="valencià">bona vesprada</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">good morning</eng>
-      <eng class="ij">morning</eng>
+      <eng class="ij" ipa_uk="ˌɡʊd ˈmɔːnɪŋ" ipa_us="ˌɡʊd ˈmɔɹnɪŋ">good morning</eng>
+      <eng class="ij" ipa_uk="ˈmɔːnɪŋ" ipa_us="ˈmoɹnɪŋ">morning</eng>
       <cat class="ij">bon dia</cat>
     </e>
     <e src="" type="word" done="yes">
@@ -521,8 +529,8 @@
       <cat class="ij">vaja</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">well</eng>
-      <eng class="ij">so</eng>
+      <eng class="ij" ipa_uk="ˈwɛl" ipa_us="ˈwɛl">well</eng>
+      <eng class="ij" ipa_uk="səʊ" ipa_us="soʊ">so</eng>
       <cat class="ij">doncs</cat>
       <cat class="ij">bé</cat>
     </e>
@@ -532,7 +540,7 @@
       <cat class="ij">ets un sol</cat>
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">puff</eng>
+      <eng class="ij" ipa_uk="pʌf" ipa_us="pʌf">puff</eng>
       <cat class="ij">puf</cat>
     </e>
     <e done="yes" src="" type="word">
@@ -547,14 +555,14 @@
       <cat class="ij">mans a l'obra!</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="ij">there</eng>
+      <eng class="ij" ipa_uk="ðə(ɹ), ðɛə(ɹ)" ipa_us="ðə(ɹ), ðɛə(ɹ)">there</eng>
       <cat class="ij">ja està</cat>
       <cat class="ij">apa</cat>
       <example sent_eng="There. I've said it." sent_cat="Apa, ja ho he dit." />
       <example sent_eng="There. Happy?" sent_cat="Ja està. Estàs contenta?" />
     </e>
     <e done="yes" src="" type="word">
-      <eng class="ij">good luck</eng>
+      <eng class="ij" ipa_uk="ˌɡʊd ˈlʌk" ipa_us="ˌɡʊd ˈlʌk">good luck</eng>
       <cat class="ij">bona sort</cat>
       <cat class="ij">molta sort</cat>
       <cat class="ij">que et vagi bé</cat>

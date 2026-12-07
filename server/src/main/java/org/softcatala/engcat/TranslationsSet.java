@@ -18,6 +18,8 @@ public class TranslationsSet {
         Word nw = new Word(tw, "");
         nw.text = af.text;
         nw.tags = af.tags;
+        nw.ipaUk = af.ipaUk;
+        nw.ipaUs = af.ipaUs;
         if (!existsInTranslatedWords(nw, false)) {
           translatedWords.add(nw);
         }
@@ -116,6 +118,8 @@ public class TranslationsSet {
         Word nw = new Word(tw, "");
         nw.text = af.text;
         nw.tags = af.tags;
+        nw.ipaUk = af.ipaUk;
+        nw.ipaUs = af.ipaUs;
         wordsToAdd.add(nw);
       }
     }

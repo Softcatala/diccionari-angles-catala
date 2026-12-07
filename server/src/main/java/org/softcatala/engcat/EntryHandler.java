@@ -62,6 +62,7 @@ public class EntryHandler extends DefaultHandler {
     case "cat":
     case "eng":
       currentWord = new Word();
+      currentWord.english = qName.equals("eng");
       if (attrs.getValue("class") != null) {
         currentWord.grammarClass = attrs.getValue("class");
       }
@@ -88,6 +89,15 @@ public class EntryHandler extends DefaultHandler {
       }
       if (attrs.getValue("after") != null) {
         currentWord.after = attrs.getValue("after");
+      }
+      if (attrs.getValue("ipa_uk") != null) {
+        currentWord.ipaUk = attrs.getValue("ipa_uk");
+      }
+      if (attrs.getValue("ipa_us") != null) {
+        currentWord.ipaUs = attrs.getValue("ipa_us");
+      }
+      if (attrs.getValue("inflection") != null) {
+        currentWord.inflection = attrs.getValue("inflection");
       }
       if (attrs.getValue("primary") != null) {
         currentWord.primary = attrs.getValue("primary").equals("yes");

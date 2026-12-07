@@ -34,7 +34,7 @@ public class Entry {
     if (!w.getAlternativeFormsStr().isEmpty()) {
       words[l].add(w);
       for (String alternativeFormStr : w.getAlternativeFormsStr().split(";")) {
-        words[l].get(words[l].size() - 1).alternativeForms.add(new AlternativeForm(alternativeFormStr.strip(), w.tags));
+        words[l].get(words[l].size() - 1).alternativeForms.add(new AlternativeForm(alternativeFormStr.strip(), w.tags, w.ipaUk, w.ipaUs));
       }
       return;
     }
@@ -50,7 +50,7 @@ public class Entry {
         }
       }
       for (int i = 0; i < words[l].size(); i++) {
-        words[l].get(i).alternativeForms.add(new AlternativeForm(w.text, w.tags));
+        words[l].get(i).alternativeForms.add(new AlternativeForm(w.text, w.tags, w.ipaUk, w.ipaUs));
       }
       return;
     }
@@ -59,12 +59,15 @@ public class Entry {
       if (w.primary || words[l].get(i).primary
           || (words[l].get(i).hasSameAttributesExceptDialect(w) && isSimilar(words[l].get(i), w))) {
         if (changePriority(words[l].get(i), w)) {
-          AlternativeForm af = new AlternativeForm(words[l].get(i).text, words[l].get(i).tags);
+          AlternativeForm af = new AlternativeForm(words[l].get(i).text, words[l].get(i).tags,
+              words[l].get(i).ipaUk, words[l].get(i).ipaUs);
           words[l].get(i).alternativeForms.add(af);
           words[l].get(i).text = w.text;
           words[l].get(i).tags = w.tags;
+          words[l].get(i).ipaUk = w.ipaUk;
+          words[l].get(i).ipaUs = w.ipaUs;
         } else {
-          words[l].get(i).alternativeForms.add(new AlternativeForm(w.text, w.tags));
+          words[l].get(i).alternativeForms.add(new AlternativeForm(w.text, w.tags, w.ipaUk, w.ipaUs));
         }
         return;
       }

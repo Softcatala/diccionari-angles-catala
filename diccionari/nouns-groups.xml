@@ -2,82 +2,82 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e src="" type="word" done="yes">
-      <eng class="n">January</eng>
-      <eng class="n" tags="abbreviation">Jan.</eng>
+      <eng class="n" ipa_uk="ˈd͡ʒænjʊəɹi, ˈd͡ʒænjəɹi" ipa_us="ˈd͡ʒænjuˌɛɹi, ˈd͡ʒænjuˌæɹi">January</eng>
+      <eng class="n" tags="abbreviation" ipa_us="ˈd͡ʒæn, ˈd͡ʒænjuɛɹi">Jan.</eng>
       <cat class="m">gener</cat>
       <cat class="m" tags="abreviació">gen.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">February</eng>
-      <eng class="n" tags="abbreviation">Feb.</eng>
+      <eng class="n" ipa_uk="ˈfɛbɹʊəɹi, ˈfɛbj(ʊ)əɹi" ipa_us="ˈfɛbɹuˌɛɹi, ˈfɛbjuˌɛ(ə)ɹi">February</eng>
+      <eng class="n" tags="abbreviation" ipa_uk="ˈfɛb" ipa_us="ˈfɛb">Feb.</eng>
       <cat class="m">febrer</cat>
       <cat class="m" tags="abreviació">febr.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">March</eng>
+      <eng class="n" ipa_uk="mɑːt͡ʃ" ipa_us="mɑɹt͡ʃ">March</eng>
       <eng class="n" tags="abbreviation">Mar.</eng>
       <cat class="m">març</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">April</eng>
+      <eng class="n" ipa_uk="ˈeɪpɹɪl, ˈeɪpɹəl" ipa_us="ˈeɪpɹəl">April</eng>
       <eng class="n" tags="abbreviation">Apr.</eng>
       <cat class="m">abril</cat>
       <cat class="m" tags="abreviació">abr.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">May</eng>
+      <eng class="n" ipa_uk="meɪ" ipa_us="meɪ">May</eng>
       <cat class="m">maig</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">June</eng>
+      <eng class="n" ipa_uk="d͡ʒuːn, d͡ʒjuːn" ipa_us="d͡ʒun">June</eng>
       <eng class="n" tags="abbreviation">Jun.</eng>
       <cat class="m">juny</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">July</eng>
+      <eng class="n" ipa_uk="d͡ʒʊˈlaɪ, d͡ʒuˈlaɪ" ipa_us="d͡ʒəˈlaɪ, d͡ʒuˈlaɪ">July</eng>
       <eng class="n" tags="abbreviation">Jul.</eng>
       <cat class="m">juliol</cat>
       <cat class="m" tags="abreviació">jul.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">August</eng>
+      <eng class="n" ipa_uk="ɔːˈɡʌst" ipa_us="ɔˈɡʌst, ə-">August</eng>
       <eng class="n" tags="abbreviation">Aug.</eng>
       <cat class="m">agost</cat>
       <cat class="m" tags="abreviació">ag.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">September</eng>
+      <eng class="n" ipa_uk="sɛpˈtɛmbə, səpˈtɛmbə" ipa_us="sɛpˈtɛmbɚ, səpˈtɛmbɚ">September</eng>
       <eng class="n" tags="abbreviation">Sept.</eng>
       <eng class="n" tags="abbreviation">Sep.</eng>
       <cat class="m">setembre</cat>
       <cat class="m" tags="abreviació">set.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">October</eng>
+      <eng class="n" ipa_uk="ɒkˈtəʊbə" ipa_us="ɑkˈtoʊbəɹ">October</eng>
       <eng class="n" tags="abbreviation">Oct.</eng>
       <cat class="m">octubre</cat>
       <cat class="m" tags="abreviació">oct.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">November</eng>
+      <eng class="n" ipa_uk="nəʊˈvɛmbə, nəˈvɛmbə" ipa_us="noʊˈvɛmbɚ">November</eng>
       <eng class="n" tags="abbreviation">Nov.</eng>
       <cat class="m">novembre</cat>
       <cat class="m" tags="abreviació">nov.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">December</eng>
+      <eng class="n" ipa_uk="dɪˈsɛmbə" ipa_us="dɪˈsɛmbɚ">December</eng>
       <eng class="n" tags="abbreviation">Dec.</eng>
       <cat class="m">desembre</cat>
       <cat class="m" tags="abreviació">des.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">Monday</eng>
+      <eng class="n" ipa_uk="ˈmʌndeɪ, ˈmʌndi" ipa_us="ˈmʌndeɪ, ˈmʌndi">Monday</eng>
       <eng class="n" tags="abbreviation">Mon.</eng>
       <cat class="m">dilluns</cat>
       <cat class="m" tags="abreviació">dl.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">Tuesday</eng>
+      <eng class="n" ipa_uk="ˈtjuːzdeɪ, ˈtjuːzdi" ipa_us="ˈtuzdeɪ, ˈtjuzdeɪ">Tuesday</eng>
       <eng class="n" tags="abbreviation">Tu.</eng>
       <eng class="n" tags="abbreviation">Tue.</eng>
       <eng class="n" tags="abbreviation">Tues.</eng>
@@ -85,13 +85,13 @@
       <cat class="m" tags="abreviació">dt.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">Wednesday</eng>
+      <eng class="n" ipa_uk="ˈwɛnzdeɪ, ˈwɛnzdi" ipa_us="ˈwɛnzdeɪ, ˈwɛnzdi">Wednesday</eng>
       <eng class="n" tags="abbreviation">Wed.</eng>
       <cat class="m">dimecres</cat>
       <cat class="m" tags="abreviació">dc.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">Thursday</eng>
+      <eng class="n" ipa_uk="ˈθɜːzdeɪ, -di" ipa_us="ˈθɝzdeɪ, -di">Thursday</eng>
       <eng class="n" tags="abbreviation">Th.</eng>
       <eng class="n" tags="abbreviation">Thu.</eng>
       <eng class="n" tags="abbreviation">Thur.</eng>
@@ -100,599 +100,599 @@
       <cat class="m" tags="abreviació">dj.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">Friday</eng>
+      <eng class="n" ipa_uk="ˈfɹaɪdeɪ, -di" ipa_us="ˈfɹaɪdeɪ, -di">Friday</eng>
       <eng class="n" tags="abbreviation">Fri.</eng>
       <cat class="m">divendres</cat>
       <cat class="m" tags="abreviació">dv.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">Saturday</eng>
+      <eng class="n" ipa_uk="ˈsætədeɪ, ˈsætədi" ipa_us="ˈsætɚdeɪ, ˈsætɚdi">Saturday</eng>
       <eng class="n" tags="rare">Sabbatum</eng>
       <eng class="n" tags="abbreviation">Sat.</eng>
       <cat class="m">dissabte</cat>
       <cat class="m" tags="abreviació">ds.</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">Sunday</eng>
+      <eng class="n" ipa_uk="ˈsʌndeɪ, ˈsʌndi" ipa_us="ˈsʌndeɪ, ˈsʌndi">Sunday</eng>
       <eng class="n" tags="rare">Dominicus</eng>
       <eng class="n" tags="abbreviation">Sun.</eng>
       <cat class="m">diumenge</cat>
       <cat class="m" tags="abreviació">dg.</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Gemini</eng>
-      <eng class="n">Twins</eng>
+      <eng class="n" ipa_uk="ˈd͡ʒɛmɪnaɪ, ˈd͡ʒɛmɪniː" ipa_us="ˈd͡ʒɛmɪnaɪ, ˈd͡ʒɛmɪniː">Gemini</eng>
+      <eng class="n" ipa_uk="twɪnz" ipa_us="twɪnz">Twins</eng>
       <eng class="n">Gemini the Twins</eng>
       <cat class="m">gèmini</cat>
       <cat class="m">gèminis</cat>
       <cat class="mp">bessons</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Cancer</eng>
-      <eng class="n">Crab</eng>
+      <eng class="n" ipa_uk="ˈkænsə" ipa_us="ˈkænsɚ">Cancer</eng>
+      <eng class="n" ipa_uk="kɹæb" ipa_us="kɹæb">Crab</eng>
       <eng class="n">Cancer the Crab</eng>
       <cat class="m">càncer</cat>
       <cat class="m">cranc</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n" primary="yes">Leo</eng>
-      <eng class="n">Lion</eng>
+      <eng class="n" primary="yes" ipa_uk="ˈliːəʊ" ipa_us="ˈliːoʊ">Leo</eng>
+      <eng class="n" ipa_uk="ˈlaɪən" ipa_us="ˈlaɪən">Lion</eng>
       <eng class="n">Leo the Lion</eng>
       <cat class="m" primary="yes">leo</cat>
       <cat class="m">lleó</cat>
     </e>
     <e src="" done="yes">
-      <eng class="prop_n">Leo</eng>
+      <eng class="prop_n" ipa_uk="ˈliːəʊ" ipa_us="ˈliːoʊ">Leo</eng>
       <cat class="np">Lleó</cat>
       <example sent_eng="pope Leo XIV" sent_cat="el papa Lleó XIV" />
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Virgo</eng>
-      <eng class="n">Virgin</eng>
+      <eng class="n" ipa_uk="ˈvɜːɡəʊ" ipa_us="ˈvɝɡoʊ">Virgo</eng>
+      <eng class="n" ipa_uk="ˈvɜːd͡ʒɪn" ipa_us="ˈvɝd͡ʒɪn">Virgin</eng>
       <eng class="n">Virgo the Virgin</eng>
-      <cat class="f" primary="yes">virgo</cat>
       <cat class="f">verge</cat>
+      <cat class="f">virgo</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n" primary="yes">Libra</eng>
-      <eng class="n">Balance</eng>
-      <eng class="prop_n">Scales</eng>
+      <eng class="n" primary="yes" ipa_uk="ˈliːbrə, ˈlaɪbrə" ipa_us="ˈliːbrə, ˈlaɪbrə">Libra</eng>
+      <eng class="n" ipa_uk="ˈbæləns" ipa_us="ˈbæləns">Balance</eng>
+      <eng class="prop_n" ipa_uk="skeɪlz" ipa_us="skeɪlz">Scales</eng>
       <eng class="n">Libra the Balance</eng>
       <eng class="n">Libra the Scales</eng>
       <cat class="f">libra</cat>
       <cat class="f">balança</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Scorpio</eng>
-      <eng class="n">Scorpion</eng>
+      <eng class="n" ipa_uk="ˈskɔːpɪəʊ" ipa_us="ˈskɔːɹpɪoʊ">Scorpio</eng>
+      <eng class="n" ipa_uk="ˈskɔːpiən, -pɪən" ipa_us="ˈskɔɹpiən">Scorpion</eng>
       <eng class="n">Scorpio the Scorpion</eng>
       <cat class="m">escorpió</cat>
       <cat class="m">escorpí</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Sagittarius</eng>
-      <eng class="n">Archer</eng>
+      <eng class="n" ipa_uk="ˌsad͡ʒɪˈtɛəɹɪəs" ipa_us="ˌsæd͡ʒəˈtɛəɹiəs">Sagittarius</eng>
+      <eng class="n" ipa_uk="ˈɑːt͡ʃəː" ipa_us="ˈɑɹt͡ʃɚ">Archer</eng>
       <eng class="n">Sagittarius the Archer</eng>
       <cat class="m">sagitari</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Capricorn</eng>
-      <eng class="n">Goat</eng>
+      <eng class="n" ipa_uk="ˈkæpɹɪˌkɔːn" ipa_us="ˈkæpɹɪˌkɔɹn">Capricorn</eng>
+      <eng class="n" ipa_uk="ɡəʊt" ipa_us="ɡoʊt">Goat</eng>
       <eng class="n">Capricorn the Goat</eng>
       <cat class="m">capricorn</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Aquarius</eng>
+      <eng class="n" ipa_uk="əˈkwɛəɹiəs" ipa_us="əˈkwɛəɹiəs">Aquarius</eng>
       <eng class="n">Water Bearer</eng>
       <eng class="n">Aquarius the Water Bearer</eng>
       <cat class="m">aquari</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Pisces</eng>
-      <eng class="n">Fishes</eng>
+      <eng class="n" ipa_uk="ˈpaɪsiːz, ˈpɪsiːz" ipa_us="ˈpaɪsiːz, ˈpɪsiːz">Pisces</eng>
+      <eng class="n" ipa_uk="ˈfɪʃɪz" ipa_us="ˈfɪʃəz, ˈfɪʃɪz">Fishes</eng>
       <eng class="n">Pisces the Fishes</eng>
       <cat class="mp">pisces</cat>
       <cat class="mp">peixos</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Aries</eng>
-      <eng class="n">Ram</eng>
+      <eng class="n" ipa_uk="ˈɛəɹiːz" ipa_us="ˈɛɹiz">Aries</eng>
+      <eng class="n" ipa_uk="ɹæm" ipa_us="ˈɹæm">Ram</eng>
       <eng class="n">Aries the Ram</eng>
       <cat class="m">àries</cat>
     </e>
     <e src="" type="word" area="astrologia astronomia" done="yes">
-      <eng class="n">Taurus</eng>
-      <eng class="n">Bull</eng>
+      <eng class="n" ipa_uk="ˈtɔːɹəs" ipa_us="ˈtɔːɹəs">Taurus</eng>
+      <eng class="n" ipa_uk="bʊl" ipa_us="bʊl">Bull</eng>
       <eng class="n">Taurus the Bull</eng>
       <cat class="m">taure</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">hydrogen</eng>
-      <eng class="n" tags="symbol">H</eng>
+      <eng class="n" ipa_uk="ˈhaɪdɹəd͡ʒ(ə)n" ipa_us="ˈhaɪdɹəd͡ʒ(ə)n">hydrogen</eng>
+      <eng class="n" tags="symbol" ipa_uk="eɪt͡ʃ" ipa_us="eɪt͡ʃ">H</eng>
       <cat class="m">hidrogen</cat>
       <cat class="m" tags="símbol">H</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">helium</eng>
-      <eng class="n" tags="symbol">He</eng>
+      <eng class="n" ipa_uk="ˈhiːliəm" ipa_us="ˈhiːliəm">helium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˈhiː" ipa_us="ˈhiː">He</eng>
       <cat class="m">heli</cat>
       <cat class="m" tags="símbol">He</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">lithium</eng>
-      <eng class="n" tags="symbol">Li</eng>
+      <eng class="n" ipa_uk="ˈlɪθiəm" ipa_us="ˈlɪθiəm">lithium</eng>
+      <eng class="n" tags="symbol" ipa_uk="liː" ipa_us="liː">Li</eng>
       <cat class="m">liti</cat>
       <cat class="m" tags="símbol">Li</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">beryllium</eng>
-      <eng class="n" tags="symbol">Be</eng>
+      <eng class="n" ipa_uk="bəˈɹɪliəm" ipa_us="bəˈɹɪliəm">beryllium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˈbiː, ˈbɪ" ipa_us="ˈbiː, ˈbɪ">Be</eng>
       <cat class="m">beril·li</cat>
       <cat class="m" tags="símbol">Be</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">boron</eng>
-      <eng class="n" tags="symbol">B</eng>
+      <eng class="n" ipa_uk="ˈbɔːˌɹɒn" ipa_us="ˈbɔːˌɹɒn">boron</eng>
+      <eng class="n" tags="symbol" ipa_uk="b, biː" ipa_us="b, biː">B</eng>
       <cat class="m">bor</cat>
       <cat class="m" tags="símbol">B</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">carbon</eng>
-      <eng class="n" tags="symbol">C</eng>
+      <eng class="n" ipa_uk="ˈkɑːbən" ipa_us="ˈkɑɹbən">carbon</eng>
+      <eng class="n" tags="symbol" ipa_uk="siː, k" ipa_us="siː, k">C</eng>
       <cat class="m">carboni</cat>
       <cat class="m" tags="símbol">C</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">nitrogen</eng>
-      <eng class="n" tags="symbol">N</eng>
+      <eng class="n" ipa_uk="ˈnaɪtɹəd͡ʒən" ipa_us="ˈnaɪtɹəd͡ʒən">nitrogen</eng>
+      <eng class="n" tags="symbol" ipa_uk="ɛn" ipa_us="ɛn">N</eng>
       <cat class="m">nitrogen</cat>
       <cat class="m" tags="símbol">N</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">oxygen</eng>
-      <eng class="n" tags="symbol">O</eng>
+      <eng class="n" ipa_uk="ˈɒksɪd͡ʒən" ipa_us="ˈɑksɪd͡ʒən, ˈɑksəd͡ʒən">oxygen</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˈəʊ" ipa_us="ˈoʊ">O</eng>
       <cat class="m">oxigen</cat>
       <cat class="m" tags="símbol">O</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">fluorine</eng>
-      <eng class="n" tags="symbol">F</eng>
+      <eng class="n" ipa_us="ˈflʊ(ə)ɹˌin, -ɪn">fluorine</eng>
+      <eng class="n" tags="symbol" ipa_uk="ɛf, f" ipa_us="ɛf, f">F</eng>
       <cat class="m">fluor</cat>
       <cat class="m" tags="símbol">F</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">neon</eng>
-      <eng class="n" tags="symbol">Ne</eng>
+      <eng class="n" ipa_uk="ˈniɒn" ipa_us="ˈniˌɑn">neon</eng>
+      <eng class="n" tags="symbol" ipa_uk="nə" ipa_us="nə">Ne</eng>
       <cat class="m">neó</cat>
       <cat class="m" tags="símbol">Ne</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">sodium</eng>
-      <eng class="n" tags="symbol">Na</eng>
+      <eng class="n" ipa_uk="ˈsəʊdiəm" ipa_us="ˈsoʊdiəm">sodium</eng>
+      <eng class="n" tags="symbol" ipa_uk="nɑː" ipa_us="nɑː">Na</eng>
       <cat class="m">sodi</cat>
       <cat class="m" tags="símbol">Na</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">magnesium</eng>
-      <eng class="n" tags="symbol">Mg</eng>
+      <eng class="n" ipa_uk="ˌmæɡˈniːziəm" ipa_us="ˌmæɡˈniziəm, ˌmæɡˈniʒəm">magnesium</eng>
+      <eng class="n" tags="symbol" ipa_uk="meɪd͡ʒ" ipa_us="meɪd͡ʒ">Mg</eng>
       <cat class="m">magnesi</cat>
       <cat class="m" tags="símbol">Mg</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n" tags="US">aluminum</eng>
-      <eng class="n" tags="UK">aluminium</eng>
-      <eng class="n" tags="symbol">Al</eng>
+      <eng class="n" tags="US" ipa_uk="əˈluːmɪnəm" ipa_us="əˈlumɪnəm">aluminum</eng>
+      <eng class="n" tags="UK" ipa_uk="ˌæl(j)ʊˈmɪniəm, ˌæl(j)ʊˈmɪnjəm" ipa_us="ˌæl(j)uˈmɪniəm, ˌæl(j)uˈmɪnjəm">aluminium</eng>
+      <eng class="n" tags="symbol" ipa_uk="æl, ɑːl" ipa_us="æl, ɑːl">Al</eng>
       <cat class="m">alumini</cat>
       <cat class="m" tags="símbol">Al</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">silicon</eng>
-      <eng class="n" tags="symbol">Si</eng>
+      <eng class="n" ipa_uk="ˈsɪləkɒn" ipa_us="ˈsɪləˌkɑn">silicon</eng>
+      <eng class="n" tags="symbol" ipa_uk="siː" ipa_us="siː">Si</eng>
       <cat class="m">silici</cat>
       <cat class="m" tags="símbol">Si</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">phosphorus</eng>
-      <eng class="n" tags="symbol">P</eng>
+      <eng class="n" ipa_uk="ˈfɒsfəɹəs, ˈfɒsfɹəs" ipa_us="ˈfɑsfɚəs">phosphorus</eng>
+      <eng class="n" tags="symbol" ipa_uk="piː" ipa_us="piː">P</eng>
       <cat class="m">fòsfor</cat>
       <cat class="m" tags="símbol">P</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n" tags="US">sulfur</eng>
-      <eng class="n" tags="UK">sulphur</eng>
-      <eng class="n" tags="symbol">S</eng>
+      <eng class="n" tags="US" ipa_uk="ˈsʌlfə" ipa_us="ˈsəɫfɝ">sulfur</eng>
+      <eng class="n" tags="UK" ipa_us="ˈsəɫfɝ">sulphur</eng>
+      <eng class="n" tags="symbol" ipa_uk="ɛs" ipa_us="ɛs">S</eng>
       <cat class="m">sofre</cat>
       <cat class="m" tags="símbol">S</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">chlorine</eng>
+      <eng class="n" ipa_uk="ˈklɔːɹiːn" ipa_us="ˈklɔɹin">chlorine</eng>
       <eng class="n" tags="symbol">Cl</eng>
       <cat class="m">clor</cat>
       <cat class="m" tags="símbol">Cl</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">argon</eng>
-      <eng class="n" tags="symbol">Ar</eng>
+      <eng class="n" ipa_us="ˈɑːɹɡɒn">argon</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˈɑː" ipa_us="ˈɑɹ">Ar</eng>
       <cat class="m">argó</cat>
       <cat class="m" tags="símbol">Ar</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">potassium</eng>
-      <eng class="n" tags="symbol">K</eng>
+      <eng class="n" ipa_uk="pəˈtæsiəm" ipa_us="pəˈtæsiəm">potassium</eng>
+      <eng class="n" tags="symbol" ipa_uk="keɪ" ipa_us="keɪ">K</eng>
       <cat class="m">potassi</cat>
       <cat class="m" tags="símbol">K</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">calcium</eng>
-      <eng class="n" tags="symbol">Ca</eng>
+      <eng class="n" ipa_uk="ˈkælsiəm" ipa_us="ˈkælsiəm">calcium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈkɑ, ˈkə">Ca</eng>
       <cat class="m">calci</cat>
       <cat class="m" tags="símbol">Ca</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">scandium</eng>
+      <eng class="n" ipa_uk="ˈskændiəm" ipa_us="ˈskændiəm">scandium</eng>
       <eng class="n" tags="symbol">Sc</eng>
       <cat class="m">escandi</cat>
       <cat class="m" tags="símbol">Sc</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">titanium</eng>
-      <eng class="n" tags="symbol">Ti</eng>
+      <eng class="n" ipa_uk="taɪˈteɪniəm, tɪˈteɪniəm" ipa_us="taɪˈteɪniəm, tɪˈteɪniəm">titanium</eng>
+      <eng class="n" tags="symbol" ipa_uk="tiː" ipa_us="tiː">Ti</eng>
       <cat class="m">titani</cat>
       <cat class="m" tags="símbol">Ti</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">vanadium</eng>
-      <eng class="n" tags="symbol">V</eng>
+      <eng class="n" ipa_uk="vəˈneɪdiəm" ipa_us="vəˈneɪdiəm">vanadium</eng>
+      <eng class="n" tags="symbol" ipa_uk="viː" ipa_us="viː">V</eng>
       <cat class="m">vanadi</cat>
       <cat class="m" tags="símbol">V</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">chromium</eng>
-      <eng class="n">chrome</eng>
+      <eng class="n" ipa_us="ˈkɹoʊmiəm">chromium</eng>
+      <eng class="n" ipa_uk="kɹəʊm" ipa_us="kɹoʊm">chrome</eng>
       <eng class="n" tags="symbol">Cr</eng>
       <cat class="m">crom</cat>
       <cat class="m" tags="símbol">Cr</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">manganese</eng>
+      <eng class="n" ipa_uk="ˈmæŋɡəˌniːz" ipa_us="ˈmæŋɡəˌniz, ˈmæŋɡəˌnis">manganese</eng>
       <eng class="n" tags="symbol">Mn</eng>
       <cat class="m">manganès</cat>
       <cat class="m" tags="símbol">Mn</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">iron</eng>
-      <eng class="n" tags="symbol">Fe</eng>
+      <eng class="n" ipa_uk="ˈaɪən" ipa_us="ˈaɪɚn">iron</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈfeɪ">Fe</eng>
       <cat class="m">ferro</cat>
       <cat class="m" tags="símbol">Fe</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">cobalt</eng>
-      <eng class="n" tags="symbol">Co</eng>
+      <eng class="n" ipa_uk="ˈkəʊbɒlt, ˈkəʊbɔːlt" ipa_us="ˈkoʊbɔlt">cobalt</eng>
+      <eng class="n" tags="symbol" ipa_uk="kəʊ" ipa_us="koʊ">Co</eng>
       <cat class="m">cobalt</cat>
       <cat class="m" tags="símbol">Co</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">nickel</eng>
-      <eng class="n" tags="symbol">Ni</eng>
+      <eng class="n" ipa_uk="ˈnɪkəl" ipa_us="ˈnɪkəl">nickel</eng>
+      <eng class="n" tags="symbol" ipa_uk="ni" ipa_us="ni">Ni</eng>
       <cat class="m">níquel</cat>
       <cat class="m" tags="símbol">Ni</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">copper</eng>
+      <eng class="n" ipa_uk="ˈkɒpə" ipa_us="ˈkɑpəɹ">copper</eng>
       <eng class="n" tags="symbol">Cu</eng>
       <cat class="m">cou</cat>
       <cat class="m" tags="símbol">Cu</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">zinc</eng>
+      <eng class="n" ipa_uk="ˈzɪŋk, ˈziŋk" ipa_us="ˈzɪŋk, ˈziŋk">zinc</eng>
       <eng class="n" tags="symbol">Zn</eng>
       <cat class="m">zinc</cat>
       <cat class="m">zenc</cat>
       <cat class="m" tags="símbol">Zn</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">gallium</eng>
-      <eng class="n" tags="symbol">Ga</eng>
+      <eng class="n" ipa_uk="ˈɡæliəm" ipa_us="ˈɡæliəm">gallium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈd͡ʒiˈeɪ, ˈd͡ʒɔɹd͡ʒə">Ga</eng>
       <cat class="m">gal·li</cat>
       <cat class="m" tags="símbol">Ga</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">germanium</eng>
+      <eng class="n" ipa_us="d͡ʒɚˈmeɪniəm">germanium</eng>
       <eng class="n" tags="symbol">Ge</eng>
       <cat class="m">germani</cat>
       <cat class="m" tags="símbol">Ge</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">arsenic</eng>
-      <eng class="n" tags="symbol">As</eng>
+      <eng class="n" ipa_uk="ˈɑː(ɹ)sənɪk" ipa_us="ˈɑɹsənɪk">arsenic</eng>
+      <eng class="n" tags="symbol" ipa_uk="əz, æz" ipa_us="əz, æz">As</eng>
       <cat class="m">arsènic</cat>
       <cat class="m" tags="símbol">As</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">selenium</eng>
-      <eng class="n" tags="symbol">Se</eng>
+      <eng class="n" ipa_uk="sɪˈliːniəm, səˈliːniəm" ipa_us="sɪˈliːniəm, səˈliːniəm">selenium</eng>
+      <eng class="n" tags="symbol" ipa_uk="sɛ" ipa_us="sɛ">Se</eng>
       <cat class="m">seleni</cat>
       <cat class="m" tags="símbol">Se</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">bromine</eng>
+      <eng class="n" ipa_uk="ˈbɹəʊmiːn, -mɪn" ipa_us="ˈbɹoʊmin">bromine</eng>
       <eng class="n" tags="symbol">Br</eng>
       <cat class="m">brom</cat>
       <cat class="m" tags="símbol">Br</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">krypton</eng>
+      <eng class="n" ipa_uk="ˈkɹɪptɒn" ipa_us="ˈkɹɪptɒn">krypton</eng>
       <eng class="n" tags="symbol">Kr</eng>
       <cat class="m">criptó</cat>
       <cat class="m" tags="símbol">Kr</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">rubidium</eng>
+      <eng class="n" ipa_uk="ˌɹuːˈbɪdiəm">rubidium</eng>
       <eng class="n" tags="symbol">Rb</eng>
       <cat class="m">rubidi</cat>
       <cat class="m" tags="símbol">Rb</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">strontium</eng>
-      <eng class="n" tags="symbol">Sr</eng>
+      <eng class="n" ipa_uk="ˈstɹɒntiəm, ˈstrɒnʃiəm" ipa_us="ˈstɹɒntiəm, ˈstrɒnʃiəm">strontium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈsinjɝ, ˈsɪstɝ">Sr</eng>
       <cat class="m">estronci</cat>
       <cat class="m" tags="símbol">Sr</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">yttrium</eng>
-      <eng class="n" tags="symbol">Y</eng>
+      <eng class="n" ipa_uk="ˈɪtɹiːəm, ˈjɪtɹiːəm" ipa_us="ˈɪtɹiːəm, ˈjɪtɹiːəm">yttrium</eng>
+      <eng class="n" tags="symbol" ipa_uk="waɪ" ipa_us="waɪ">Y</eng>
       <cat class="m">itri</cat>
       <cat class="m" tags="símbol">Y</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">zirconium</eng>
+      <eng class="n" ipa_uk="zɜːɹˈkoʊniəm" ipa_us="zɜːɹˈkoʊniəm">zirconium</eng>
       <eng class="n" tags="symbol">Zr</eng>
       <cat class="m">zirconi</cat>
       <cat class="m" tags="símbol">Zr</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">niobium</eng>
+      <eng class="n" ipa_uk="naɪˈoʊbiəm" ipa_us="naɪˈoʊbiəm">niobium</eng>
       <eng class="n" tags="symbol">Nb</eng>
       <cat class="m">niobi</cat>
       <cat class="m" tags="símbol">Nb</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">molybdenum</eng>
-      <eng class="n" tags="symbol">Mo</eng>
+      <eng class="n" ipa_uk="məˈlɪbdɪnəm" ipa_us="məˈlɪbdɪnəm">molybdenum</eng>
+      <eng class="n" tags="symbol" ipa_uk="məʊ" ipa_us="moʊ">Mo</eng>
       <cat class="m">molibdè</cat>
       <cat class="m" tags="símbol">Mo</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">technetium</eng>
+      <eng class="n" ipa_us="tɛkˈniʃiəm, -ʃəm">technetium</eng>
       <eng class="n" tags="symbol">Tc</eng>
       <cat class="m">tecneci</cat>
       <cat class="m" tags="símbol">Tc</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">ruthenium</eng>
-      <eng class="n" tags="symbol">Ru</eng>
+      <eng class="n" ipa_uk="ɹuːˈθiːniəm" ipa_us="ɹuːˈθiːniəm">ruthenium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈɑɹˈju, ˈɹu">Ru</eng>
       <cat class="m">ruteni</cat>
       <cat class="m" tags="símbol">Ru</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">rhodium</eng>
+      <eng class="n" ipa_uk="ˈɹoʊdiəm" ipa_us="ˈɹoʊdiəm">rhodium</eng>
       <eng class="n" tags="symbol">Rh</eng>
       <cat class="m">rodi</cat>
       <cat class="m" tags="símbol">Rh</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">palladium</eng>
+      <eng class="n" ipa_uk="pəˈleɪdiəm" ipa_us="pəˈleɪdiəm">palladium</eng>
       <eng class="n" tags="symbol">Pd</eng>
       <cat class="m">pal·ladi</cat>
       <cat class="m" tags="símbol">Pd</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">silver</eng>
-      <eng class="n" tags="symbol">Ag</eng>
-      <cat class="m">plata</cat>
+      <eng class="n" ipa_uk="ˈsɪlvə" ipa_us="ˈsɪlvɚ">silver</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˈæɡ, ˈeɪ̯ɡ" ipa_us="ˈæɡ, ˈeɪ̯ɡ">Ag</eng>
+      <cat class="f">plata</cat>
       <cat class="m">argent</cat>
       <cat class="m" tags="símbol">Ag</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">cadmium</eng>
-      <eng class="n" tags="symbol">Cd</eng>
+      <eng class="n" ipa_uk="ˈkædmiəm" ipa_us="ˈkædmiəm">cadmium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˌsiːˈdiː" ipa_us="ˌsiːˈdiː">Cd</eng>
       <cat class="m">cadmi</cat>
       <cat class="m" tags="símbol">Cd</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">indium</eng>
-      <eng class="n" tags="symbol">In</eng>
+      <eng class="n" ipa_uk="ˈɪndiəm" ipa_us="ˈɪndiəm">indium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ən, ɪn" ipa_us="ən, ɪn">In</eng>
       <cat class="m">indi</cat>
       <cat class="m" tags="símbol">In</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">tin</eng>
+      <eng class="n" ipa_uk="tɪn" ipa_us="tɪn">tin</eng>
       <eng class="n" tags="symbol">Sn</eng>
       <cat class="m">estany</cat>
       <cat class="m" tags="símbol">Sn</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">antimony</eng>
+      <eng class="n" ipa_uk="ˈæntɪməni" ipa_us="ˈæntɪˌmoʊni">antimony</eng>
       <eng class="n" tags="symbol">Sb</eng>
       <cat class="m">antimoni</cat>
       <cat class="m" tags="símbol">Sb</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">tellurium</eng>
-      <eng class="n" tags="symbol">Te</eng>
+      <eng class="n" ipa_uk="tɪˈljʊəɹiəm" ipa_us="tɪˈljʊəɹiəm">tellurium</eng>
+      <eng class="n" tags="symbol" ipa_uk="tiː, teɪ" ipa_us="tiː, teɪ">Te</eng>
       <cat class="m">tel·luri</cat>
       <cat class="m" tags="símbol">Te</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">iodine</eng>
-      <eng class="n" tags="symbol">I</eng>
+      <eng class="n" ipa_uk="ˈaɪəˌdaɪn, -dɪn" ipa_us="ˈaɪəˌdaɪn, -dɪn">iodine</eng>
+      <eng class="n" tags="symbol" ipa_uk="aɪ" ipa_us="aɪ">I</eng>
       <cat class="m">iode</cat>
       <cat class="m" tags="símbol">I</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">xenon</eng>
-      <eng class="n" tags="symbol">Xe</eng>
+      <eng class="n" ipa_uk="ˈziːnɒn" ipa_us="ˈzinɑn, ˈzinən">xenon</eng>
+      <eng class="n" tags="symbol" ipa_uk="ziː, hiː" ipa_us="zi, hi">Xe</eng>
       <cat class="m">xenó</cat>
       <cat class="m" tags="símbol">Xe</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n" tags="US">cesium</eng>
-      <eng class="n" tags="UK">caesium</eng>
+      <eng class="n" tags="US" ipa_us="ˈsiziəm">cesium</eng>
+      <eng class="n" tags="UK" ipa_uk="ˈsiːziəm" ipa_us="ˈsiːziəm">caesium</eng>
       <eng class="n" tags="symbol">Cs</eng>
-      <cat class="m">ces</cat>
+      <cat class="m">cesi</cat>
       <cat class="m" tags="símbol">Cs</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">barium</eng>
-      <eng class="n" tags="symbol">Ba</eng>
+      <eng class="n" ipa_uk="ˈbɛəɹɪəm" ipa_us="ˈbɛɹiəm">barium</eng>
+      <eng class="n" tags="symbol" ipa_uk="bɑː, bɔː" ipa_us="bɑ">Ba</eng>
       <cat class="m">bari</cat>
       <cat class="m" tags="símbol">Ba</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">lanthanum</eng>
-      <eng class="n" tags="symbol">La</eng>
+      <eng class="n" ipa_uk="ˈlænθənəm" ipa_us="ˈlænθənəm">lanthanum</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˌɛl ˈeɪ" ipa_us="ˌɛl ˈeɪ">La</eng>
       <cat class="m">lantani</cat>
       <cat class="m">lantà</cat>
       <cat class="m" tags="símbol">La</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">cerium</eng>
-      <eng class="n" tags="symbol">Ce</eng>
+      <eng class="n" ipa_uk="ˈsɪəɹiəm" ipa_us="ˈsɪəɹiəm">cerium</eng>
+      <eng class="n" tags="symbol" ipa_uk="siː" ipa_us="siː">Ce</eng>
       <cat class="m">ceri</cat>
       <cat class="m" tags="símbol">Ce</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">praseodymium</eng>
-      <eng class="n" tags="symbol">Pr</eng>
+      <eng class="n" ipa_uk="ˌpɹeɪzioʊˈdɪmiəm, ˌpreɪziːəˈdɪmiəm" ipa_us="ˌpɹeɪzioʊˈdɪmiəm, ˌpreɪziːəˈdɪmiəm">praseodymium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈpiˈɑɹ">Pr</eng>
       <cat class="m">praseodimi</cat>
       <cat class="m" tags="símbol">Pr</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">neodymium</eng>
+      <eng class="n" ipa_uk="nɪə(ʊ)ˈdɪmɪəm" ipa_us="ˌniːoʊˈdɪmiəm">neodymium</eng>
       <eng class="n" tags="symbol">Nd</eng>
       <cat class="m">neodimi</cat>
       <cat class="m" tags="símbol">Nd</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">promethium</eng>
-      <eng class="n" tags="symbol">Pm</eng>
+      <eng class="n" ipa_uk="pɹoʊˈmiːθiəm" ipa_us="pɹoʊˈmiːθiəm">promethium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˌpiː ˈɛm" ipa_us="ˌpiː ˈɛm">Pm</eng>
       <cat class="m">prometi</cat>
       <cat class="m" tags="símbol">Pm</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">samarium</eng>
+      <eng class="n" ipa_uk="səˈmɛəɹiəm" ipa_us="səˈmɛɹiəm">samarium</eng>
       <eng class="n" tags="symbol">Sm</eng>
       <cat class="m">samari</cat>
       <cat class="m" tags="símbol">Sm</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">europium</eng>
-      <eng class="n" tags="symbol">Eu</eng>
+      <eng class="n" ipa_uk="jʊˈɹəʊpɪəm, jəˈɹəʊpɪəm" ipa_us="juˈɹoʊpiəm, jɚˈoʊpiəm">europium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˌiː ˈjuː" ipa_us="ˌiː ˈjuː">Eu</eng>
       <cat class="m">europi</cat>
       <cat class="m" tags="símbol">Eu</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">gadolinium</eng>
+      <eng class="n" ipa_uk="ˌɡædəˈlɪniəm" ipa_us="ˌɡædəˈlɪniəm">gadolinium</eng>
       <eng class="n" tags="symbol">Gd</eng>
       <cat class="m">gadolini</cat>
       <cat class="m" tags="símbol">Gd</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">terbium</eng>
-      <eng class="n" tags="symbol">Tb</eng>
+      <eng class="n" ipa_us="ˈtɝbiəm">terbium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˌtiːˈbi" ipa_us="ˌtiːˈbi">Tb</eng>
       <cat class="m">terbi</cat>
       <cat class="m" tags="símbol">Tb</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">dysprosium</eng>
+      <eng class="n" ipa_us="dɪsˈpɹoʊziəm">dysprosium</eng>
       <eng class="n" tags="symbol">Dy</eng>
       <cat class="m">disprosi</cat>
       <cat class="m" tags="símbol">Dy</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">holmium</eng>
-      <eng class="n" tags="symbol">Ho</eng>
+      <eng class="n" ipa_us="ˈhoʊ(l)miəm">holmium</eng>
+      <eng class="n" tags="symbol" ipa_uk="həʊ" ipa_us="hoʊ, hoʔ">Ho</eng>
       <cat class="m">holmi</cat>
       <cat class="m" tags="símbol">Ho</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">erbium</eng>
-      <eng class="n" tags="symbol">Er</eng>
+      <eng class="n" ipa_uk="ˈɜːbɪəm" ipa_us="ˈɝbiəm">erbium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ɜː" ipa_us="ɜɹ">Er</eng>
       <cat class="m">erbi</cat>
       <cat class="m" tags="símbol">Er</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">thulium</eng>
+      <eng class="n" ipa_uk="ˈθjuːliəm, ˈθuːliəm" ipa_us="ˈθjuːliəm, ˈθuːliəm">thulium</eng>
       <eng class="n" tags="symbol">Tm</eng>
       <cat class="m">tuli</cat>
       <cat class="m" tags="símbol">Tm</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">ytterbium</eng>
+      <eng class="n" ipa_uk="ɪˈtɜːbiəm" ipa_us="ɪˈtɚbiəm, ˈjətɚbiəm">ytterbium</eng>
       <eng class="n" tags="symbol">Yb</eng>
       <cat class="m">iterbi</cat>
       <cat class="m" tags="símbol">Yb</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">lutetium</eng>
+      <eng class="n" ipa_uk="ljuːˈtiːʃiəm" ipa_us="ljuːˈtiːʃiəm">lutetium</eng>
       <eng class="n">lutecium</eng>
-      <eng class="n" tags="symbol">Lu</eng>
+      <eng class="n" tags="symbol" ipa_uk="luː" ipa_us="luː">Lu</eng>
       <cat class="m">luteci</cat>
       <cat class="m" tags="símbol">Lu</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">hafnium</eng>
+      <eng class="n" ipa_uk="ˈhæfniəm" ipa_us="ˈhæfniəm">hafnium</eng>
       <eng class="n" tags="symbol">Hf</eng>
       <cat class="m">hafni</cat>
       <cat class="m" tags="símbol">Hf</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">tantalum</eng>
-      <eng class="n" tags="symbol">Ta</eng>
+      <eng class="n" ipa_uk="ˈtæntələm" ipa_us="ˈtæntələm">tantalum</eng>
+      <eng class="n" tags="symbol" ipa_uk="tɑː" ipa_us="tɑː">Ta</eng>
       <cat class="m">tàntal</cat>
       <cat class="m" tags="símbol">Ta</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">tungsten</eng>
-      <eng class="n">wolfram</eng>
-      <eng class="n" tags="symbol">W</eng>
+      <eng class="n" ipa_uk="ˈtʌŋstən" ipa_us="ˈtʌŋstən">tungsten</eng>
+      <eng class="n" ipa_us="ˈwʊlfrəm">wolfram</eng>
+      <eng class="n" tags="symbol" ipa_uk="ˈdʌb(əl)juː" ipa_us="ˈdʌbə(l)ju">W</eng>
       <cat class="m">tungstè</cat>
       <cat class="m">wolframi</cat>
       <cat class="m" tags="símbol">W</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">rhenium</eng>
-      <eng class="n" tags="symbol">Re</eng>
+      <eng class="n" ipa_uk="ˈɹiːniəm" ipa_us="ˈɹiːniəm">rhenium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ɹiː" ipa_us="ɹiː">Re</eng>
       <cat class="m">reni</cat>
       <cat class="m" tags="símbol">Re</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">osmium</eng>
-      <eng class="n" tags="symbol">Os</eng>
+      <eng class="n" ipa_uk="ˈɒzmiəm" ipa_us="ˈɑzmiəm">osmium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ɒs" ipa_us="ɑs">Os</eng>
       <cat class="m">osmi</cat>
       <cat class="m" tags="símbol">Os</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">iridium</eng>
+      <eng class="n" ipa_uk="ɪˈɹɪdiəm" ipa_us="ɪˈɹɪdiəm">iridium</eng>
       <eng class="n" tags="symbol">Ir</eng>
       <cat class="m">iridi</cat>
       <cat class="m" tags="símbol">Ir</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">platinum</eng>
+      <eng class="n" ipa_uk="ˈplætɪnəm, ˈplætnəm" ipa_us="ˈplætɪnəm, ˈplætnəm">platinum</eng>
       <eng class="n" tags="symbol">Pt</eng>
       <cat class="m">platí</cat>
       <cat class="m" tags="símbol">Pt</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">gold</eng>
-      <eng class="n" tags="symbol">Au</eng>
+      <eng class="n" ipa_uk="ɡəʊld" ipa_us="ɡoʊld">gold</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈoʊ">Au</eng>
       <cat class="m">or</cat>
       <cat class="m" tags="símbol">Au</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">mercury</eng>
-      <eng class="n">quicksilver</eng>
+      <eng class="n" ipa_uk="ˈmɜːkjʊɹi" ipa_us="ˈmɝkjəɹi, ˈmɝkɹi">mercury</eng>
+      <eng class="n" ipa_us="ˈkwɪkˌsɪlvɚ">quicksilver</eng>
       <eng class="n" tags="symbol">Hg</eng>
       <cat class="m">mercuri</cat>
       <cat class="m">argent viu</cat>
@@ -700,369 +700,369 @@
       <cat class="m" tags="símbol">Hg</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">thallium</eng>
+      <eng class="n" ipa_uk="ˈθæliəm" ipa_us="ˈθæliəm">thallium</eng>
       <eng class="n" tags="symbol">Tl</eng>
       <cat class="m">tal·li</cat>
       <cat class="m" tags="símbol">Tl</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">lead</eng>
+      <eng class="n" ipa_uk="ˈlɛd" ipa_us="ˈlɛd" ipa_manual="yes">lead</eng>
       <eng class="n" tags="symbol">Pb</eng>
       <cat class="m">plom</cat>
       <cat class="m" tags="símbol">Pb</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">bismuth</eng>
-      <eng class="n" tags="symbol">Bi</eng>
+      <eng class="n" ipa_uk="ˈbɪzməθ" ipa_us="ˈbɪzməθ">bismuth</eng>
+      <eng class="n" tags="symbol" ipa_uk="biː" ipa_us="biː">Bi</eng>
       <cat class="m">bismut</cat>
       <cat class="m" tags="símbol">Bi</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">polonium</eng>
-      <eng class="n" tags="symbol">Po</eng>
+      <eng class="n" ipa_uk="pəˈləʊnɪəm" ipa_us="pəˈloʊniəm">polonium</eng>
+      <eng class="n" tags="symbol" ipa_uk="pəʊ" ipa_us="pəʊ">Po</eng>
       <cat class="m">poloni</cat>
       <cat class="m" tags="símbol">Po</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">astatine</eng>
-      <eng class="n" tags="symbol">At</eng>
+      <eng class="n" ipa_uk="ˈastətiːn" ipa_us="ˈæstəˌtin">astatine</eng>
+      <eng class="n" tags="symbol" ipa_uk="æt, ət" ipa_us="æt, ət">At</eng>
       <cat class="m">àstat</cat>
       <cat class="m" tags="símbol">At</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">radon</eng>
+      <eng class="n" ipa_uk="ˈɹeɪdɒn" ipa_us="ˈɹeɪdɒn">radon</eng>
       <eng class="n" tags="symbol">Rn</eng>
       <cat class="m">radó</cat>
       <cat class="m" tags="símbol">Rn</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">francium</eng>
+      <eng class="n" ipa_uk="ˈfɹansɪəm, ˈfɹɑːnsɪəm" ipa_us="ˈfɹænsiəm">francium</eng>
       <eng class="n" tags="symbol">Fr</eng>
       <cat class="m">franci</cat>
       <cat class="m" tags="símbol">Fr</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">radium</eng>
-      <eng class="n" tags="symbol">Ra</eng>
+      <eng class="n" ipa_uk="ˈɹeɪdɪəm" ipa_us="ˈɹeɪdiəm">radium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ɹɑː" ipa_us="ɹɑː">Ra</eng>
       <cat class="m">radi</cat>
       <cat class="m" tags="símbol">Ra</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">actinium</eng>
-      <eng class="n" tags="symbol">Ac</eng>
+      <eng class="n" ipa_uk="ækˈtɪniəm" ipa_us="ækˈtɪniəm">actinium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈeɪˈsi">Ac</eng>
       <cat class="m">actini</cat>
       <cat class="m" tags="símbol">Ac</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">thorium</eng>
-      <eng class="n" tags="symbol">Th</eng>
+      <eng class="n" ipa_uk="ˈθɔːɹiəm" ipa_us="ˈθɔːɹiəm">thorium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈtiˈeɪt͡ʃ">Th</eng>
       <cat class="m">tori</cat>
       <cat class="m" tags="símbol">Th</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">protactinium</eng>
-      <eng class="n" tags="symbol">Pa</eng>
+      <eng class="n" ipa_uk="ˌpɹəʊtækˈtɪniəm" ipa_us="ˌpɹoʊtækˈtɪniəm">protactinium</eng>
+      <eng class="n" tags="symbol" ipa_uk="pɑː" ipa_us="pɑː">Pa</eng>
       <cat class="m">protoactini</cat>
       <cat class="m" tags="símbol">Pa</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">uranium</eng>
-      <eng class="n" tags="symbol">U</eng>
+      <eng class="n" ipa_uk="jʊˈɹeɪniəm, ˌjyːˈɹəɪ̯nɪ̝əm" ipa_us="ˌjuːˈɹeɪniəm">uranium</eng>
+      <eng class="n" tags="symbol" ipa_uk="ə, ʌ" ipa_us="ˈju">U</eng>
       <cat class="m">urani</cat>
       <cat class="m" tags="símbol">U</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">neptunium</eng>
+      <eng class="n" ipa_uk="nɛpˈtjuːniəm, nɛpˈtuːniəm" ipa_us="nɛpˈtjuːniəm, nɛpˈtuːniəm">neptunium</eng>
       <eng class="n" tags="symbol">Np</eng>
       <cat class="m">neptuni</cat>
       <cat class="m" tags="símbol">Np</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">plutonium</eng>
-      <eng class="n" tags="symbol">Pu</eng>
+      <eng class="n" ipa_uk="pluːˈtoʊniəm" ipa_us="pluːˈtoʊniəm">plutonium</eng>
+      <eng class="n" tags="symbol" ipa_uk="pu" ipa_us="pu">Pu</eng>
       <cat class="m">plutoni</cat>
       <cat class="m" tags="símbol">Pu</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">americium</eng>
-      <eng class="n" tags="symbol">Am</eng>
+      <eng class="n" ipa_uk="ˌæməˈɹɪsiəm" ipa_us="ˌæməˈɹɪsiəm">americium</eng>
+      <eng class="n" tags="symbol" ipa_uk="æm" ipa_us="ˈæm, ˈeɪˈɛm">Am</eng>
       <cat class="m">americi</cat>
       <cat class="m" tags="símbol">Am</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">curium</eng>
+      <eng class="n" ipa_uk="ˈkjʊəɹiəm, ˈkjɔːɹiəm" ipa_us="ˈkjʊɹiəm">curium</eng>
       <eng class="n" tags="symbol">Cm</eng>
       <cat class="m">curi</cat>
       <cat class="m" tags="símbol">Cm</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">berkelium</eng>
+      <eng class="n" ipa_uk="bɜːɹˈkiːliəm, ˈbɜːɹkliəm" ipa_us="bɜːɹˈkiːliəm, ˈbɜːɹkliəm">berkelium</eng>
       <eng class="n" tags="symbol">Bk</eng>
       <cat class="m">berkeli</cat>
       <cat class="m" tags="símbol">Bk</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">californium</eng>
+      <eng class="n" ipa_uk="ˌkælɪˈfɔːniəm" ipa_us="ˌkælɪˈfɔɹniəm">californium</eng>
       <eng class="n" tags="symbol">Cf</eng>
       <cat class="m">californi</cat>
       <cat class="m" tags="símbol">Cf</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">einsteinium</eng>
-      <eng class="n" tags="symbol">Es</eng>
+      <eng class="n" ipa_us="aɪnˈstaɪniəm">einsteinium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈɛs">Es</eng>
       <cat class="m">einsteini</cat>
       <cat class="m" tags="símbol">Es</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">fermium</eng>
-      <eng class="n" tags="symbol">Fm</eng>
+      <eng class="n" ipa_uk="ˈfɜːɹmiəm" ipa_us="ˈfɜːɹmiəm">fermium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈɛˈfɛm">Fm</eng>
       <cat class="m">fermi</cat>
       <cat class="m" tags="símbol">Fm</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">mendelevium</eng>
-      <eng class="n" tags="symbol">Md</eng>
+      <eng class="n" ipa_uk="ˌmɛndəˈliːviəm, -ˈleɪ-" ipa_us="ˌmɛndəˈliviəm, -ˈleɪ-">mendelevium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˌɛmˈdi">Md</eng>
       <cat class="m">mendelevi</cat>
       <cat class="m" tags="símbol">Md</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">nobelium</eng>
-      <eng class="n" tags="symbol">No</eng>
+      <eng class="n" ipa_uk="noʊˈbɛliəm, noʊˈbiːliəm" ipa_us="noʊˈbɛliəm, noʊˈbiːliəm">nobelium</eng>
+      <eng class="n" tags="symbol" ipa_uk="nəʊ" ipa_us="noʊ">No</eng>
       <cat class="m">nobeli</cat>
       <cat class="m" tags="símbol">No</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">lawrencium</eng>
+      <eng class="n" ipa_uk="ləˈɹɛnsiəm" ipa_us="ləˈɹɛnsiəm">lawrencium</eng>
       <eng class="n" tags="symbol">Lr</eng>
       <cat class="m">laurenci</cat>
       <cat class="m" tags="símbol">Lr</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">rutherfordium</eng>
+      <eng class="n" ipa_uk="ˌɹʌðəɹˈfɔːɹdiəm" ipa_us="ˌɹʌðəɹˈfɔːɹdiəm">rutherfordium</eng>
       <eng class="n" tags="symbol">Rf</eng>
       <cat class="m">rutherfordi</cat>
       <cat class="m" tags="símbol">Rf</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">dubnium</eng>
+      <eng class="n" ipa_uk="ˈdʌbniəm" ipa_us="ˈduːbniəm, ˈdʌbniəm">dubnium</eng>
       <eng class="n" tags="symbol">Db</eng>
       <cat class="m">dubni</cat>
       <cat class="m" tags="símbol">Db</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">seaborgium</eng>
+      <eng class="n" ipa_uk="siːˈbɔːɹɡiəm" ipa_us="siːˈbɔːɹɡiəm">seaborgium</eng>
       <eng class="n" tags="symbol">Sg</eng>
       <cat class="m">seaborgi</cat>
       <cat class="m" tags="símbol">Sg</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">bohrium</eng>
+      <eng class="n" ipa_uk="ˈbɔːɹiəm" ipa_us="ˈbɔːɹiəm">bohrium</eng>
       <eng class="n" tags="symbol">Bh</eng>
       <cat class="m">bohri</cat>
       <cat class="m" tags="símbol">Bh</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">hassium</eng>
+      <eng class="n" ipa_uk="ˈhæsiəm" ipa_us="ˈhæsiəm">hassium</eng>
       <eng class="n" tags="symbol">Hs</eng>
       <cat class="m">hassi</cat>
       <cat class="m" tags="símbol">Hs</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">meitnerium</eng>
-      <eng class="n" tags="symbol">Mt</eng>
+      <eng class="n" ipa_uk="maɪtˈnɪəɹiəm" ipa_us="maɪtˈnɪəɹiəm">meitnerium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈɛmˈti, ˈmaʊnt">Mt</eng>
       <cat class="m">meitneri</cat>
       <cat class="m" tags="símbol">Mt</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">darmstadtium</eng>
+      <eng class="n" ipa_uk="dɑːɹmˈstɑːtiəm, dɑːɹmˈʃtɑːtiəm" ipa_us="dɑːɹmˈstɑːtiəm, dɑːɹmˈʃtɑːtiəm">darmstadtium</eng>
       <eng class="n" tags="symbol">Ds</eng>
       <cat class="m">darmstadti</cat>
       <cat class="m" tags="símbol">Ds</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">roentgenium</eng>
+      <eng class="n" ipa_uk="ɹɛntˈɡɛniəm, ɹʌntˈɡɛniəm" ipa_us="ɹɛntˈɡɛniəm, ɹʌntˈɡɛniəm">roentgenium</eng>
       <eng class="n" tags="symbol">Rg</eng>
       <cat class="m">roentgeni</cat>
       <cat class="m" tags="símbol">Rg</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">copernicium</eng>
+      <eng class="n" ipa_uk="koʊpəɹˈnɪsiəm" ipa_us="koʊpəɹˈnɪsiəm">copernicium</eng>
       <eng class="n" tags="symbol">Cn</eng>
       <cat class="m">copernici</cat>
       <cat class="m" tags="símbol">Cn</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">nihonium</eng>
+      <eng class="n" ipa_us="nɪˈhoʊniəm">nihonium</eng>
       <eng class="n" tags="symbol">Nh</eng>
       <cat class="m">nihoni</cat>
       <cat class="m" tags="símbol">Nh</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">flerovium</eng>
+      <eng class="n" ipa_uk="flɪˈɹoʊviəm, flɛˈroʊviəm" ipa_us="flɪˈɹoʊviəm, flɛˈroʊviəm">flerovium</eng>
       <eng class="n" tags="symbol">Fl</eng>
       <cat class="m">flerovi</cat>
       <cat class="m" tags="símbol">Fl</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">moscovium</eng>
-      <eng class="n" tags="symbol">Mc</eng>
+      <eng class="n" ipa_uk="mɒˈskəʊviəm">moscovium</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈɛmˈsi, mɪk">Mc</eng>
       <cat class="m">moscovi</cat>
       <cat class="m" tags="símbol">Mc</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">livermorium</eng>
+      <eng class="n" ipa_uk="ˌlɪvəɹˈmɔːɹiəm" ipa_us="ˌlɪvəɹˈmɔːɹiəm">livermorium</eng>
       <eng class="n" tags="symbol">Lv</eng>
       <cat class="m">livermori</cat>
       <cat class="m" tags="símbol">Lv</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">tennessine</eng>
-      <eng class="n" tags="symbol">Ts</eng>
+      <eng class="n" ipa_us="ˈtɛnəsiːn">tennessine</eng>
+      <eng class="n" tags="symbol" ipa_us="ˈtiˈɛs">Ts</eng>
       <cat class="m">tennessi</cat>
       <cat class="m" tags="símbol">Ts</cat>
     </e>
     <e src="" type="word" area="química" done="yes">
-      <eng class="n">oganesson</eng>
-      <eng class="n" tags="symbol">Og</eng>
+      <eng class="n" ipa_uk="oʊɡəˈnɛsɒn, ˌɒɡəˈnɛsɒn" ipa_us="oʊɡəˈnɛsɒn, ˌɒɡəˈnɛsɒn">oganesson</eng>
+      <eng class="n" tags="symbol" ipa_uk="ɒɡ" ipa_us="oʊˈd͡ʒiː">Og</eng>
       <cat class="m">oganessó</cat>
       <cat class="m" tags="símbol">Og</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">a</eng>
+      <eng class="n" ipa_uk="eɪ̯" ipa_us="eɪ̯">a</eng>
       <cat class="f">a</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">b</eng>
+      <eng class="n" ipa_uk="b, biː" ipa_us="b, biː">b</eng>
       <cat class="f">b</cat>
       <cat class="f">be</cat>
       <cat class="f">be alta</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">c</eng>
+      <eng class="n" ipa_uk="siː, k" ipa_us="siː, k">c</eng>
       <cat class="f">c</cat>
       <cat class="f">ce</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">d</eng>
+      <eng class="n" ipa_uk="d" ipa_us="d">d</eng>
       <cat class="f">d</cat>
       <cat class="f">de</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">e</eng>
+      <eng class="n" ipa_uk="ˈiː" ipa_us="ˈiː">e</eng>
       <cat class="f">e</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">f</eng>
+      <eng class="n" ipa_uk="ɛf, f" ipa_us="ɛf, f">f</eng>
       <cat class="f">f</cat>
       <cat class="f">efa</cat>
       <cat class="f">ef</cat>
       <cat class="f">efe</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">g</eng>
+      <eng class="n" ipa_uk="d͡ʒiː, ɡ" ipa_us="d͡ʒiː, ɡ">g</eng>
       <cat class="f">g</cat>
       <cat class="f">ge</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">h</eng>
+      <eng class="n" ipa_uk="eɪt͡ʃ" ipa_us="eɪt͡ʃ">h</eng>
       <cat class="f">h</cat>
       <cat class="f">hac</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">i</eng>
+      <eng class="n" ipa_uk="aɪ" ipa_us="aɪ">i</eng>
       <cat class="f">i</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">j</eng>
+      <eng class="n" ipa_uk="d͡ʒeɪ, d͡ʒ" ipa_us="d͡ʒeɪ, d͡ʒ">j</eng>
       <cat class="f">j</cat>
       <cat class="f">jota</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">k</eng>
+      <eng class="n" ipa_uk="keɪ" ipa_us="keɪ">k</eng>
       <cat class="f">k</cat>
       <cat class="f">ca</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">l</eng>
+      <eng class="n" ipa_uk="ɛl" ipa_us="ɛl">l</eng>
       <cat class="f">l</cat>
       <cat class="f">ela</cat>
       <cat class="f">el</cat>
       <cat class="f">ele</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">m</eng>
+      <eng class="n" ipa_uk="ɛm" ipa_us="ɛm">m</eng>
       <cat class="f">m</cat>
       <cat class="f">ema</cat>
       <cat class="f">em</cat>
       <cat class="f">eme</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">n</eng>
-      <eng class="n">en</eng>
+      <eng class="n" ipa_uk="ɛn" ipa_us="ɛn">n</eng>
+      <eng class="n" ipa_uk="ɛn" ipa_us="ɛn">en</eng>
       <cat class="f">n</cat>
       <cat class="f">ena</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">o</eng>
+      <eng class="n" ipa_uk="ˈəʊ" ipa_us="ˈoʊ">o</eng>
       <cat class="f">o</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">p</eng>
+      <eng class="n" ipa_uk="piː" ipa_us="piː">p</eng>
       <cat class="f">p</cat>
       <cat class="f">pe</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">q</eng>
+      <eng class="n" ipa_uk="kjuː" ipa_us="kju">q</eng>
       <cat class="f">q</cat>
       <cat class="f">cu</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">r</eng>
+      <eng class="n" ipa_uk="ɑː(ɹ)" ipa_us="ɑɹ">r</eng>
       <cat class="f">r</cat>
       <cat class="f">erra</cat>
       <cat class="f">er</cat>
       <cat class="f">erre</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">s</eng>
+      <eng class="n" ipa_uk="ɛs" ipa_us="ɛs">s</eng>
       <cat class="f">s</cat>
       <cat class="f">essa</cat>
       <cat class="f">es</cat>
       <cat class="f">esse</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">t</eng>
+      <eng class="n" ipa_uk="tiː" ipa_us="tiː">t</eng>
       <cat class="f">t</cat>
       <cat class="f">te</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">u</eng>
+      <eng class="n" ipa_uk="ə, ʌ" ipa_us="ˈju">u</eng>
       <cat class="f">u</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">v</eng>
+      <eng class="n" ipa_uk="viː" ipa_us="viː">v</eng>
       <cat class="f">v</cat>
       <cat class="f">ve</cat>
       <cat class="f">ve baixa</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">w</eng>
+      <eng class="n" ipa_uk="ˈdʌb(əl)juː" ipa_us="ˈdʌbə(l)ju">w</eng>
       <cat class="f">w</cat>
       <cat class="f">ve doble</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">x</eng>
+      <eng class="n" ipa_uk="ks, ɡz" ipa_us="ks, ɡz">x</eng>
       <cat class="f">x</cat>
       <cat class="f">ics</cat>
       <cat class="f">xeix</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">y</eng>
+      <eng class="n" ipa_uk="waɪ" ipa_us="waɪ">y</eng>
       <cat class="f">y</cat>
       <cat class="f">i grega</cat>
     </e>
     <e done="yes" src="" area="lingüística" type="word">
-      <eng class="n">z</eng>
+      <eng class="n" ipa_uk="zɛd" ipa_us="ziː">z</eng>
       <cat class="f">z</cat>
       <cat class="f">zeta</cat>
     </e>
@@ -1089,12 +1089,12 @@
       <cat class="f">ele geminada</cat>
     </e>
     <e done="yes" area="metrologia" src="" type="word">
-      <eng class="n">pace</eng>
-      <eng class="n">yard</eng>
+      <eng class="n" ipa_uk="peɪs" ipa_us="peɪs">pace</eng>
+      <eng class="n" ipa_uk="ˈjɑːd" ipa_us="ˈjɑɹd">yard</eng>
       <cat class="f">iarda</cat>
     </e>
     <e area="numismàtica" done="yes" src="" type="word">
-      <eng class="n">yen</eng>
+      <eng class="n" ipa_uk="jɛn" ipa_us="jɛn">yen</eng>
       <cat class="m">ien</cat>
     </e>
   </entries>

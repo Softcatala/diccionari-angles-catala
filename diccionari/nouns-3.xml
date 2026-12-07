@@ -2,11 +2,11 @@
 <root xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="eng-cat.xsd">
   <entries>
     <e src="" type="word" done="yes" area="religió">
-      <eng class="n">mass</eng>
+      <eng class="n" ipa_uk="mæs" ipa_us="mæs">mass</eng>
       <cat class="f">missa</cat>
     </e>
     <e src="" type="word" done="yes">
-      <eng class="n">obsolescence</eng>
+      <eng class="n" ipa_uk="ˌɒbsəˈlɛsəns" ipa_us="ˌɑbsəˈlɛsəns">obsolescence</eng>
       <cat class="f">obsolescència</cat>
     </e>
     </entries>

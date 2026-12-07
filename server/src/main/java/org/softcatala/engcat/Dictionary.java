@@ -47,6 +47,13 @@ public class Dictionary {
   // Llista de "stop words" per a cada llengua
   private List<HashSet<String>> stopWords = new ArrayList<>();
 
+  // Categories de nom, en anglès i en català
+  private static final List<String> NOUN_CLASSES = Arrays.asList("n", "pl_n", "prop_n", "m", "ms", "mp", "f", "fs",
+      "fp", "mf", "mfp", "np", "np_m", "np_f", "np_mp", "np_fp", "nom_científic");
+
+  // Categories d'adjectiu, en anglès i en català
+  private static final List<String> ADJECTIVE_CLASSES = Arrays.asList("adj", "adjinv");
+
   public Dictionary(EngCatConfiguration conf) throws SAXException, IOException, ParserConfigurationException, ParseException {
     long startTime = System.currentTimeMillis();
     SAXParserFactory factory = SAXParserFactory.newInstance();
@@ -63,6 +70,9 @@ public class Dictionary {
     long endTime = System.currentTimeMillis();
     EngCatServer.log("INFO", "Loaded " + xmlEntries.size() + " entries from files in: " + conf.srcFolderPath + " in "
         + (endTime - startTime) + " ms");
+    // Carreguem les formes dels verbs irregulars
+    VerbInflector.loadIrregularVerbs(new File(conf.srcFolder, "irregular-verbs.txt").getPath());
+    EngCatServer.log("INFO", "Loaded irregular verbs from: " + conf.srcFolderPath + "/irregular-verbs.txt");
     // Carreguem les stop words per a cada llengua
     stopWords.add(new HashSet<String>(Files.readAllLines(Paths.get(conf.engStopWordFilePath), Charset.forName("UTF-8"))));
     EngCatServer.log("INFO", "Loaded " + stopWords.get(0).size() + " stop words for English from file: " + conf.engStopWordFilePath);
@@ -103,47 +113,33 @@ public class Dictionary {
     searchWord = normalizeSearchString(searchWord);
     response.searchedWord = searchWord;
 
-    // Cerca sense diacrítics, sense puntuació, sense espais
-    StringBuilder searchStrBuilder = new StringBuilder();
-    searchStrBuilder.append("(");
-    for (String s : wordFormsToSearch(searchWord.toLowerCase())) {
-        if (searchStrBuilder.length()>1) {
-          searchStrBuilder.append("|");
-        }
-      searchStrBuilder.append(Pattern.quote(s));
-    }
-    searchStrBuilder.append(")");
-    String escapedSearchWord = searchStrBuilder.toString();
-    // Si la cerca és una stop word, la limitem a coincidències exactes per a la llengua en qüestió
-    List<Pattern> patternToSearch = new ArrayList<>();
-    for (int l = 0; l < 2; l++) {
-      if (isStopWord(searchWord, stopWords.get(l))) {
-        patternToSearch.add(Pattern.compile("^"+escapedSearchWord+"$", Pattern.CASE_INSENSITIVE));
-      } else {
-        patternToSearch.add(Pattern.compile("(.*)\\b"+escapedSearchWord+"\\b(.*)", Pattern.CASE_INSENSITIVE));
+    searchWordInIndex(response, searchWord, "");
+
+    // Si la forma cercada no es troba, obtenim el lema corresponent (taggers de
+    // LanguageTool) i tornem a cercar, tant en anglès com en català. Així es
+    // troben entrades a partir de plurals, verbs flexionats, etc.
+    if (response.isEmpty()) {
+      // El tagger no reconeix la puntuació final (p. ex. "imperiled."), així que
+      // li passem la forma sense puntuació, igual que fa la cerca a l'índex.
+      String lemmaSearchWord = normalizeWhitespaces(replacePunctuation(searchWord, ""));
+      List<LemmaTagger.TaggedLemma> lemmas = LemmaTagger.getLemmas(lemmaSearchWord);
+      if (!lemmas.isEmpty()) {
+        EngCatServer.log("INFO", "Form not found, searching by lemma(s) for: " + searchWord);
       }
-    }
-
-    // Cerca el patró a l'índex de lemes
-    for (int l = 0; l < 2; l++) {
-
-      for (String wordForm : indexWordToLemmas.get(l).keySet()) {
-        Matcher m = patternToSearch.get(l).matcher(wordForm);
-        if (m.matches()) {
-          int groupCount = m.groupCount();
-          if (groupCount>2) {
-            // Hack per al punt volat, per a no mostrar "col·laborador" si es busca "col" o "laborador"
-            if (m.group(1) != null && m.group(groupCount) != null && (m.group(1).endsWith("·") || m.group(groupCount).startsWith("·"))) {
-              continue;
-            }
-          }
-          addToResponse(response, l, indexWordToLemmas.get(l).get(wordForm));
-        }
+      for (LemmaTagger.TaggedLemma lemma : lemmas) {
+        searchWordInIndex(response, lemma.text, lemma.grammarClass);
       }
     }
 
     long endTime = System.currentTimeMillis();
     EngCatServer.log("INFO", "Searched: " + searchWord + " in " + (endTime - startTime) + " ms");
+    // Formes flexionades del verb anglès, només en el sentit anglès -> català
+    for (Lemma lemma : response.results[0].lemmas) {
+      Word originalWord = lemma.originalWord;
+      if (originalWord.grammarClass.equals("v")) {
+        originalWord.inflectedForms = originalWord.getInflectedForms();
+      }
+    }
     String canonical = getCanonicalForm(response, searchWord);
     if (!canonical.isEmpty()) {
       response.canonicalLemma=canonical;
@@ -152,14 +148,64 @@ public class Dictionary {
   }
 
   /**
+  * Cerca un terme a l'índex de lemes i afegeix les coincidències a la resposta.
+
+  * @param  response     resposta de cerca
+  * @param  term         terme que es vol cercar
+  * @param  grammarClass categoria gramatical bàsica per filtrar els resultats
+  *                      ("n", "v", "adj", "adv" o "" per no filtrar)
+  */
+  private void searchWordInIndex(Response response, String term, String grammarClass) {
+    // Cerca sense diacrítics, sense puntuació, sense espais
+    StringBuilder searchStrBuilder = new StringBuilder();
+    searchStrBuilder.append("(");
+    for (String s : wordFormsToSearch(term.toLowerCase())) {
+      if (searchStrBuilder.length() > 1) {
+        searchStrBuilder.append("|");
+      }
+      searchStrBuilder.append(Pattern.quote(s));
+    }
+    searchStrBuilder.append(")");
+    String escapedSearchWord = searchStrBuilder.toString();
+    // Si la cerca és una stop word, la limitem a coincidències exactes per a la llengua en qüestió
+    for (int l = 0; l < 2; l++) {
+      Pattern patternToSearch;
+      if (isStopWord(term, stopWords.get(l))) {
+        patternToSearch = Pattern.compile("^" + escapedSearchWord + "$", Pattern.CASE_INSENSITIVE);
+      } else {
+        patternToSearch = Pattern.compile("(.*)\\b" + escapedSearchWord + "\\b(.*)", Pattern.CASE_INSENSITIVE);
+      }
+      for (String wordForm : indexWordToLemmas.get(l).keySet()) {
+        Matcher m = patternToSearch.matcher(wordForm);
+        if (m.matches()) {
+          int groupCount = m.groupCount();
+          if (groupCount > 2) {
+            // Hack per al punt volat, per a no mostrar "col·laborador" si es busca "col" o "laborador"
+            if (m.group(1) != null && m.group(groupCount) != null
+                && (m.group(1).endsWith("·") || m.group(groupCount).startsWith("·"))) {
+              continue;
+            }
+          }
+          addToResponse(response, l, indexWordToLemmas.get(l).get(wordForm), grammarClass);
+        }
+      }
+    }
+  }
+
+  /**
   * Afegeix els lemes d'una llista a una resposta de cerca per a una llengua.
 
-  * @param  r        resposta de cerca
-  * @param  l        índex de la llengua dels lemes (0 anglès, 1 català)
-  * @param  lemmas   llista de lemes
+  * @param  r            resposta de cerca
+  * @param  l            índex de la llengua dels lemes (0 anglès, 1 català)
+  * @param  lemmas       llista de lemes
+  * @param  grammarClass categoria gramatical bàsica per filtrar els resultats
+  *                      ("n", "v", "adj", "adv" o "" per no filtrar)
   */
-  private void addToResponse(Response r, int l, List<Lemma> lemmas) {
+  private void addToResponse(Response r, int l, List<Lemma> lemmas, String grammarClass) {
     for (Lemma lemma : lemmas) {
+      if (!matchesGrammarClass(lemma.originalWord.grammarClass, grammarClass)) {
+        continue;
+      }
       Boolean lemmaAlreadyExists = false;
       for (Lemma resultLemma : r.results[l].lemmas) {
         if (lemma.originalWord.isSameLema(resultLemma.originalWord)) {
@@ -172,6 +218,30 @@ public class Dictionary {
       }
     }
     r.results[l].sortLemmas();
+  }
+
+  /**
+  * Comprova si la categoria gramatical d'un lema del diccionari correspon a la
+  * categoria bàsica demanada. Si no es demana cap categoria, sempre coincideix.
+
+  * @param  wordClass  categoria del lema del diccionari (p. ex. "m", "prop_n", "v")
+  * @param  lemmaClass categoria bàsica demanada ("n", "v", "adj", "adv" o "")
+  * @return cert si el lema s'ha de mostrar
+  */
+  private static boolean matchesGrammarClass(String wordClass, String lemmaClass) {
+    if (lemmaClass == null || lemmaClass.isEmpty()) {
+      return true;
+    }
+    switch (lemmaClass) {
+    case "n":
+      // Noms en anglès (n, pl_n, prop_n) i en català (gènere, nombre i nom científic)
+      return NOUN_CLASSES.contains(wordClass);
+    case "adj":
+      // Adjectius en anglès (adj) i en català (adj, adjinv)
+      return ADJECTIVE_CLASSES.contains(wordClass);
+    default:
+      return wordClass.equals(lemmaClass);
+    }
   }
 
   /**

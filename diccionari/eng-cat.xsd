@@ -17,7 +17,7 @@
   </xs:element>
   <xs:element name="entries">
     <xs:complexType>
-      <xs:choice minOccurs="1" maxOccurs="unbounded">
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
         <xs:element ref="e"/>
       </xs:choice>
     </xs:complexType>
@@ -154,6 +154,7 @@
                 <xs:enumeration value="esgrima"/>
                 <xs:enumeration value="espectacles"/>
                 <xs:enumeration value="esports"/>
+                <xs:enumeration value="polo"/>
                 <xs:enumeration value="halterofília"/>
                 <xs:enumeration value="billar"/>
                 <xs:enumeration value="escalada"/>
@@ -430,6 +431,26 @@
             <xs:annotation>
               <xs:documentation>inflected forms</xs:documentation>
             </xs:annotation>
+          </xs:attribute>
+          <xs:attribute name="ipa_uk">
+            <xs:annotation>
+              <xs:documentation>British English IPA transcription</xs:documentation>
+            </xs:annotation>
+          </xs:attribute>
+          <xs:attribute name="ipa_us">
+            <xs:annotation>
+              <xs:documentation>American English IPA transcription</xs:documentation>
+            </xs:annotation>
+          </xs:attribute>
+          <xs:attribute name="ipa_manual">
+            <xs:annotation>
+              <xs:documentation>for internal use only; ipa_uk/ipa_us are manual and must not be overwritten by the automatic pronunciation scripts</xs:documentation>
+            </xs:annotation>
+            <xs:simpleType>
+              <xs:restriction base="xs:NMTOKEN">
+                <xs:enumeration value="yes"/>
+              </xs:restriction>
+            </xs:simpleType>
           </xs:attribute>
           <xs:attribute name="priority">
             <xs:annotation>
