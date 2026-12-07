@@ -474,7 +474,8 @@
       <cat class="adj" feminine="no fictícia">no fictici</cat>
       <cat class="adj">no ficcional</cat>
       <cat class="adj">de no-ficció</cat>
-      <example sent_eng="non-fiction narrative" sent_cat="narrativa no ficícia" />
+      <example sent_eng="non-fiction narrative" sent_cat="narrativa no fictícia" />
+      <example sent_eng="non-fiction narrative" sent_cat="narrativa de no-ficció" />
     </e>
     <e src="" type="word" done="yes">
       <eng class="adj" ipa_us="nɑnˈfɪkʃən">non-fiction</eng>
@@ -522,7 +523,7 @@
       <cat class="adj" feminine="sabedora">sabedor</cat>
       <cat class="expr">al corrent</cat>
       <cat class="expr">al dia</cat>
-      <example sent_eng="to be conversant with something" sent_cat="estar al corrent d'alguan cosa" />
+      <example sent_eng="to be conversant with something" sent_cat="estar al corrent d'alguna cosa" />
       <example sent_eng="conversant with modern history" sent_cat="coneixedor de la història moderna" />
     </e>
     <e src="" type="word" done="yes">
@@ -1125,7 +1126,7 @@
       <eng class="adj" ipa_uk="ˈkɪŋki" ipa_us="ˈkɪŋki">kinky</eng>
       <cat class="adj" feminine="arrissada">arrissat</cat>
       <cat class="adj" feminine="crespa">cresp</cat>
-      <example sent_eng="She tried several products to manage her kinky hair." sent_cat="Va provar uns quants productes per a controlar el seu cabell cresp." />
+      <example sent_eng="She tried several products to manage her kinky hair." sent_cat="Va provar uns quants productes per a controlar els seus cabells arrissats." />
     </e>
     <e done="yes" src="" type="word" area="sexualitat" def_eng="Involving or given to unusual sexual behavior." def_cat="Relatiu a pràctiques o preferències sexuals poc convencionals o fetitxistes.">
       <eng class="adj" ipa_uk="ˈkɪŋki" ipa_us="ˈkɪŋki">kinky</eng>
@@ -1255,7 +1256,7 @@
     <e src="" type="word" done="yes" area="cuina">
       <eng class="adj">sautéed</eng>
       <cat class="adj" feminine="saltada">saltat</cat>
-      <example sent_eng="sautéed vegetables" sent_cat="verdures saltada" />
+      <example sent_eng="sautéed vegetables" sent_cat="verdures saltades" />
       <example sent_eng="duck confit with sautéed apples" sent_cat="confit d'ànec amb pomes saltades" />
     </e>
     <e src="" done="yes">
@@ -1535,12 +1536,11 @@
     </e>
     <e src="" type="word" done="yes">
       <eng class="adj" feminine="née" ipa_uk="neɪ" ipa_us="neɪ">né</eng>
-      <eng class="adj" feminine="nee" ipa_uk="nə" ipa_us="nə">ne</eng>
       <cat class="adj" feminine="nascuda">nascut</cat>
       <cat class="expr">de solter</cat>
       <cat class="expr">de nom real</cat>
       <example sent_eng="Blair Hopper, né Hauptman" sent_cat="Blair Hopper, nascut Hauptman" />
-      <example sent_eng="The actor was listed as John Smith, ne Jones." sent_cat="L'actor constava com a John Smith, de nom real Jones." />
+      <example sent_eng="The actor was listed as John Smith, né Jones." sent_cat="L'actor constava com a John Smith, de nom real Jones." />
     </e>
     <e src="" done="yes" area="història">
       <eng class="adj">gladiatorial</eng>
@@ -1660,7 +1660,7 @@
       <eng class="adj" ipa_us="ˈsæɫɝid">salaried</eng>
       <eng class="adj" ipa_uk="weɪd͡ʒd" ipa_us="weɪd͡ʒd">waged</eng>
       <cat class="adj" feminine="assalariada">assalariat</cat>
-      <example sent_eng="The company employs salaried staff." sent_cat="La empresa contracta personal assalariat." />
+      <example sent_eng="The company employs salaried staff." sent_cat="L'empresa contracta personal assalariat." />
     </e>
     <e done="yes" src="" area="economia" type="word">
       <eng class="adj">remunerated</eng>
@@ -2212,7 +2212,7 @@
       <cat class="adj">atroç</cat>
       <example sent_eng="a terrible crime" sent_cat="un crim atroç" />
       <example sent_eng="dreadful news" sent_cat="notícies espantoses" />
-      <example sent_eng="an terrible nightmare" sent_cat="un malson horrible" />
+      <example sent_eng="a terrible nightmare" sent_cat="un malson horrible" />
     </e>
     <e done="yes" src="" type="word" area="lingüística">
       <eng class="adj" ipa_uk="ɡɹeɪv, ɡɹɑːv" ipa_us="ɡɹeɪv, ɡɹɑːv">grave</eng>
@@ -34799,7 +34799,7 @@
     <e done="yes" src="" type="word">
       <eng class="adj" ipa_uk="mɪd" ipa_us="mɪd">mid</eng>
       <cat class="adj" before="a">mitjan</cat>
-      <example sent_eng="mid February" sent_cat="a mitjan febrer" />
+      <example sent_eng="mid-February" sent_cat="a mitjan febrer" />
     </e>
     <e src="" type="word" done="yes">
       <eng class="adj" ipa_uk="ˈmaɪti" ipa_us="ˈmaɪti">mighty</eng>
@@ -36311,7 +36311,7 @@
     <e done="yes" src="" type="word">
       <eng class="adj" ipa_uk="bəˈɹɛft" ipa_us="bəˈɹɛft">bereft</eng>
       <cat class="adj" feminine="desconsolada">desconsolat</cat>
-      <example sent_eng="Alone in the empty house, he felt utterly bereft." sent_cat="Sol a la casa buida, es sentia completament desconsolat." />
+      <example sent_eng="Alone in the empty house, he felt utterly bereft." sent_cat="Sol a la casa buida, se sentia completament desconsolat." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj" ipa_uk="bəˈwɪldəd" ipa_us="bəˈwɪldɚd">bewildered</eng>
@@ -52058,6 +52058,10 @@
       <cat class="adj">pagable</cat>
       <cat class="adj" feminine="pagadora">pagador</cat>
     </e>
+    <e done="yes" src="" type="word">
+      <eng class="adj" ipa_us="ɹiˈpeɪəbəɫ">repayable</eng>
+      <cat class="adj">reintegrable</cat>
+    </e>
     <e src="" type="word" done="yes">
       <eng class="adj">unfixable</eng>
       <eng class="adj">irrepairable</eng>
@@ -64008,7 +64012,7 @@
       <cat class="adj" feminine="antiquada">antiquat</cat>
       <cat class="adj" feminine="desfasada">desfasat</cat>
       <cat class="adj" feminine="passada de moda">passat de moda</cat>
-      <example sent_eng="Susan was fed up of reading magazine articles telling her what music was in and what was out." sent_cat="Susan estava farta de llegir articles de revista que li deien quina música estava de moda i quina estava passada de moda." />
+      <example sent_eng="Susan was fed up with reading magazine articles telling her what music was in and what was out." sent_cat="Susan estava farta de llegir articles de revista que li deien quina música estava de moda i quina estava passada de moda." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj" ipa_uk="ˈdeɪtɪd" ipa_us="ˈdeɪtɪd">dated</eng>
@@ -66779,7 +66783,7 @@
     <e src="" type="word" done="yes">
       <eng class="adj" ipa_uk="ən, ɪn" ipa_us="ən, ɪn">in</eng>
       <cat class="adj">de moda</cat>
-      <example sent_eng="Susan was fed up of reading magazine articles telling her what music was in and what was out." sent_cat="Susan estava tipa de llegir articles de revista dient-li quina música estava de moda i quina estava passada de moda." />
+      <example sent_eng="Susan was fed up with reading magazine articles telling her what music was in and what was out." sent_cat="Susan estava tipa de llegir articles de revista dient-li quina música estava de moda i quina estava passada de moda." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="expr">off the hinges</eng>
@@ -67628,7 +67632,7 @@
     <e done="yes" src="" type="word">
       <eng class="adj" ipa_us="əndɪfɝˈɛnʃiˌeɪtɪd">undifferentiated</eng>
       <cat class="adj" feminine="indiferenciada">indiferenciat</cat>
-      <example sent_eng="an undifferentiated cell" sent_cat="una cèl·lula indeferenciada" />
+      <example sent_eng="an undifferentiated cell" sent_cat="una cèl·lula indiferenciada" />
     </e>
     <e done="yes" src="" type="word">
       <eng class="adj" ipa_us="əndɪfɝˈɛnʃiˌeɪtɪd">undifferentiated</eng>

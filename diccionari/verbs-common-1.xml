@@ -2424,7 +2424,7 @@
       <eng class="v" grammar="intr">to be permitted</eng>
       <cat class="v" grammar="intr">poder</cat>
       <cat class="v" grammar="intr">tenir permís</cat>
-      <example sent_eng="Of course you can." sent_cat="I tant que pots." />
+      <example sent_eng="Of course, you can." sent_cat="I tant que pots." />
       <example sent_eng="Yes, you may." sent_cat="Sí, tens permís." />
     </e>
     <e done="yes" src="" type="word" def_eng="To request to do something politely." def_cat="Demanar a algú que faci una acció, educadament.">
@@ -6633,7 +6633,7 @@
       <eng class="v" grammar="tr" ipa_uk="ˈkɒnsɜː(ɹ)v" ipa_us="ˈkɒnsɜː(ɹ)v">to conserve</eng>
       <eng class="v" grammar="tr" ipa_uk="seɪv" ipa_us="seɪv">to save</eng>
       <cat class="v" grammar="tr">estalviar</cat>
-      <example sent_eng="This new process allows to conserve energy." sent_cat="Aquest nou procés permet conservar energia." />
+      <example sent_eng="This new process allows conserving energy." sent_cat="Aquest nou procés permet conservar energia." />
     </e>
     <e done="yes" src="" def_eng="To take into account." def_cat="Tenir en compte." type="word">
       <eng class="v" grammar="tr" ipa_uk="kənˈsɪdə" ipa_us="kənˈsɪdəɹ">to consider</eng>
@@ -6737,7 +6737,7 @@
       <cat class="v" grammar="tr_pron">menjar-se</cat>
       <cat class="v" grammar="tr" tags="popular">halar</cat>
       <cat class="v" grammar="tr_pron" tags="col·loquial">fotre's</cat>
-      <example sent_eng="Of course he is full, he just had a huge piece of cake." sent_cat="Normal que estigui tip, si acaba de menjar-se un bon tros de pastís." />
+      <example sent_eng="Of course, he is full, he just had a huge piece of cake." sent_cat="Normal que estigui tip, si acaba de menjar-se un bon tros de pastís." />
     </e>
     <e done="yes" src="" def_eng="To ingest a beverage." def_cat="Ingerir una beguda." area="fisiologia" type="word">
       <eng class="v" grammar="tr" ipa_uk="ˈhæv" ipa_us="ˈhæv">to have</eng>
@@ -9414,7 +9414,7 @@
       <cat class="expr">dir el nom del porc</cat>
       <cat class="v" grammar="intr" tags="informal">dir pestes</cat>
       <example sent_eng="He was dissing his former boss on social media." sent_cat="Es dedicava a malparlar del seu antic cap a les xarxes socials." />
-      <example sent_eng="They spent the whole evening dissing their opponents." sent_cat="Es van passar tot el vespre dient pestes dels seus adversaris." />
+      <example sent_eng="They spent the whole evening dissing their opponents." sent_cat="Van passar tot el vespre dient pestes dels seus adversaris." />
       <example sent_eng="She really dissed him in front of everyone." sent_cat="Li va dir el nom del porc davant de tothom." />
     </e>
     <e src="" done="yes">

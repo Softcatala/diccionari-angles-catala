@@ -9641,7 +9641,7 @@
       <eng class="adv">not either</eng>
       <cat class="adv" remark="en frases negatives">tampoc</cat>
       <cat class="adv">ni</cat>
-      <example sent_eng="His attitude is horrible and I don't like how he speaks either." sent_cat="Té una actitud terrible i no m'agrada tampoc com parla." />
+      <example sent_eng="His attitude is horrible, and I don't like how he speaks either." sent_cat="Té una actitud terrible i no m'agrada tampoc com parla." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="adv" ipa_us="ɪˈɫæbɹətɫi">elaborately</eng>

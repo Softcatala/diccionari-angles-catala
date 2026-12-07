@@ -44,7 +44,7 @@
       <cat class="expr">fer el cor fort</cat>
       <cat class="expr">revestir-se de valor</cat>
       <cat class="expr">reunir forces</cat>
-      <example sent_eng="She finally got up the nerve to tell him the truth." sent_cat="Finalment es va armar de valor per a dir-li la veritat." />
+      <example sent_eng="She finally got up the nerve to tell him the truth." sent_cat="Finalment, es va armar de valor per a dir-li la veritat." />
       <example sent_eng="He steeled himself to face the consequences." sent_cat="Va fer el cor fort per a afrontar les conseqüències." />
       <example sent_eng="He braced himself before opening the letter." sent_cat="Va fer el cor fort abans d'obrir la carta." />
     </e>
@@ -184,7 +184,7 @@
       <cat class="expr">estar impacient</cat>
       <cat class="expr">estar delerós</cat>
       <example sent_eng="We've all been champing at the bit to get started on the project." sent_cat="Tots estàvem impacients per començar el projecte." />
-      <example sent_eng="The team was chomping at the bit for their chance to play the defending champions." sent_cat="L'equip estava delerós de tenir l'oportunitat de jugar contra els campions defensors." />
+      <example sent_eng="The team was champing at the bit for their chance to play the defending champions." sent_cat="L'equip estava delerós de tenir l'oportunitat de jugar contra els campions defensors." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="expr">to touch the heart of the matter</eng>
@@ -207,13 +207,13 @@
       <cat class="expr">passar per damunt</cat>
       <cat class="expr">tractar amb menyspreu</cat>
       <cat class="expr">amargar la vida</cat>
-      <cat class="v" grammar="tr">pulveritzar</cat>
+      <cat class="expr">fer miques</cat>
       <cat class="v" grammar="tr">destrossar</cat>
       <example sent_eng="The government rode roughshod over the rights of local residents." sent_cat="El govern va trepitjar els drets dels residents locals." />
       <example sent_eng="He ran roughshod over everyone's objections." sent_cat="Va passar per damunt de les objeccions de tothom." />
       <example sent_eng="The company rode roughshod over its employees' concerns." sent_cat="L'empresa va tractar amb menyspreu les preocupacions dels seus treballadors." />
       <example sent_eng="She has been riding roughshod over her colleagues for years." sent_cat="Fa anys que amarga la vida als seus companys." />
-      <example sent_eng="The athlete ran roughshod over the world record." sent_cat="L'atleta va pulveritzar el rècord mundial." />
+      <example sent_eng="The athlete ran roughshod over the world record." sent_cat="L'atleta va fer miques el rècord mundial." />
       <example sent_eng="The new car ran roughshod over the previous lap record." sent_cat="El nou cotxe va destrossar l'anterior rècord de volta." />
     </e>
     <e done="yes" src="" type="word">
@@ -368,7 +368,7 @@
     </e>
     <e src="" done="yes">
       <eng class="expr">to make the grade</eng>
-      <cat class="expr">donar la talla</cat>
+      <cat class="expr">tenir la talla</cat>
       <cat class="expr">estar a l'altura</cat>
       <cat class="expr" no_lemma="yes">complir els requisits</cat>
       <cat class="expr" no_lemma="yes">superar la prova</cat>
@@ -574,7 +574,7 @@
     <e src="" type="word" done="yes">
       <eng class="expr">with awareness of</eng>
       <cat class="expr">tenint present</cat>
-      <example sent_eng="Act with awareness of the risks." sent_cat="Actua tenint present els riscs." />
+      <example sent_eng="Act with awareness of the risks." sent_cat="Actua tenint presents els riscs." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="expr">off in the wilds</eng>
@@ -1326,7 +1326,7 @@
       <eng class="expr" ipa_uk="ˈbɪznɪs ˌæz ˈjuːʒuːəl, ˈbɪznɪs ˌaz ˈjuːʒuːəl" ipa_us="ˈbɪznɪs ˌæz ˈjuʒuəl, -əz-">business as usual</eng>
       <cat class="expr">com si res</cat>
       <cat class="expr">no passa res</cat>
-      <example sent_eng="And for him it's business as usual." sent_cat="I ell com si res." />
+      <example sent_eng="And for him, it's business as usual." sent_cat="I ell com si res." />
     </e>
     <e src="" done="yes">
       <eng class="expr" ipa_uk="ˈbɪznɪs ˌæz ˈjuːʒuːəl, ˈbɪznɪs ˌaz ˈjuːʒuːəl" ipa_us="ˈbɪznɪs ˌæz ˈjuʒuəl, -əz-">business as usual</eng>
@@ -4064,7 +4064,7 @@
       <cat class="expr">fer els ulls grossos</cat>
       <cat class="expr">tancar els ulls</cat>
       <cat class="expr">passar per alt</cat>
-      <cat class="expr">fingir no adonar-se</cat>
+      <cat class="expr">fingir no adonar-se'n</cat>
       <cat class="expr">fer com qui no ho veu</cat>
       <cat class="expr">fer l'orni</cat>
     </e>
