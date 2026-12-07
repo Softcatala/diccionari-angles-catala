@@ -4,6 +4,18 @@
     <e src="" type="word" done="yes">
       <eng class="pfx" ipa_uk="ˈænˌti, ˈæntɪ" ipa_us="ˈænti, ˈænˌtaɪ">anti-</eng>
       <cat class="pfx">anti-</cat>
+      <cat class="prep">contra</cat>
+      <example sent_eng="Antibiotics are ineffective against viruses." sent_cat="Els antibiòtics no són efectius contra els virus." />
+      <example sent_eng="anti-war demonstration" sent_cat="una manifestació contra la guerra" />
+    </e>
+    <e src="" type="word" done="yes">
+      <eng class="sfx" ipa_uk="əbəl, ˈebl̩" ipa_us="əbəl, ˈebl̩">-able</eng>
+      <eng class="sfx" ipa_uk="ɪbəl, əbəl" ipa_us="ɪbəl, əbəl">-ible</eng>
+      <cat class="sfx">-able</cat>
+      <cat class="sfx">-ible</cat>
+      <cat class="sfx">-ívol</cat>
+      <example sent_eng="Readable means 'able to be read'." sent_cat="Llegible vol dir «que es pot llegir»." />
+      <example sent_eng="sanctionable" sent_cat="sancionable" />
     </e>
     </entries>
 </root>

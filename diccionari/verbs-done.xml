@@ -1074,7 +1074,7 @@
       <eng class="v" grammar="intr" ipa_uk="kɹæm" ipa_us="ˈkɹæm">to cram</eng>
       <cat class="v" grammar="intr" tags="col·loquial">empollar</cat>
       <cat class="expr">clavar els colzes</cat>
-      <example sent_eng="She spent the whole night cramming for the exam." sent_cat="Es va passar tota la nit empollant per a l'examen." />
+      <example sent_eng="She spent the whole night cramming for the exam." sent_cat="Va passar tota la nit empollant per a l'examen." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="v" grammar="tr" ipa_uk="kɹæmp" ipa_us="kɹæmp">to cramp</eng>
@@ -1500,7 +1500,7 @@
       <cat class="v" grammar="tr">menysprear</cat>
       <cat class="v" grammar="tr">desdenyar</cat>
       <example sent_eng="She scorned his attempts to impress her." sent_cat="Va menysprear els seus intents d'impressionar-la." />
-      <example sent_eng="He disdained to answer the question." sent_cat="Va desdenyar respondre la pregunta." />
+      <example sent_eng="He disdained to answer the question." sent_cat="Va desdenyar respondre a la pregunta." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="expr">to turn one's back on</eng>
@@ -2819,7 +2819,7 @@
     <e src="" type="word" done="yes">
       <eng class="v" grammar="intr" ipa_uk="ˈslɪp" ipa_us="ˈslɪp">to slip</eng>
       <cat class="v" grammar="intr">entrar</cat>
-      <example sent_eng="The patient slipped into a coma after the accident." sent_cat="El pacient va entrar en coma després de l'accident." />
+      <example sent_eng="The patient slipped into a comma after the accident." sent_cat="El pacient va entrar en coma després de l'accident." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="v">to slip in</eng>
@@ -3419,7 +3419,7 @@
       <eng class="v" grammar="tr" ipa_uk="bɪˈɹiːv" ipa_us="bɪˈɹiv, bi-">to bereave</eng>
       <cat class="v" grammar="tr">privar</cat>
       <cat class="v" grammar="tr">desposseir</cat>
-      <example sent_eng="The war bereaved them of their home and everything they owned." sent_cat="La guerra els privà de case seva i de tot el que tenien." />
+      <example sent_eng="The war bereaved them of their home and everything they owned." sent_cat="La guerra els privà de casa seva i de tot el que tenien." />
       <example sent_eng="The sudden illness bereaved him of his physical strength." sent_cat="La malaltia sobtada el va desposseir de la força física." />
     </e>
     <e src="" done="yes">
@@ -3741,7 +3741,7 @@
     <e src="" type="word" done="yes" def_eng="fall to the ground">
       <eng class="v" grammar="intr" ipa_uk="lænd" ipa_us="lænd">to land</eng>
       <cat class="v" grammar="intr">caure</cat>
-      <example sent_eng="The cat jumped but landed on its feet." sent_cat="El gat va saltar però va caure dret." />
+      <example sent_eng="The cat jumped but landed on its feet." sent_cat="El gat va saltar, però va caure dret." />
     </e>
     <e area="esports" src="" type="word" done="yes">
       <eng class="v" grammar="intr">to weigh in</eng>
@@ -5324,7 +5324,7 @@
     <e src="" type="word" done="yes">
       <eng class="v" grammar="tr" ipa_uk="dɪsɪmˈpaʊ(w)ə(ɹ)">to disempower</eng>
       <cat class="v" grammar="tr">desapoderar</cat>
-      <example sent_eng="The AI is on track to disempower most of humanity." sent_cat="La IA va pel camí de desapoderar la major part de la humanitat." />
+      <example sent_eng="The AI is on track to disempower most of the humanity." sent_cat="La IA va pel camí de desapoderar la major part de la humanitat." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="v" grammar="intr">to take care</eng>
@@ -8964,7 +8964,7 @@
       <eng class="v" grammar="tr" ipa_uk="ˈhæv" ipa_us="ˈhæv">to have</eng>
       <cat class="v" grammar="tr">obtenir</cat>
       <cat class="v" grammar="tr">rebre</cat>
-      <example sent_eng="to have a answer" sent_cat="obtenir una resposta" />
+      <example sent_eng="to have an answer" sent_cat="obtenir una resposta" />
       <example sent_eng="to have a letter" sent_cat="rebre una carta" />
     </e>
     <e src="" type="word" done="yes">
@@ -12640,7 +12640,7 @@
       <eng class="v" grammar="tr" ipa_uk="səˈsteɪn" ipa_us="səˈsteɪn">to sustain</eng>
       <eng class="v" grammar="tr" ipa_uk="ˈnʌɹɪʃ, ˈnɝɪʃ" ipa_us="ˈnʌɹɪʃ, ˈnɝɪʃ">to nourish</eng>
       <cat class="v" grammar="tr">sustentar</cat>
-      <example sent_eng="This vegetables will not sustain us for two weeks." sent_cat="Aquesta verdura no ens sustentarà durant dues setmanes." />
+      <example sent_eng="These vegetables will not sustain us for two weeks." sent_cat="Aquesta verdura no ens sustentarà durant dues setmanes." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="v" grammar="intr" ipa_uk="ˈswɛə(ɹ)" ipa_us="ˈswɛɚ">to swear</eng>

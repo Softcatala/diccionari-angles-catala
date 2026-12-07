@@ -29,7 +29,7 @@
       <cat class="expr" no_lemma="yes">a algú o a alguna cosa</cat>
       <example sent_eng="Someone stole his wallet off him." sent_cat="Li van robar la cartera." />
       <example sent_eng="They took the knife off him." sent_cat="Li van prendre el ganivet." />
-      <example sent_eng="She borrowed a book off her sister." sent_cat="Va demanar prestat un llibre a la seva germana." />
+      <example sent_eng="She borrowed a book off her sister." sent_cat="Va manllevar un llibre a la seva germana." />
     </e>
     <e src="" done="yes">
       <eng class="prep" ipa_uk="ɒf, ɔːf" ipa_us="ɔf">off</eng>
@@ -489,7 +489,7 @@
       <cat class="prep">en</cat>
       <example sent_eng="They were singing in Flemish." sent_cat="Cantaven en flamenc." />
       <example sent_eng="In Catalan, there are some words ending in -ívol." sent_cat="En català, hi ha algunes paraules que acaben en -ívol." />
-      <example sent_eng="The pilot is in a coma." sent_cat="El pilot està en coma." />
+      <example sent_eng="The pilot is in a comma." sent_cat="El pilot està en coma." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="prep" ipa_uk="əˈbaʊ̯t" ipa_us="əˈbaʊ̯t">about</eng>

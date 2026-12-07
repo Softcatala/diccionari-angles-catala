@@ -48219,7 +48219,7 @@
       <cat class="m">ajut</cat>
       <cat class="f">subvenció</cat>
       <example sent_eng="He obtained a research grant." sent_cat="Va obtenir un ajut de recerca." />
-      <example sent_eng="The project is funded by a government grant." sent_cat="El projecte està finançat amb una subvenció del govern." />
+      <example sent_eng="The project is funded by a government grant." sent_cat="El projecte és finançat amb una subvenció del govern." />
     </e>
     <e done="yes" src="" area="ensenyament" type="word">
       <eng class="n">school fee</eng>
@@ -71429,7 +71429,7 @@
       <cat class="m">esclat</cat>
       <cat class="m">doll</cat>
       <cat class="f">efusió</cat>
-      <example sent_eng="a tumult of sorrow" sent_cat="un devessal de pena" />
+      <example sent_eng="a tumult of sorrow" sent_cat="un devessall de pena" />
     </e>
     <e done="yes" src="" type="word" def_eng="State of commotion, noise and confusion." def_cat="Estat de commoció, soroll i confusió.">
       <eng class="n" ipa_uk="ˈkeɪɒs" ipa_us="ˈkeɪˌɑs">chaos</eng>

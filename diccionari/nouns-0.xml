@@ -1391,7 +1391,7 @@
       <eng class="n" ipa_us="ˈdɔdɫɪŋ">dawdling</eng>
       <cat class="f">ganduleria</cat>
       <cat class="expr">perdre el temps</cat>
-      <example sent_eng="No more dawdling." sent_cat="S'ha acabat perdre el temps." />
+      <example sent_eng="No more dawdling." sent_cat="Ja n'hi ha prou de perdre el temps." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="n" ipa_us="ˈleɪzinəs">laziness</eng>
@@ -2112,7 +2112,7 @@
       <cat class="m">tou</cat>
       <cat class="m">gruix</cat>
       <example sent_eng="They kept a secret hoard of chocolate in the pantry." sent_cat="Tenien una reserva secreta de xocolata al rebost." />
-      <example sent_eng="The squirrels have a big stash of nuts for the winter." sent_cat="Les esquirols tenen un bon tou de nous per a l'hivern." />
+      <example sent_eng="The squirrels have a big stash of nuts for the winter." sent_cat="Els esquirols tenen un bon tou de nous per a l'hivern." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="n" ipa_uk="kæʃ" ipa_us="ˈkæʃ, kæˈʃeɪ">cache</eng>
@@ -3000,7 +3000,7 @@
     <e done="yes" src="" area="dret política" type="word">
       <eng class="n" ipa_uk="ˈfaɪæt, ˈfiːæt" ipa_us="ˈfaɪæt, ˈfiːæt">fiat</eng>
       <cat class="m">decret</cat>
-      <example sent_eng="The general consensus was that government by fiat had to end." sent_cat="El consens general era que el govern per decret havia d'acabar." />
+      <example sent_eng="The consensus was that government by fiat had to end." sent_cat="El consens era que el govern per decret s'havia d'acabar." />
     </e>
     <e area="dret" done="yes" src="" type="word">
       <eng class="n" ipa_uk="ækt" ipa_us="ækt">act</eng>
@@ -3380,7 +3380,7 @@
       <eng class="n" ipa_us="ˈsɫoʊnəs">slowness</eng>
       <cat class="m">alentiment</cat>
       <cat class="f">lentitud</cat>
-      <example sent_eng="The slowness of the computer is driving me crazy." sent_cat="La lentitud de l'ordinador em posa dels nervis." />
+      <example sent_eng="The slowness of the computer is driving me crazy." sent_cat="La lentitud de l'ordinador em posa els nervis de punta." />
     </e>
     <e done="yes" src="" def_eng="A clever or dishonest trick or scheme to defraud someone, usually informal." type="word">
       <eng class="n" tags="informal" ipa_uk="ˈskæm" ipa_us="ˈskæm">scam</eng>
@@ -5248,7 +5248,7 @@
       <eng class="n" ipa_uk="sɒlˈfɛʒ, sɒlˈfeɪʒ" ipa_us="sɒlˈfɛʒ, sɒlˈfeɪʒ">solfège</eng>
       <eng class="n" tags="Italian">solfeggio</eng>
       <cat class="m">solfeig</cat>
-      <example sent_eng="The students practice solfege every morning to improve their pitch." sent_cat="Els estudiants practiquen solfeig cada matí per millorar l'afinació." />
+      <example sent_eng="The students practice solfège every morning to improve their pitch." sent_cat="Els estudiants practiquen solfeig cada matí per millorar l'afinació." />
     </e>
     <e done="yes" src="" area="música" type="word">
       <eng class="n" tags="US">solmization</eng>
@@ -6128,7 +6128,7 @@
       <cat class="f">meravella</cat>
       <cat class="f">joia</cat>
       <cat class="m">prodigi</cat>
-      <example sent_eng="the glories of ancient Greece" sent_cat="les meravelles de l'antiga Grècia" />
+      <example sent_eng="the glories of Ancient Greece" sent_cat="les meravelles de l'antiga Grècia" />
       <example sent_eng="The cathedral's spire is its crowning glory." sent_cat="L'agulla és la joia culminant de la catedral." />
     </e>
     <e done="yes" src="" type="word" def_cat="Figurat: persona altament estimada, valuosa o exemplar">
@@ -7432,7 +7432,7 @@
       <eng class="n" ipa_uk="ˈfɔːsaɪt" ipa_us="ˈfɔɹsaɪt">foresight</eng>
       <cat class="f">intuïció</cat>
       <cat class="m">pressentiment</cat>
-      <example sent_eng="an uncanny foresight" sent_cat="una pressentiment inquietant" />
+      <example sent_eng="an uncanny foresight" sent_cat="un pressentiment inquietant" />
     </e>
     <e src="" type="word" done="yes">
       <eng class="n" ipa_uk="ˈfɔːsaɪt" ipa_us="ˈfɔɹsaɪt">foresight</eng>
@@ -8635,7 +8635,7 @@
       <cat class="m">element desestabilitzador</cat>
       <cat class="m" feminine="trencadora">trencador</cat>
       <cat class="m" feminine="transgressora">transgressor</cat>
-      <example sent_eng="The startup acted as a disruptor in the financial sector." sent_cat="La startup va actuar com a agent de ruptura en el sector financer." />
+      <example sent_eng="The startup acted as a disruptor in the financial sector." sent_cat="L'empresa emergent va actuar com a element desestabilitzador en el sector financer." />
       <example sent_eng="Social media became a major disruptor in traditional media." sent_cat="Les xarxes socials van ser un factor de ruptura important en els mitjans tradicionals." />
     </e>
     <e src="" type="word" done="yes" area="física electricitat_i_electrònica">
@@ -20763,7 +20763,7 @@
       <eng class="n" ipa_uk="ˈəʊvəˌkɪl" ipa_us="ˈoʊvɚˌkɪl">overkill</eng>
       <cat class="adj" feminine="excessiva">excessiu</cat>
       <cat class="adj" feminine="desmesurada">desmesurat</cat>
-      <example sent_eng="Using a flamethrower to light a candle is overkill." sent_cat="Fer servir un llançaflames per a encendre una ciri és excessiu." />
+      <example sent_eng="Using a flamethrower to light a candle is overkill." sent_cat="Fer servir un llançaflames per a encendre un ciri és excessiu." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="n" ipa_uk="ˈəʊvəˌkɪl" ipa_us="ˈoʊvɚˌkɪl">overkill</eng>
@@ -52231,7 +52231,7 @@
       <cat class="m" feminine="trencadora">trencador</cat>
       <cat class="m" feminine="caçadora">caçador</cat>
       <example sent_eng="myth buster" sent_cat="desmuntador de mites" />
-      <example sent_eng="ghost buster" sent_cat="caçador de fantasmes" />
+      <example sent_eng="ghostbuster" sent_cat="caçador de fantasmes" />
     </e>
     <e src="" done="yes">
       <eng class="n" tags="US informal" ipa_uk="ˈbʌstə" ipa_us="ˈbʌstɚ">buster</eng>
@@ -52397,7 +52397,7 @@
       <eng class="n">newspaper artist</eng>
       <cat class="m" feminine="il·lustradora de premsa">il·lustrador de premsa</cat>
       <cat class="mf">dibuixant</cat>
-      <example sent_eng="newspaper artist" sent_cat="dibuixnat de tires còmiques de diari" />
+      <example sent_eng="newspaper artist" sent_cat="dibuixant de tires còmiques de diari" />
     </e>
     <e src="" type="word" def_eng="People who have just got married." def_cat="Persones que acaben de casar-se." done="yes">
       <eng class="n">newly-weds</eng>
@@ -56524,7 +56524,7 @@
       <eng class="n" ipa_uk="ˈpɛtɪkəʊt" ipa_us="ˈpɛtiˌkoʊt">petticoat</eng>
       <cat class="mp">enagos</cat>
       <cat class="fp">sinagües</cat>
-      <example sent_eng="She wore a petticoat." sent_cat="Portava un enago." />
+      <example sent_eng="She wore a petticoat." sent_cat="Portava uns enagos." />
     </e>
     <e done="yes" src="" area="indumentària" type="word">
       <eng class="n">half-slip</eng>
@@ -56685,7 +56685,7 @@
     <e src="" type="word" done="yes" area="art arquitectura literatura">
       <eng class="n" ipa_us="ˌnioʊˈklæsɪˌsɪzm̩">neoclassicism</eng>
       <cat class="m">neoclassicisme</cat>
-      <example sent_eng="Neoclassicism drew inspiration from ancient Greece and Rome." sent_cat="El neoclassicisme s'inspirava en l'antiga Grècia i Roma." />
+      <example sent_eng="Neoclassicism drew inspiration from Ancient Greece and Rome." sent_cat="El neoclassicisme s'inspirava en l'antiga Grècia i Roma." />
     </e>
     <e src="" type="word" done="yes" area="economia política">
       <eng class="n">neoliberalism</eng>
@@ -58770,7 +58770,7 @@
       <eng class="n" feminine="landlady" ipa_uk="ˈlændlɔːd" ipa_us="ˈlæn(d)lɔɹd">landlord</eng>
       <cat class="m" feminine="arrendadora">arrendador</cat>
       <example sent_eng="The landlord is responsible for repairing the roof." sent_cat="L'arrendador és responsable de reparar la teulada." />
-      <example sent_eng="The landlord increased the rent this year." sent_cat="L'arrendador va apujar el lloguer enguany." />
+      <example sent_eng="The landlord increased the rent this year." sent_cat="L'arrendador ha apujat el lloguer enguany." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="n" feminine="landlady" ipa_uk="ˈlændlɔːd" ipa_us="ˈlæn(d)lɔɹd">landlord</eng>
@@ -59797,7 +59797,7 @@
       <cat class="fp">afalagadures</cat>
       <cat class="fp">falagueries</cat>
       <cat class="fp">moixaines</cat>
-      <example sent_eng="He eventually agreed after a great deal of cajolery." sent_cat="Finalment hi va accedir després de molta llagoteria i manyagueria." />
+      <example sent_eng="He eventually agreed after a great deal of cajolery." sent_cat="Finalment, hi va accedir després de molta llagoteria i manyagueria." />
       <example sent_eng="She used cajolery to persuade him to give her the money." sent_cat="El va entabanar amb manyagueries perquè li donés els diners." />
     </e>
     <e done="yes" src="" type="word">
@@ -63723,8 +63723,8 @@
     </e>
     <e done="yes" src="" area="agricultura" type="word">
       <eng class="n" ipa_uk="mɪl" ipa_us="mɪl">mill</eng>
-      <cat class="f" no_lemma="yes">màquina de descorticar cereals</cat>
-      <example sent_eng="The rice mill removes the husks from the grain." sent_cat="La màquina de descorticar arròs treu la pellofa dels grans." />
+      <cat class="f" no_lemma="yes">màquina de decorticar cereals</cat>
+      <example sent_eng="The rice mill removes the husks from the grain." sent_cat="La màquina de decorticar arròs treu la pellofa dels grans." />
     </e>
     <e done="yes" src="" area="indústria" type="word">
       <eng class="n" ipa_uk="mɪl" ipa_us="mɪl">mill</eng>
@@ -64022,7 +64022,7 @@
     <e done="yes" src="" type="word">
       <eng class="n" tags="informal" ipa_uk="həʊl" ipa_us="hoʊl">hole</eng>
       <cat class="f">boca</cat>
-      <example sent_eng="Put some food in your hole and stop complaining." sent_cat="Posa't menjar a la boca i deixa de queixar-te." />
+      <example sent_eng="Put some food in your hole and stop complaining." sent_cat="Posa't menjar a la boca i para de queixar-te." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="n" tags="informal" ipa_uk="ɡɒb" ipa_us="ɡɑb">gob</eng>

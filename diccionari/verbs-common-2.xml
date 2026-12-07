@@ -5845,7 +5845,7 @@
       <cat class="v" grammar="intr">prosseguir</cat>
       <cat class="v" grammar="intr">avançar</cat>
       <cat class="v" grammar="intr_pron">desenvolupar-se</cat>
-      <example sent_eng="As the war progressed..." sent_cat="Mentre la guerra prosseguia..." />
+      <example sent_eng="As the war progressed…" sent_cat="Mentre la guerra prosseguia..." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="v" grammar="tr" ipa_uk="pɹəˈhɪbɪt, pɹəʊˈhɪbɪt" ipa_us="pɹoʊˈhɪbɪt, pɹəˈhɪbət">to prohibit</eng>
@@ -9404,7 +9404,7 @@
       <eng class="v" grammar="" ipa_uk="ˈsælvɪd͡ʒ" ipa_us="ˈsælvɪd͡ʒ">to salvage</eng>
       <eng class="v" grammar="" ipa_uk="ˈɹɛskjuː" ipa_us="ˈɹɛskju">to rescue</eng>
       <cat class="v" grammar="">rescatar</cat>
-      <example sent_eng="rescue from from oblivion" sent_cat="rescatar de l'oblit" />
+      <example sent_eng="rescue from oblivion" sent_cat="rescatar de l'oblit" />
     </e>
     <e done="yes" src="" type="word">
       <eng class="v" grammar="tr" ipa_uk="ˈsælvɪd͡ʒ" ipa_us="ˈsælvɪd͡ʒ">to salvage</eng>
@@ -13103,7 +13103,7 @@
       <eng class="v" grammar="tr" ipa_uk="ˈsʌmən" ipa_us="ˈsʌmən">to summon</eng>
       <cat class="v" grammar="tr">invocar</cat>
       <cat class="v" grammar="tr">conjurar</cat>
-      <example sent_eng="We will summon the the almighty dragon." sent_cat="Invocarem el drac totpoderós." />
+      <example sent_eng="We will summon the almighty dragon." sent_cat="Invocarem el drac totpoderós." />
     </e>
     <e src="" type="word" done="yes" def_cat="Demanar a algú que acudeixi a un lloc.">
       <eng class="v" grammar="tr" ipa_uk="ˈsʌmən" ipa_us="ˈsʌmən">to summon</eng>
@@ -13610,7 +13610,7 @@
       <cat class="v" grammar="tr">entendre</cat>
       <cat class="v" grammar="tr">llegir</cat>
       <example sent_eng="I hope you take my meaning." sent_cat="Espero que entengueu el que vull dir." />
-      <example sent_eng="She read it as an personal attack." sent_cat="Ho va entendre com un atac personal." />
+      <example sent_eng="She read it as a personal attack." sent_cat="Ho va entendre com un atac personal." />
     </e>
     <e src="" type="word" done="yes">
       <eng class="v" grammar="intr" after="about something" ipa_uk="tɔːk" ipa_us="tɔk, tɑk">to talk</eng>
@@ -13917,7 +13917,7 @@
       <eng class="v" grammar="tr" ipa_uk="tɜːm" ipa_us="tɜɹm">to term</eng>
       <cat class="v" grammar="tr">anomenar</cat>
       <cat class="v" grammar="tr">qualificar</cat>
-      <example sent_eng="This can be termed an heroic feat." sent_cat="Això es pot qualificar de proesa heroica." />
+      <example sent_eng="This can be termed a heroic feat." sent_cat="Això es pot qualificar de proesa heroica." />
     </e>
     <e area="dret" src="" type="word" done="yes">
       <eng class="v" grammar="intr" after="for something" ipa_uk="ˈtɛstɪfaɪ" ipa_us="ˈtɛstɪfaɪ">to testify</eng>

@@ -4260,7 +4260,7 @@
     <e area="música" done="yes" src="" type="word">
       <eng class="n" ipa_uk="əˈkʌmpənimənt, əˈkʌmpnimənt" ipa_us="əˈkʌmpənimənt, əˈkʌmpnimənt">accompaniment</eng>
       <cat class="m">acompanyament</cat>
-      <example sent_eng="musical accompaniment" sent_cat="acompanyament musica" />
+      <example sent_eng="musical accompaniment" sent_cat="acompanyament musical" />
     </e>
     <e area="música" done="yes" src="" type="word">
       <eng class="n" ipa_uk="əˈkʌmpənimənt, əˈkʌmpnimənt" ipa_us="əˈkʌmpənimənt, əˈkʌmpnimənt">accompaniment</eng>
@@ -14133,7 +14133,7 @@
       <cat class="m">interior</cat>
       <cat class="m">poble</cat>
       <cat class="f">regió rural</cat>
-      <example sent_cat="Un noi de poble." sent_eng="A backwoods boy." />
+      <example sent_cat="Un noi de poble." sent_eng="A backwoods' boy." />
     </e>
     <e done="yes" src="" area="alimentació" type="word">
       <eng class="n" ipa_uk="ˈbeɪkən" ipa_us="ˈbeɪkən">bacon</eng>
@@ -25277,7 +25277,7 @@
       <eng class="n" ipa_uk="lɒt" ipa_us="lɑt">lot</eng>
       <eng class="n" ipa_us="kəˈbudəɫ">caboodle</eng>
       <cat class="f">totalitat</cat>
-      <example sent_cat="La totalitat dels llibres." sent_eng="The whole bunch of books." />
+      <example sent_cat="La totalitat dels llibres." sent_eng="The bunch of books." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="n" ipa_uk="ˈbʌndl̩" ipa_us="ˈbʌndl̩">bundle</eng>
@@ -32006,10 +32006,10 @@
     <e done="yes" src="" type="word">
       <eng class="n" ipa_us="ˈt͡ʃɛkˌaʊt">checkout</eng>
       <eng class="n">check-out</eng>
-      <cat class="f">sortida d'un hotel</cat>
-      <cat class="f">eixida d'un hotel</cat>
+      <cat class="f" no_lemma="yes">sortida d'un hotel</cat>
+      <cat class="f" no_lemma="yes">eixida d'un hotel</cat>
       <cat class="m" tags="anglès">check-out</cat>
-      <example sent_eng="Make sure to complete the check-out process at the hotel before 11 AM to avoid any additional charges." sent_cat="Assegura't de completar el procés de check-out a l'hotel abans de les 11 del matí per a evitar càrrecs addicionals." />
+      <example sent_eng="Make sure to complete the check-out process at the hotel before 11 AM to avoid any additional charges." sent_cat="Assegura't de completar el procés de sortida de l'hotel abans de les 11 del matí per a evitar càrrecs addicionals." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="n" ipa_us="ˈt͡ʃɛkˌpɔɪnt">checkpoint</eng>
@@ -56708,7 +56708,7 @@
       <eng class="n" ipa_uk="ɹaɪd" ipa_us="ɹaɪd">ride</eng>
       <cat class="m" after="en cotxe">viatge</cat>
       <cat class="m">trajecte</cat>
-      <example sent_eng="This is a three hour drive." sent_cat="És un trajecte de tres hores." />
+      <example sent_eng="This is a three-hour drive." sent_cat="És un trajecte de tres hores." />
     </e>
     <e done="yes" src="" type="word">
       <eng class="n" ipa_uk="dɹaɪv" ipa_us="dɹaɪv">drive</eng>
